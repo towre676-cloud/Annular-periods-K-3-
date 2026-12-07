@@ -74,6 +74,10 @@ The sibling [physical source directory](../uncut-threshold-source/) contains the
 
 The program [cyclic_euler.py](cyclic_euler.py) computes the zeta numerator of a spectral curve, subject to an explicit finite-field size budget.
 
+## Finite images at all moduli
+
+Write $G(m)$ for the image of the complete eleven-state representation modulo $m$. For $p\ge5$ its order at $p^a$ is $8[p(p^2-1)]^3p^{39+48(a-1)}$. The low-prime layer dimensions and initial orders in the dedicated receipts determine $G(2^a)$ and $G(3^a)$. For arbitrary $m>1$, multiply the primary orders and divide by $8^{\omega(m)-1}$. The denominator measures the three shared sign characters. These statements apply in the identified physical lattice.
+
 ## Extended replay
 
 The default checks include the recovered threshold lattice and its first comparison, the physical threefold, both K3 pencils, the integral enveloping algebra, the two residual matrix groups and the Lie algebra computations. Add **--transport** to repeat the independent eleven-state Taylor comparison with rigorous balls. Add **--survey** to recompute the extended prime-by-prime polynomials and fiber ranks. The survey uses the requested job count within a single prime range at a time. Both options can be combined with **--inherited**.

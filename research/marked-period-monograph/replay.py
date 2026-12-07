@@ -34,6 +34,7 @@ CASES = [
     ("verify_integral_order.py", "integral_order"),
     ("verify_first_congruence.py", "first_congruence"),
     ("verify_small_conductors.py", "small_conductors"),
+    ("verify_mixed_moduli.py", "mixed_moduli"),
     ("verify_reciprocal_bridge.py", "reciprocal_bridge"),
     ("verify_middle_local.py", "middle_local"),
     ("verify_fiber_ranks.py", "fiber_ranks"),

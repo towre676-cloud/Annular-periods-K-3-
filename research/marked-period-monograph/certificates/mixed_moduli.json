@@ -1,0 +1,17 @@
+{
+  "candidate_sha256": "fb01fa29143d8271c08930e3fc76e5c71d0fe11dc61f6dbeaa7018a82d12f869",
+  "faithful_mod2_points": 671,
+  "attached_three_sign_regular_set_size": 8,
+  "mod2_plus_three_signs_order": 2097152,
+  "stabilizer_orbits": [
+    2,
+    8,
+    2,
+    32,
+    2,
+    4,
+    64,
+    4
+  ],
+  "common_exceptional_prime_quotient_order": 8
+}
