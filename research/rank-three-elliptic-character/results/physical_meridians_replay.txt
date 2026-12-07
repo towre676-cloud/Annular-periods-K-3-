@@ -1,0 +1,53 @@
+$ python verify_rank3.py
+PASS: source matrices; rank3 nonsplitting over every finite algebraic cover; exact half-integral model; 4+3 period filtration; polarization obstruction
+Contradiction at s=-16: -5/8 versus -9/8; difference 1/2
+
+$ python finite_pcurvature.py
+5 2 rank3 index 2
+5 2 rank4 index 2
+7 1 rank3 index 2
+7 1 rank4 index 3
+7 6 rank3 index 2
+7 6 rank4 index 3
+11 1 rank3 index 2
+11 1 rank4 index 3
+11 2 rank3 index 2
+11 2 rank4 index 3
+13 2 rank3 index 2
+13 2 rank4 index 3
+13 3 rank3 index 2
+13 3 rank4 index 3
+17 2 rank3 index 2
+17 2 rank4 index 3
+17 3 rank3 index 2
+17 3 rank4 index 3
+
+$ python verify_relative_section.py
+PASS: Legendre point, Picard-Fuchs primitive, homogeneous frame, relative boundary forcing, and rank-11 source comparison.
+PASS: complementary Wronskian, both signed (77.6) components, and infinite-order specialization by 2-adic duplication.
+Lift: f5*(0,(s-2)/16) + (i*sqrt(3)/12)*fE*(H,lambda*partial_lambda H).
+
+$ python verify_hurwitz_meridians.py
+  4: PACB -> CAPB, words [0, 1, 0], [0, 1, 0]
+  0: CAPB -> CPBA, words [1, 2, 1, 1], [1, 2, 1, 2]
+ -4: CPBA -> PCBA, words [0], [0]
+-12: PCBA -> PCAB, words [2], [2]
+-16: PCAB -> PACB, words [1], [1]
+  4: E=[[1, 2], [0, 1]], chi=1, raw=[2, 0], canonical=[2, 0]
+  0: E=[[3, 2], [-2, -1]], chi=-1, raw=[4, -2], canonical=[0, 0]
+ -4: E=[[1, 0], [0, 1]], chi=-1, raw=[2, -2], canonical=[0, -2]
+-12: E=[[3, 2], [-2, -1]], chi=1, raw=[0, 0], canonical=[-2, 2]
+-16: E=[[5, 2], [-8, -3]], chi=1, raw=[0, 0], canonical=[-4, 8]
+PASS: physical (b,c,e,g) in units 2*pi/sqrt(3) = [0, 4, -4, -16]
+
+$ python certify_meridians.py
+[JSON stdout in physical_meridians_certified.json]
+
+$ python compare_mixed_transport.py
+s=  4   physical/kappa=[-4.00000000e+00+1.71041837e-14j -1.10959746e-15+5.15138131e-15j]   mixed residual=6.980e-14
+s=  0   physical/kappa=[5.76888806e-16+0.j 0.00000000e+00+0.j]   mixed residual=2.093e-15
+s= -4   physical/kappa=[-2.92290328e-14+7.53032188e-13j  4.00000000e+00-6.81680632e-13j]   mixed residual=3.999e-12
+s=-12   physical/kappa=[ 4.-5.76888806e-14j -4.+1.83835233e-13j]   mixed residual=1.014e-12
+s=-16   physical/kappa=[  8.+2.26140412e-13j -16.-3.29211212e-13j]   mixed residual=1.372e-12
+Maximum absolute mixed residual: 3.9987e-12
+Maximum diagonal-block residual: 6.6748e-14

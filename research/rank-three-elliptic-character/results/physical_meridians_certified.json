@@ -1,0 +1,118 @@
+{
+  "source": "B11_polynomial_gauge.json, rank-three subsystem, base s=6",
+  "based_paths": "upper stems at Im(s)=2, CCW squares of half-width 1",
+  "precision_bits": 232,
+  "degree": 128,
+  "step_length": "1/4",
+  "cauchy_disk_radius": "1/2",
+  "connection_norm_upper_bound_on_disks": "125/6",
+  "each_local_entry_tail_at_most": "2^(-96)",
+  "enclosure": "each isolated scalar is within 2^-40 in complex absolute value of its listed integer",
+  "mixed_unit_literal_77_6": "i*sqrt(3)/6",
+  "mixed_unit_physical": "-8*pi/sqrt(3)",
+  "archived_rank_three_generators_verified": 6,
+  "finite": {
+    "4": {
+      "character": 1,
+      "elliptic": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "mixed_in_units": [
+        1,
+        0
+      ]
+    },
+    "0": {
+      "character": -1,
+      "elliptic": [
+        [
+          3,
+          2
+        ],
+        [
+          -2,
+          -1
+        ]
+      ],
+      "mixed_in_units": [
+        0,
+        0
+      ]
+    },
+    "-4": {
+      "character": -1,
+      "elliptic": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "mixed_in_units": [
+        0,
+        -1
+      ]
+    },
+    "-12": {
+      "character": 1,
+      "elliptic": [
+        [
+          3,
+          2
+        ],
+        [
+          -2,
+          -1
+        ]
+      ],
+      "mixed_in_units": [
+        -1,
+        1
+      ]
+    },
+    "-16": {
+      "character": 1,
+      "elliptic": [
+        [
+          5,
+          2
+        ],
+        [
+          -8,
+          -3
+        ]
+      ],
+      "mixed_in_units": [
+        -2,
+        4
+      ]
+    }
+  },
+  "infinity_in_same_units": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      -4,
+      1
+    ]
+  ]
+}

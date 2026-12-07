@@ -1,5 +1,7 @@
 # Rank-three parabolic obstruction (recovered Section 77, November 4, 2026)
 
+> **7 December 2026.** The four-period comparison posed below has been proved for the restored connection. [Read the exact mixed-meridian theorem](rank-three-elliptic-character/PHYSICAL_MIXED_MERIDIAN_THEOREM.md).
+
 The recovered focused handoff states that the exact eleven-state marked connection contains a rank-four elliptic–Kummer subsystem and a proper invariant rank-three submodule M3, an extension of the quadratic character chi5 by the elliptic rank-two module E.
 
 Theorem 77.1 (as stated in the manuscript): the extension is nonsplit over C(s) and every finite algebraic base change, but locally analytically split at all six punctures.
