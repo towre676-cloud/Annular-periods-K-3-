@@ -1,6 +1,6 @@
 # Rank-three elliptic–character comparison
 
-The physical mixed-meridian constants of the restored connection are exactly $(2\pi/\sqrt3)(0,4,-4,-16)$. A moving nontorsion point on the Legendre curve realizes the extension. Its based Abel integrals compute all six meridians in the canonical zero-meridian splitting. The letters $a,d,f$ in the full four-state extension remain open. [Theorem and arithmetic consequences](PHYSICAL_MIXED_MERIDIAN_THEOREM.md)
+The physical mixed-meridian constants of the restored connection are exactly $(2\pi/\sqrt3)(0,4,-4,-16)$. A moving nontorsion point on the Legendre curve realizes the extension. Its based Abel integrals compute all six meridians in the canonical zero-meridian splitting. The logarithmically weighted integral now gives the remaining three entries in the full extension. [Rank-four theorem](../rank-four-kummer-elliptic/README.md). [Theorem and arithmetic consequences](PHYSICAL_MIXED_MERIDIAN_THEOREM.md)
 
 | Verification | Entry point | What the run establishes |
 |---|---|---|

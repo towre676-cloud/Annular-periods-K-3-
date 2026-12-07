@@ -1,6 +1,6 @@
 # A minimal nonsplit elliptic–character extension inside the marked crossed-box system
 
-> **7 December 2026.** The four-period comparison posed below has been proved for the restored connection. [Read the exact mixed-meridian theorem](PHYSICAL_MIXED_MERIDIAN_THEOREM.md).
+> **7 December 2026.** The four-period comparison posed below has been proved for the restored connection. [Rank-three mixed-meridian theorem](PHYSICAL_MIXED_MERIDIAN_THEOREM.md) · [Full four-state comparison](../rank-four-kummer-elliptic/README.md).
 
 **Exact differential algebra, arithmetic extension classes, and the four-period comparison**  
 **4 November 2026 · Annular / K→3π program**

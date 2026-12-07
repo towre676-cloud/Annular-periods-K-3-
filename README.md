@@ -1,11 +1,13 @@
 # Annular periods and the marked crossed-box connection
 
-The four physical mixed-meridian constants of the restored rank-three elliptic–character connection are now evaluated exactly.
+All seven physical mixed-meridian constants of the restored rank-four elliptic–Kummer connection are known exactly.
 
 $$
-(b,c,e,g)=\frac{2\pi}{\sqrt3}(0,4,-4,-16).
+(a,b,c,d,e,f,g)=\frac{2\pi}{\sqrt3}(-1,0,4,-1,-4,-6,-16).
 $$
 
-The proof constructs a moving point on the Legendre elliptic curve and computes its relative periods by integral braid matrices. A second certificate identifies the same integers directly from the rational differential equation using complex-ball enclosures. [Theorem and proof](research/rank-three-elliptic-character/PHYSICAL_MIXED_MERIDIAN_THEOREM.md) · [Verification programs](research/rank-three-elliptic-character/README.md)
+An explicit function on a double cover of the moving elliptic curve supplies the Kummer logarithm at the marked point. Tracking its weighted Abel integrals gives all six monodromy generators. The group they generate has index **12,288** in the integral block group with Kummer sign and translation block, elliptic block in $SL_2(\mathbb Z)$, and arbitrary integral mixed block. [Four-state theorem and replay](research/rank-four-kummer-elliptic/README.md) · [Arithmetic index](research/rank-four-kummer-elliptic/ARITHMETIC_MONODROMY.md)
 
-The three additional periods for the four-state extension remain open. The connection to the selected physical threshold contour has the hypothesis stated in the restored manuscript. [Original Section 77](research/rank-three-elliptic-character/RANK_THREE_PARABOLIC_OBSTRUCTION_THEOREM.md) · [Archived publication](publication/2026-11-04/README.md) · [Source recovery](SOURCE_STATUS.md)
+The rank-three restriction comes from the ordinary Abel integral of a moving nontorsion point. Its extension class is twice a primitive class in its stated lattice. The full four-state class is primitive after the uniquely specified index-two local splitting correction. [Rank-three theorem](research/rank-three-elliptic-character/PHYSICAL_MIXED_MERIDIAN_THEOREM.md) · [Four-state integral splittings](research/rank-four-kummer-elliptic/INTEGRAL_LATTICE.md)
+
+The arithmetic comparison for the other seven states and the signed physical contour remain open. The connection to the selected physical threshold germ retains the hypothesis in the restored manuscript. [Original Section 77](research/rank-three-elliptic-character/RANK_THREE_PARABOLIC_OBSTRUCTION_THEOREM.md) · [Archived publication](publication/2026-11-04/README.md) · [Source recovery](SOURCE_STATUS.md)

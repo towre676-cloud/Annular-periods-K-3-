@@ -31,23 +31,25 @@ def to_ball(matrix):
                     for row in matrix.tolist()])
 
 
-def source_residues():
+def source_residues(rank=3):
     s = sp.Symbol("s")
     data = json.loads((ROOT / "source/B11_polynomial_gauge.json").read_text())
     b11 = sp.Matrix([[sp.sympify(v, locals={"s": s}) for v in row]
                      for row in data["B11"]])
     gauge = sp.Matrix([[-s/4, 0], [s*(4-s)/128, 1/s]])
-    transform = sp.diag(1, gauge)
-    indices = [5, 9, 10]
+    if rank not in (3, 4):
+        raise ValueError("the elliptic–Kummer block has rank 3 or 4")
+    transform = sp.diag(sp.eye(rank-2), gauge)
+    indices = [5, 9, 10] if rank == 3 else [1, 5, 9, 10]
     a = ((transform.diff(s) + transform*b11.extract(indices, indices))
          * transform.inv()).applyfunc(sp.cancel)
     residues = [a.applyfunc(lambda v: sp.residue(v, s, p)) for p in POLES]
     double = a.applyfunc(lambda v: sp.limit(s**2*v, s, 0))
     restored = sum((r/(s-p) for p, r in zip(POLES, residues)), double/s**2)
-    assert (a-restored).applyfunc(sp.cancel) == sp.zeros(3)
+    assert (a-restored).applyfunc(sp.cancel) == sp.zeros(rank)
 
     def row_norm(m):
-        return max(sum(abs(v) for v in m.row(i)) for i in range(3))
+        return max(sum(abs(v) for v in m.row(i)) for i in range(rank))
 
     # Disks of radius 1/2 centered at least 1 from all poles.
     uniform_bound = 2*sum(row_norm(r) for r in residues) + 4*row_norm(double)
@@ -55,13 +57,14 @@ def source_residues():
     return [to_ball(r) for r in residues], to_ball(double), uniform_bound
 
 
-def transport_builder(residues, double):
+def transport_builder(residues, double, *, order=ORDER):
+    rank = double.nrows()
     # Grid coordinates in this routine are integers in units of 1/4.
     # On each disk, ||Y||_infty <= exp(32/2) < 2^32 for Y(center)=I.
     # Cauchy's inequality bounds the tail after degree N at distance 1/4
     # by 2^32 * sum_{n>N} 2^{-n} = 2^(32-N), entrywise.
-    tail = arb(0, arb(2)**(32-ORDER))
-    error_matrix = acb_mat([[acb(tail, tail)]*3 for _ in range(3)])
+    tail = arb(0, arb(2)**(32-order))
+    error_matrix = acb_mat([[acb(tail, tail)]*rank for _ in range(rank)])
     zero_index = POLES.index(0)
 
     @lru_cache(maxsize=None)
@@ -72,11 +75,11 @@ def transport_builder(residues, double):
         c = acb(a[0], a[1])/4
         h = acb(dx, dy)/4
         denominators = [1/(c-p) for p in POLES]
-        term = eye(3)
+        term = eye(rank)
         total = term
-        simple_series = [acb_mat(3, 3) for _ in POLES]
-        double_series = acb_mat(3, 3)
-        for n in range(ORDER):
+        simple_series = [acb_mat(rank, rank) for _ in POLES]
+        double_series = acb_mat(rank, rank)
+        for n in range(order):
             # Coefficients of Y/(c+h*t-p) and Y/(c+h*t)^2.
             simple_series = [(term-h*old)*inv for old, inv
                              in zip(simple_series, denominators)]
@@ -89,7 +92,7 @@ def transport_builder(residues, double):
         return total + error_matrix
 
     def travel(vertices):
-        value = eye(3)
+        value = eye(rank)
         for (x, y), (xx, yy) in zip(vertices, vertices[1:]):
             x, y, xx, yy = 4*x, 4*y, 4*xx, 4*yy
             assert x == xx or y == yy

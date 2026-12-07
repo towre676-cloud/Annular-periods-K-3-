@@ -1,0 +1,46 @@
+{
+  "physical_integral_basis": "original character-first comparison, before index-two restriction",
+  "row_order": [
+    "X11",
+    "X12",
+    "X21",
+    "X22"
+  ],
+  "number_of_diagonal_relators": 11,
+  "mixed_kernel_column_hnf": [
+    [
+      4,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      8,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      8
+    ]
+  ],
+  "mixed_quotient_smith_factors": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "mixed_index": 1024,
+  "kummer_projection_index": 1,
+  "elliptic_projection_index_in_SL2Z": 12,
+  "full_index_in_block_group": 12288
+}

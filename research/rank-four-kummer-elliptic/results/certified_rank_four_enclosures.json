@@ -1,0 +1,101 @@
+{
+  "kind": "rigorous complex enclosures, no discreteness premise for a,d,f",
+  "precision_bits": 512,
+  "degree": 256,
+  "coefficient_disk_norm_bound": "527/18",
+  "step_length": "1/4",
+  "cauchy_disk_radius": "1/2",
+  "local_tail_bound": "2^(-224)",
+  "kappa": "2*pi/sqrt(3)",
+  "parameters_divided_by_kappa": {
+    "a": "[-1.00000000000000000000000000000000000000000000000000000000000 +/- 8.01e-61] + [+/- 8.01e-61]j",
+    "d": "[-1.00000000000000000000000000000000000000000000000000000000000 +/- 3.65e-60] + [+/- 3.65e-60]j",
+    "f": "[-6.000000000000000000000000000000000000000000000000000000000 +/- 9.39e-59] + [+/- 9.39e-59]j"
+  },
+  "parameter_error_certificates": {
+    "a": {
+      "candidate": -1,
+      "error_below_two_to_minus": 199,
+      "holds": true
+    },
+    "d": {
+      "candidate": -1,
+      "error_below_two_to_minus": 196,
+      "holds": true
+    },
+    "f": {
+      "candidate": -6,
+      "error_below_two_to_minus": 192,
+      "holds": true
+    }
+  },
+  "all_96_entries_match_candidate_within_2_to_minus_180": true,
+  "canonical_matrices": {
+    "4": {
+      "candidate_absolute_error_below_2_to_minus_180": true,
+      "first_mixed_column_in_units_of_kappa": [
+        "[+/- 1.39e-60] + [+/- 1.39e-60]j",
+        "[-1.00000000000000000000000000000000000000000000000000000000000 +/- 8.01e-61] + [+/- 8.01e-61]j"
+      ],
+      "second_mixed_column_in_units_of_kappa": [
+        "[-4.00000000000000000000000000000000000000000000000000000000000 +/- 5.46e-60] + [+/- 5.46e-60]j",
+        "[+/- 3.15e-60] + [+/- 3.15e-60]j"
+      ]
+    },
+    "0": {
+      "candidate_absolute_error_below_2_to_minus_180": true,
+      "first_mixed_column_in_units_of_kappa": [
+        "[+/- 2.35e-60] + [+/- 2.35e-60]j",
+        "[+/- 1.61e-60] + [+/- 1.61e-60]j"
+      ],
+      "second_mixed_column_in_units_of_kappa": [
+        "[+/- 9.23e-60] + [+/- 9.23e-60]j",
+        "[+/- 6.30e-60] + [+/- 6.30e-60]j"
+      ]
+    },
+    "-4": {
+      "candidate_absolute_error_below_2_to_minus_180": true,
+      "first_mixed_column_in_units_of_kappa": [
+        "[+/- 4.74e-60] + [+/- 4.74e-60]j",
+        "[2.00000000000000000000000000000000000000000000000000000000000 +/- 4.97e-60] + [+/- 4.97e-60]j"
+      ],
+      "second_mixed_column_in_units_of_kappa": [
+        "[+/- 8.16e-60] + [+/- 8.16e-60]j",
+        "[4.00000000000000000000000000000000000000000000000000000000000 +/- 8.21e-60] + [+/- 8.21e-60]j"
+      ]
+    },
+    "-12": {
+      "candidate_absolute_error_below_2_to_minus_180": true,
+      "first_mixed_column_in_units_of_kappa": [
+        "[1.0000000000000000000000000000000000000000000000000000000000 +/- 4.79e-60] + [+/- 4.79e-60]j",
+        "[-1.00000000000000000000000000000000000000000000000000000000000 +/- 3.65e-60] + [+/- 3.65e-60]j"
+      ],
+      "second_mixed_column_in_units_of_kappa": [
+        "[4.0000000000000000000000000000000000000000000000000000000000 +/- 2.43e-59] + [+/- 2.43e-59]j",
+        "[-4.0000000000000000000000000000000000000000000000000000000000 +/- 1.88e-59] + [+/- 1.88e-59]j"
+      ]
+    },
+    "-16": {
+      "candidate_absolute_error_below_2_to_minus_180": true,
+      "first_mixed_column_in_units_of_kappa": [
+        "[3.0000000000000000000000000000000000000000000000000000000000 +/- 7.24e-59] + [+/- 7.24e-59]j",
+        "[-6.000000000000000000000000000000000000000000000000000000000 +/- 9.39e-59] + [+/- 9.39e-59]j"
+      ],
+      "second_mixed_column_in_units_of_kappa": [
+        "[8.000000000000000000000000000000000000000000000000000000000 +/- 5.48e-58] + [+/- 5.48e-58]j",
+        "[-16.000000000000000000000000000000000000000000000000000000000 +/- 7.00e-58] + [+/- 7.00e-58]j"
+      ]
+    },
+    "infinity": {
+      "candidate_absolute_error_below_2_to_minus_180": true,
+      "first_mixed_column_in_units_of_kappa": [
+        "[2.0000000000000000000000000000000000000000000000000000000 +/- 2.24e-56] + [+/- 2.24e-56]j",
+        "[-4.000000000000000000000000000000000000000000000000000000 +/- 1.03e-55] + [+/- 1.03e-55]j"
+      ],
+      "second_mixed_column_in_units_of_kappa": [
+        "[+/- 1.18e-56] + [+/- 1.18e-56]j",
+        "[-8.0000000000000000000000000000000000000000000000000000000 +/- 5.38e-56] + [+/- 5.38e-56]j"
+      ]
+    }
+  }
+}
