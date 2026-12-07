@@ -1,0 +1,26 @@
+Fresh replay of the recovered K3PI_RANK3_FOCUSED_HANDOFF.zip (SHA256 ad8b226e886605a4f1be97b3f182240c9afe4338b8c7467287701e08e3f70cf9).
+Commands: python verify_rank3.py && python finite_pcurvature.py
+Both commands exited successfully.
+
+PASS: source matrices; rank3 nonsplitting over every finite algebraic cover; exact half-integral model; 4+3 period filtration; polarization obstruction
+Contradiction at s=-16: -5/8 versus -9/8; difference 1/2
+5 2 rank3 index 2
+5 2 rank4 index 2
+7 1 rank3 index 2
+7 1 rank4 index 3
+7 6 rank3 index 2
+7 6 rank4 index 3
+11 1 rank3 index 2
+11 1 rank4 index 3
+11 2 rank3 index 2
+11 2 rank4 index 3
+13 2 rank3 index 2
+13 2 rank4 index 3
+13 3 rank3 index 2
+13 3 rank4 index 3
+17 2 rank3 index 2
+17 2 rank4 index 3
+17 3 rank3 index 2
+17 3 rank4 index 3
+
+Scope: this is a replay of the focused verifier, not an independent proof review, all-prime p-curvature theorem, or full archive replay. The physical Betti comparison remains open.
