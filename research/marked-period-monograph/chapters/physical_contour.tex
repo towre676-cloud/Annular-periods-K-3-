@@ -1,0 +1,286 @@
+\section{A signed physical coefficient from two successive contour variations}
+\label{sec:physical-signed-contour}
+
+Take unit internal mass, $d=4-2\epsilon$, $t=-s/2$, and the loop measure
+$e^{2\gamma_E\epsilon}(\mu^2)^{2\epsilon}\prod_{a=1}^2 d^d\ell_a/(i\pi^{d/2})$.
+Write $\Delta_a=M_a-1$ for a positive based meridian. At the three-body threshold let
+$V$ be the ordinary germ with scalar component $V_{60}=(s-9)^2+O((s-9)^3)$.
+The based physical variation is $F_0=\Delta_9 I_0=\kappa V_{60}$, where
+$\kappa=-2\pi^2i/3^{15/2}$. The upper-minus-lower spectral discontinuity has the opposite sign.
+The path from the threshold passes through $9.5,9.5+6i,-16+6i$ to
+$s_0=-16+3i/2$. Write $\xi=x+s/4$ and use
+\[
+ \alpha=s(s-4)/16,\qquad \beta=s(s+12)/16,\qquad \gamma=-s/4,
+ \qquad Y^2=(\xi^2-\alpha)(\xi^2-\beta)(\xi^2-\gamma).
+\]
+On $E_2:v^2=z(z-\alpha)(z-\beta)(z-\gamma)$ let $\delta$ be the cycle around $\beta,\gamma$.
+The orientation and sheet are the ones giving $\oint_\delta dz/v$ positive real part at $s_0$
+and leading value $\pi/4$ at $-16$ on the specified upper approach.
+Set $\Pi(s)=\frac12\oint_\delta dz/v$. Either of its genus-two lifts has period
+$\Pi(s)$ for $d\xi/Y$ after matching orientations.
+
+\begin{theorem}\label{thm:signed-physical-constant}
+For the above based three-body germ and the positive $-16$ meridian,
+\[
+ \Delta_{-16}F_0(s)=-2(2\pi i)^3\frac{\Pi(s)}s,
+ \qquad \Delta_{-16}V_{60}(s)=-17496\sqrt3\,\pi\,\frac{\Pi(s)}s.
+\]
+The discrete coefficient follows from the signed relative physical contour and an outward
+interval which separates adjacent half-integers.
+\end{theorem}
+
+\paragraph{The compact physical chart.}
+For $s>9$ write $E=\sqrt s$, $w_\pm=(E\pm1)^2$, $\lambda=(w_--w)(w_+-w)$,
+$k=\sqrt\lambda/(2E)$, and $b=\sqrt{1-4/w}$. The actual cuts $157$ and $346$
+are equal by exchange of the two labelled momentum triples. The threshold contribution in the
+upper-minus-lower convention has the normalization $2\pi i$ for their sum. In the retained
+physical spectral formula its ordinary integrand, before the last angular integrations, is
+\[
+ 2\pi i\int_4^{w_-}\!\int_{-1}^{1}
+ \frac{\sqrt\lambda\,b\,dw\,dv}{s^{3/2}(w-1)\sqrt{1+k^2v^2}}\,U_0,
+ \quad U_0=\frac{1}{sR}\log\frac{T+R}{T-R}.
+\]
+Here $U_0$ is the integral of the remaining Feynman parameter from zero to one.
+With $y=kv$, put
+\[
+ \begin{gathered}
+ p=\frac{(s-1-w)^2-4w}{4s},\qquad H=p-y^2,\qquad T=2+H(1-2/w),\\
+ D^2=1+y^2,\qquad W^2=H(H+4),\qquad R=bW,\qquad
+ g=\frac{T+R}{T-R}.
+ \end{gathered}
+\]
+The physical expression becomes
+\begin{equation}\label{eq:physical-annular-double}
+ \frac{4\pi i}{s^2}\int_{4}^{w_-}\frac{dw}{w-1}
+ \int_{-\sqrt p}^{\sqrt p}\frac{\log g}{D W}\,dy .
+\end{equation}
+Every radical is positive in the original interior and $\log g$ is the real logarithm
+there. The positive based $9$ variation reverses the displayed overall sign. These conventions
+are imposed before continuing the variables to complex values. In particular, at a continued
+point each determination of the logarithm records an integer number of turns around zero.
+
+For completeness the physical threshold persists on the symmetric line. At rest each future cut
+momentum equals $P/3$. The four remaining propagators on the two cuts have product $-81$.
+Near threshold, write the two independent spatial momenta as a common radius times a point of
+$S^5$ in the center-of-mass frame. Energy conservation solves for the square of the radius as
+$(s-9)$ times a positive analytic unit, uniformly on this sphere, since the quadratic kinetic
+energy is positive definite. The noncollinear external directions vary analytically with
+$1+2t/s$ in a neighborhood of zero. The four denominators stay uniformly away from zero.
+The paired angular change of sign removes odd powers of the radius, giving an analytic ordinary
+germ of order two, uniformly in the angle. A derivative with respect to a cut mass can lower the
+order by one, which is restored by the factor $s-9$ on the sole dotted coordinate. This argument
+also applies to the angular derivative in the regular exact-line gauge
+$y=(1-\Pi_0+\eta\Pi_0)\tilde y$ with $\eta=s+2t$ and regular projector $\Pi_0$ near $s=9$.
+Indeed $\Pi_0 y|_{\eta=0}=0$ by the normal equation, and its divided component at zero is its
+normal derivative. Thus the exact-line exponent-two solution and the physical threshold vector
+agree after the scalar normalization by $\kappa$; the archived exact projector has rank one.
+
+\paragraph{The entire outer configuration.}
+Use the two simultaneous covers $D^2=1+y^2$, $W^2=H(H+4)$, and the logarithmic cover of
+$g$ on their complement. Endpoints of a fiber path are allowed above $y=\pm\sqrt p$.
+The identity $T^2-R^2=4(1+H/w)^2$ shows that the only further finite punctures of the
+logarithm lie over $y=\pm\sqrt{p+w}$. All finite marks of the $y$-sphere are consequently
+\[
+ \pm\sqrt p,\quad\pm\sqrt{p+4},\quad\pm i,\quad\pm\sqrt{p+w}.
+\]
+Include infinity as a fixed mark. At every finite $w\ne0,4$ the leading coefficients of
+$T\pm R$ at infinity are nonzero, since $(1-2/w)^2-b^2=4/w^2$.
+For the outer sphere include infinity, $0,4$, the simple pole $1$, and all finite values at
+which the preceding marks coincide. The following square-free factors suffice, with constant
+nonzero multipliers immaterial. The right column specializes them at $s=-16$.
+\[
+\begin{array}{c|c}
+ w,\ w-4,\ w-1&w,\ w-4,\ w-1\\
+ 4sp&w^2+30w+289\\
+ 4s(p+4)&w^2+30w+33\\
+ w-s-1\quad (4s(p+1)=(w-s-1)^2)&w+15\\
+ 4s(p+5)&(w-1)(w+31)\\
+ w+s-1\quad (4s(p+w)=(w+s-1)^2)&w-17\\
+ 4s(p+w+1)&(w-25)(w-9).
+\end{array}
+\]
+The endpoints $w_\pm$ lie in $p=0$. Each listed moving factor has nonvanishing leading
+coefficient in $w$ locally, so no marked point approaches infinity. The factors have only
+one shared root at the central value, namely $w=1$ and the root $N(s)$ of $p+5=0$ near $1$.
+This collision is simple, since $4s(p(s,1)+5)=s(s+16)$ and the $w$-derivative at the
+crossing is $32$. The other roots, including the persistent double expressions whose distinct
+marks were listed only once, stay separated in disjoint discs.
+
+The path integrations give a relative integral chain over the marked outer sphere with
+coefficients in the relative integral one-chains of the loaded fiber, taken modulo homology.
+The logarithm can equivalently be carried as a coordinate on the pullback of
+$\exp:\mathbb C\to\mathbb C^*$ by $g$. This construction applies after any continuation
+of the initial chain, since isotopies lift integrally. Away from the colliding disc, choose
+the outer trivialization by continuously moving its distinct marked points, then move the
+listed $y$-marks in each fiber. Covering continuation fixes the square roots and the logarithm
+starting from any chosen loaded sheet. At points with $g$ regular and nonzero, its local
+logarithm varies analytically over the parameter disc. Thus a small circuit of $s=-16$ has
+no additional loading outside the indicated braid. The integration endpoints are among the
+separated marks. They may be truncated in disjoint discs and joined back by their original
+endpoint germs; the discs and the germs can be transported through the parameter disc.
+Equivalently, this uses relative paths with tangential endpoint determinations. No endpoint
+is inside the disc of the collision. An outer and an inner mark at infinity can be kept fixed
+throughout since all paths defining the chain have compact representatives after these endpoint
+choices.
+
+\paragraph{The pole extracts an integral angular variation.}
+Choose a common point on the boundary of the colliding outer disc, and positive geometric
+loops $P$ about its fixed pole and $N$ about its moving mark. The coefficient monodromy of
+$P$ is the identity, since the loaded angular curve extends over $w=1$ for $s\ne-16$.
+Write $U$ for the coefficient monodromy of $N$. A complete turn of the two outer marks
+conjugates both generators by $P N$, in the orientation with their product fixed. On a
+loaded path the two traversals of a path and its inverse cancel when the intervening local
+monodromy is the identity. Hence the change of a $P$-loop is a $P$-loop with coefficient
+$(U-1)c$, up to the convention for acting on coefficients. For an $N$-loop one may write
+$(PN)N(PN)^{-1}=PNP^{-1}$, giving a $P$-loop with coefficient $(1-U)c$. Inverting the
+braid gives the same integral image since $U$ is an integral automorphism. Outside paths and
+boundary arcs are fixed. Cutting any participating relative chain into outer loops and paths
+therefore expresses its variation as pole circles with coefficients in
+$(U-1)H_1(\text{loaded angular fiber},\text{endpoints};\mathbb Z)$.
+The residue of each such circle is exactly $2\pi i$ times its angular integral at $w=1$.
+This is an outer winding of the original phase-space chain.
+
+\paragraph{The angular variation extracts the logarithmic loading.}
+At $p=-5$ the angular roots $\pm\sqrt{p+4}$ meet $\pm i$, each in its own disc. The
+remaining marks and the endpoints are outside those discs. In one disc the two square roots,
+after multiplication by nonvanishing analytic units, satisfy $u^2=y-a$, $v^2=y-b$.
+Their joint cover is the annulus $u^2-v^2=b-a$. A simple turn gives a Dehn twist. On its
+logarithmic cover, each lifted annulus carries a single analytic logarithm since $T=6$,
+$R=0$ at $(s,w)=(-16,1)$ and $g$ is close to $1$. The lifts are indexed by
+$n\in\mathbb Z$, and on each
+\[
+ \log g=2\pi i n+2\operatorname{atanh}(R/T).
+\]
+The relative variation of a crossing arc is an integral multiple of the corresponding closed
+vanishing loop, by cutting the arc at the two boundary circles of the annulus. The second
+summand above divided by $W$ is holomorphic in $y$ and descends to the $D$-cover.
+That double cover of the disc is itself a disc, because it has just the one branch mark
+$D=0$. Its holomorphic differential has zero integral on the projected closed loop. Thus
+each contribution is exactly $2\pi i n$ times a compact vanishing period of $dy/(DW)$.
+Projection from the joint cover to $(DW)^2=(1+y^2)(p-y^2)(p+4-y^2)$ has integral degree
+on circles. This already suffices; no choice of primitive integral basis of the full
+uncut differential equation enters the computation.
+
+\begin{proof}[Proof of Theorem~\ref{thm:signed-physical-constant}]
+At the residue $w=1$ substitute $y=2\xi/\sqrt s$. The three factors in the angular
+radicand become $4(\xi^2-\gamma)/s$, $-4(\xi^2-\alpha)/s$,
+$-4(\xi^2-\beta)/s$, respectively. Consequently
+\[
+ \frac{dy}{DW}=\pm\frac{s}{4}\frac{d\xi}{Y}.
+\]
+The two nodal disks give the two lifts of the same $\beta$--$\gamma$ vanishing cycle.
+Both integrals of the scalar form equal $\Pi(s)$ up to orientation. Combining the outer
+and inner factors of $2\pi i$ with the physical coefficient $4\pi i/s^2$ proves
+\[
+ \Delta_{-16}F_0(s)=r\,(2\pi i)^3\frac{\Pi(s)}s,
+ \qquad r\in\tfrac12\mathbb Z.
+\]
+The sign convention for the three-body variation changes only the sign of this lattice.
+At $s_0$, form $r=\kappa s_0\Delta_{-16}V_{60}(s_0)/((2\pi i)^3\Pi(s_0))$.
+The outward transport enclosure from the exact-line certificate and an independent
+convergent evaluation of $\Pi(s_0)$ place $r$ within $10^{-20}$ of $-2$.
+There is only one half-integer in this disc. Finally $-2(2\pi i)^3/\kappa
+=-2^3 3^7\sqrt3\,\pi$.
+\end{proof}
+
+\paragraph{A local check of scale.}
+At $w=1,s=-16$, the square of the angular denominator is
+$(1+y^2)^2(5+y^2)$. The residues have absolute value $1/4$, and a quotient
+vanishing period tends to $\pm\pi/2$. Together with the two residue and logarithm
+factors this gives the elementary scale $\pi^4i/32$ up to sign.
+The sign in this quantum is fixed by the prescribed connector and
+comparison cycle. The net amplitude at each node can be separated
+using the angular involution below.
+
+\begin{corollary}[Integral periods of every continued marked history]\label{cor:physical-all-marked}
+For any continuation word $g$ on the symmetric line, take the same upper connector to $s_0$,
+apply the same nodal meridian to $gF_0$, and define $r(g)$ by
+\[
+ \Delta_{-16}(gF_0)=r(g)(2\pi i)^3\Pi(s)/s.
+\]
+Then $r(g)\in 2\mathbb Z$. In particular all normalized moments $n(g)=r(g)/2$ are integers,
+including $n(1)=-1$.
+\end{corollary}
+\begin{proof}
+The successive contour computation applies to every integral relative loaded chain produced
+by continuation. Any specified word in the regular punctured line can be represented by a
+path avoiding the finitely many additional roots of the outer discriminants and resultants.
+Isotopies and lifted logarithms provide an integral history on that complement. Extra regular
+points can be removed from a representative by deformation for the physical differential system.
+
+Two factors of two sharpen the preceding half-integral estimate. On the joint angular annulus
+write $z=u+v$, so that $u-v=(b-a)/z$. The involution $(u,v)\mapsto(-u,-v)$ sends
+$z\mapsto-z$; its quotient, which retains the product $uv$, has local coordinate $z^2$.
+Its restriction to the vanishing circle has degree two. Thus even a general integral loaded
+angular chain has $r\in\mathbb Z$ after the outer variation. Next add the points above $y=0$
+to the relative endpoint set. They introduce no new singular value of $w$; collisions can occur
+only when $p$, $p+4$, or $p+w$ vanishes, which were all included. Let
+$\iota:(y,D,W,\log g)\mapsto(-y,D,W,\log g)$ on the angular family and use the same $w$.
+The original physical path is the integral difference $a-\iota a$, where $a$ runs from $0$
+to $+\sqrt p$ with the original positive radicals and logarithm. The two loads agree at zero.
+Every subsequent continuation and variation preserves this difference because $\iota$ is defined
+over the whole parameter family. The physical angular differential has pullback equal to its
+negative under $\iota$. Its continued and varied integral on $a-\iota a$ is twice the one on
+$a$. This gives the second factor and proves the assertion for arbitrary words.
+\end{proof}
+
+The archived rank computation uses exact-line loops $B_a$ about
+$9,4,1,0,-1,-4,-9,-12,-16$. Its Hankel array has entries $n(ab)$ for a list of ninety
+words, and the nine inserted arrays have entries $n(aB_jb)$. Corollary~\ref{cor:physical-all-marked}
+identifies the integer in every outward interval of radius less than $1/2$. In the eleven-by-eleven
+minor selected in the original certificate, the determinant is nonzero. The previously verified
+rational twelve-state projection and the threshold-selected invariant hyperplane bound the
+observable dimension by eleven. As a result, those eleven columns and eleven readouts are bases
+of the complex marked realization and its dual. Their integer table and generator insertions
+determine the true action by ordinary matrix multiplication. In the archived basis the nine
+matrices are in $\mathrm{GL}_{11}(\mathbb Z)$, agree with the integral candidate matrices entry
+by entry, and generate the actual marked representation. Indeed the table gives an isomorphism
+after tensoring with $\mathbb C$, and the insertions uniquely characterize each endomorphism
+under that isomorphism. This conclusion concerns the rank-eleven cyclic observable quotient.
+The original $38$-component transport supplies the marked series used for the comparison.
+
+\paragraph{Source bridge and reproducibility.}
+There is an independent rational check of the upper bound used here. From the regular
+$38$-state line frame, the five top coordinates first undergo the inverse physical cut gauge
+and the binomial change $x\mapsto x+s/4$. Write $N$ for the top residue and $C_{-2}$ for
+the coefficient of $(s+16)^{-2}$ from the lower coordinates after that change. Subtract
+$(N-1)C_{-2}Y_{\rm low}/(s+16)$ from the five transformed upper coordinates. The resulting
+matrix agrees in every entry with the original Fuchsian $38$-state source, whose residue
+$R$ at $-16$ has $R^2=0$ and rank two. The archived even adjoint is exactly the first
+upper row of $R$. A rational $12$-by-$38$ matrix $Q$ satisfies $Q'+QA=B_{12}Q$ and
+has an identity column minor. Its value at $-16$ factors the even adjoint. The kernel
+connection has nilpotent residue, hence an analytic horizontal adjoint on this kernel is
+uniquely specified by its initial value there: the coefficient recursions at degree $k>0$
+invert $k$ plus a nilpotent operator. Consequently the entire varying readout factors through
+$Q$. The polynomial covector $d$ of the twelve-dimensional quotient satisfies
+$d'+dB_{12}=(s-1)d/(2s(s+1))$. Its pullback $dQ$ has precisely sixteen nonzero entries,
+all polynomial and supported on lower coordinates, which both frame changes fix. Their
+$O((s-9)^2)$ threshold behavior forces $dQY=0$, since the scalar covector equation is
+ordinary at $s=9$. Restriction to its kernel reproduces all $121$ entries of the polynomial
+rank-eleven gauge. This proves the boundary-selected upper bound directly from rational
+identities and the physical germ.
+
+The archival replay multiplies the $38$-dimensional connector and meridian enclosures and
+checks the real part of every one of the $81000$ marked entries has a unique integer, with
+zero enclosed by its imaginary part. It tests those integers against the proposed matrices
+without executing archived code. The exact minor determinant is $95551488$, and the nonzero
+Smith invariants are $1,1,1,1,1,2,2,4,4,4,72$. For the scalar scale alone, the comparison
+$\Pi(s_0)$ can independently be computed by a Laurent series of the $z$-circle centered
+at $c=(\beta+\gamma)/2$. With $w=(\beta-\gamma)/2$, both $|w/c|$ and $|w/(c-\alpha)|$
+are below $1/5$. The tail after the $m=50$ even coefficient is bounded by
+$\sum_{m>50}(2m+1)5^{-2m}$ before the constant prefactor. Combining this series with the
+archived interval product gives $|r+2|<7.28\times10^{-28}$. The time-stepping error bounds
+for the original transitions are inherited from the archived outward Taylor transport.
+
+\paragraph{The net contribution of each labeled node.}
+Pair the two orientations using $\iota$ and compare their scalar
+forms against the same $\Pi$. In the decomposition $a-\iota a$ the
+two local coefficients of $a$ can differ. The contribution from
+$\iota a$ interchanges them and the differential supplies the second
+minus sign. Hence the two node contributions to the summed cuts are
+equal; each has coefficient $r(1)/2=-1$. Each original labeled cut
+is half of the doubled physical expression on the symmetric line.
+The individual labeled-cut, individual-node scalar coefficient is
+therefore $-1/2$ in the total-cut period units. These numbers measure
+the net loaded integrals; a finer intersection decomposition would
+resolve the separate logarithmic sheets and crossings.

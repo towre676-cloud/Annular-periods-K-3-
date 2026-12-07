@@ -1,0 +1,34 @@
+\section{A primitive integral marking of the sunrise cusp extension}
+\label{sec:sunrise-cusp-marking}
+Let $p=s(s-1)(s-9)$. In the flux coordinates $Y=(y,p y')^{\mathsf T}$ the positive sunrise period satisfies $(p y')'+(s-3)y=0$. The extension from this block to the invariant line has $Z'=qY$, where direct rational transformation of the original eleven-state matrix gives
+\[
+ q=\left(\frac{(s-9)(s-1)(71s^2+218s+99)}{10(s+1)^2},
+ \frac{213s^3-102s^2-1319s-480}{10s(s+1)^2}\right).
+\]
+\begin{proposition}\label{prop:sunrise-cusp-marking}
+The three-state local system descends to $\mathbb P^1\setminus\{0,1,9,\infty\}$. Its only nonzero local extension class is at infinity. If its primitive invariant elliptic period there is oriented to have leading term $2\pi i/s$, the corresponding additive translation is $144(2\pi i)^2$. Dividing the invariant coordinate by this constant gives a primitive integral extension marking.
+\end{proposition}
+\begin{proof}
+Write $A=\left(\begin{smallmatrix}0&1/p\\3-s&0\end{smallmatrix}\right)$. At $-1$ the double and simple coefficients of the row $q$ are
+\[
+ d=(-96,-262/5),\qquad e=(1048/5,-24/5),\qquad e+dA(-1)=0.
+\]
+Replacing $Z$ by $Z-HY$ with $H=-d/(s+1)$ eliminates the double and simple poles of $q-H'-HA$. All other points away from the four sunrise cusps were already regular. At each finite cusp the invariant solution $y$ is holomorphic, as are $q_1$ and $p q_2$. Thus the trace $qY\,ds$ has zero residue on the invariant vector. Since the local coinvariant line of the dual representation is detected by this trace, the extension splits locally at all three finite cusps.
+
+At infinity put $z=1/s$. The cubic is $Y_c^2=X\big(X^2+(s^2-6s-3)X/4+s\big)$. Substitution $x=z^2X$, $v=z^3Y_c$ gives limiting equation $v^2=x^2(x+1/4)$ and $dX/(2Y_c)=z\,dx/(2v)$ along the fiber. The nodal residue of $dx/(2v)$ has absolute value one. With the stated orientation, integrating over a primitive vanishing cycle gives $2\pi i$ times the Frobenius solution $y_0=z(1+3z+15z^2+93z^3+\cdots)$. Its coefficients follow directly from the scalar equation. In the positively oriented parameter $z$ the forcing has principal part
+\[
+ q(y_0,p y_0')^{\mathsf T}\,ds=
+ \left(\frac{71}{5z^3}-\frac{959}{10z^2}+\frac{144}{z}+O(1)\right)dz.
+\]
+The residue theorem gives the asserted period of the primitive.
+
+For clarity, choose distinguished modular meridians with cusp slopes $1/3,1/2,\infty,0$ over $0,1,9,\infty$, respectively. The $\Gamma_1(6)$ sunrise uniformization gives these slopes and the widths $2,3,1,6$ \cite{bloch}. For a primitive cusp column $(a,c)^{\mathsf T}$ of width $w$, set
+\[
+ A(a,c,w)=\begin{pmatrix}1-acw&a^2w\\-c^2w&1+acw\end{pmatrix}.
+\]
+Form the four matrices $\left(\begin{smallmatrix}A&0\\q_j&1\end{smallmatrix}\right)$ in the above cusp order, using bottom rows
+\[
+ q_0=q_1=(0,0),\qquad q_9=(0,-1),\qquad q_\infty=(-6,1).
+\]
+Their product is the identity. The first three rows restrict to zero on the primitive invariant vectors and are integral local coboundaries there. The last row takes the value one on $(0,1)^{\mathsf T}$. This class has the normalized local restrictions just computed. In fact the parabolic cohomology of the dual sunrise representation vanishes: the irreducible rank-two local system has no invariants, and its four unipotent cusp fixed spaces each have dimension one. The parabolic Euler formula gives $2(4-2)-4=0$. Consequently two classes with identical local restrictions agree globally. Evaluating to one on a primitive local invariant also proves the integral class is primitive.
+\end{proof}

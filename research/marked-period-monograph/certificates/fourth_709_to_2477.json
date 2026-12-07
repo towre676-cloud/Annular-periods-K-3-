@@ -1,0 +1,3631 @@
+{
+  "source_SHA256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "prime_bounds_inclusive": [
+    709,
+    2477
+  ],
+  "mode": "fourth",
+  "ranks_are_powers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "records": [
+    {
+      "prime": 709,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 719,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 727,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 733,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 739,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 743,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 751,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 757,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 761,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 769,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 773,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 787,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 797,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 809,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 811,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 821,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 823,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 827,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 829,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 839,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 853,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 857,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 859,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 863,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 877,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 881,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 883,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 887,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 907,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 911,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 919,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 929,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 937,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 941,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 947,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 953,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 967,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 971,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 977,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 983,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 991,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 997,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1009,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1013,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1019,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1021,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1031,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1033,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1039,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1049,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1051,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1061,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1063,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1069,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1087,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1091,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1093,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1097,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1103,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1109,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1117,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1123,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1129,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1151,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1153,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1163,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1171,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1181,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1187,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1193,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1201,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1213,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1217,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1223,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1229,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1231,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1237,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1249,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1259,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1277,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1279,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1283,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1289,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1291,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1297,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1301,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1303,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1307,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1319,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1321,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1327,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1361,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1367,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1373,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1381,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1399,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1409,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1423,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1427,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1429,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1433,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1439,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1447,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1451,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1453,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1459,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1471,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1481,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1483,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1487,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1489,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1493,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1499,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1511,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1523,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1531,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1543,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1549,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1553,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1559,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1567,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1571,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1579,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1583,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1597,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1601,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1607,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1609,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1613,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1619,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1621,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1627,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1637,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1657,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1663,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1667,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1669,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1693,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1697,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1699,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1709,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1721,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1723,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1733,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1741,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1747,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1753,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1759,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1777,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1783,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1787,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1789,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1801,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1811,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1823,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1831,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1847,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1861,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1867,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1871,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1873,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1877,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1879,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1889,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1901,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1907,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1913,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1931,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1933,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1949,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1951,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1973,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1979,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1987,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1993,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1997,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 1999,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2003,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2011,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2017,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2027,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2029,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2039,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2053,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2063,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2069,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2081,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2083,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2087,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2089,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2099,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2111,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2113,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2129,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2131,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2137,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2141,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2143,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2153,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2161,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2179,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2203,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2207,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2213,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2221,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2237,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2239,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2243,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2251,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2267,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2269,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2273,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2281,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2287,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2293,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2297,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2309,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2311,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2333,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2339,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2341,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2347,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2351,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2357,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2371,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2377,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2381,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2383,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2389,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2393,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2399,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2411,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2417,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2423,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2437,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2441,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2447,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2459,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2467,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2473,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    },
+    {
+      "prime": 2477,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    }
+  ]
+}

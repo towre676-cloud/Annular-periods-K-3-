@@ -1,0 +1,113 @@
+\section{Constant ranks of the first two curvature powers}
+\label{sec:constant-first-ranks}
+
+\begin{theorem}
+At every sufficiently large good prime the ranks of $\Psi_{11}$ and
+$\Psi_{11}^2$ on \emph{every} regular geometric fiber are seven and
+three. Thus, once fourth-power vanishing is known, the pointwise
+Jordan partition can change only at $s^2=-9$. At each such point it
+is $(4,3,2,2)$ if the cube survives and $(3,3,3,2)$ if it vanishes.
+\end{theorem}
+\begin{proof}
+The Hasse-dual projection of the outgoing $\eta^{\oplus2}\to E$
+curvature has rank one at every regular point. This admits a direct
+calculation without specializing an unspecified rational frame. Put
+$r=2(s+6)$ and $G(s)=s^q H_E(S)$ in the notation of
+Section~\ref{sec:residual-divisor}. For the two scalar forcings
+$f_i$ of the outgoing $\eta$ equations, computed from the original
+matrix by eliminating its elliptic derivative coordinate, write
+$R_i=rf_i$. Their partial fractions are
+\begin{align*}
+ R_1={}&\frac{25s^3}{512}+\frac{75s^2}{256}-\frac{383s}{128}
+ -\frac{193}{64}-\frac{1315}{32(s+6)}+\frac{3945}{8(s+6)^2},\\
+ R_2={}&\frac{3s}{1024}-\frac{55}{512}
+ +\frac1{6(s+12)}+\frac{32}{(s+12)^2}
+ +\frac{1025}{768(s+6)}-\frac{1025}{64(s+6)^2}+\frac7{24s}.
+\end{align*}
+On the elliptic subbundle the horizontal covector in the flux
+frame is $(-S(S-64)\partial_SH_E,H_E)$. It is primitive at each
+regular point, including the branch $s=-6$, since the Legendre
+flux is taken in $S$. The derivative of its pairing with a lift
+of the horizontal character $s^q$ is $G R_i$ up to an exact
+differential. Indeed the scalar Sturm equation has right-hand
+side $f_i s^q$ in the variable $S$ and its Wronskian pairing
+differentiates to $H_E f_i s^q\,dS$. Thus the two projected
+curvatures in these horizontal character coordinates are the
+negative $p$th powers of the scalars $\mathcal C(GR_i)$.
+
+Both these scalars are constants. At $s=-6$, one has
+$G'(-6)=G(-6)/12$, since $S'=0$ and $q\equiv-1/2$. At $s=-12$,
+$H_E(0)=(-64)^q$ and
+$(\partial_SH_E/H_E)(0)=-q(q+1)/64=1/256$ imply
+$G'(-12)=-G(-12)/192$. Substitution in the displayed fractions
+cancels all simple residues. The possible pole at zero disappears
+since $G$ is divisible by $s^q$. All remaining pole parts are
+double poles with zero residue and hence exact. The polynomial
+parts have degree at most $3q+3<2p-1$ for $p>5$.
+Cartier therefore returns just the coefficient of $s^{p-1}$ in
+each polynomial part, a constant. The generic Cartier comparison
+in Section~\ref{sec:universal-residual} shows these two constants
+are not both zero. The incoming character coordinates and the
+primitive elliptic covector only change by units on the regular
+base. The quotient map to $E/E_0$ is consequently nonzero there
+pointwise. This reasoning also covers any zero of the first
+coordinate of the elliptic Hasse vector.
+
+The positive and reflected sunrise curvatures have rank one at
+all regular points by the primitive Hasse formulas. The three
+successive kernel tests in Section~\ref{sec:universal-residual}
+also remain nonzero. On $P_0$ the trivial-line test is a nonzero
+constant multiple of $h_{p-1}$; on $M_0$ the $\eta$ test is a
+nonzero constant vector times $s^{q-p}$. The $c_1\to c_5$ test
+is Cartier of $8\,d\log(s+w)$, which in the base coordinate has
+coefficient $8/w$ with $w^2=s^2-16$, a unit at every regular
+point. Thus each fiber's kernel lies in the six-dimensional space
+$\eta^{\oplus2}+\langle1,c_5\rangle+E$ mapping to $E$. The
+preceding paragraph supplies a direction outside $E_0$.
+
+To supply the direction $E_0$, first consider the unmarked elliptic
+curvature. The elliptic plane is the Legendre family in
+$m=1-64/[s(s+12)]$ after an invertible algebraic rescaling. On
+the smooth Legendre parameter line its curvature has rank one
+everywhere: its logarithmic Kodaira--Spencer is an isomorphism
+there, or equivalently its rank-one curvature is the outer product
+of its primitive Hasse vectors times a unit. Under pullback by
+$m(s)$ it therefore has rank one except at $s=-6$, and is zero
+there. At $s=-6$ use instead $c_5\to E$, the Abel extension of
+the physical point $P$ after the unramified sign base change. The
+unmarked family $Y^2=X(X-S)(X-S+64)$ is constant to first order
+there, since $S'=0$. The section $O$ has zero velocity and $P$
+has nonzero velocity, since
+\[
+ X'_P(-6)=48,\qquad Y_P(-6)=240u,\qquad u^2=-36.
+\]
+The pointed Kodaira--Spencer class of $(E;O,P)$ is nonzero: in
+the sequence from $0\to T_E(-O-P)\to T_E\to T_E|_{O,P}\to0$
+it is the connecting image of these velocities, and a global
+translation vector field cannot take zero at $O$ and a nonzero
+value at $P$. Its cup map
+$H^0(\Omega_E^1(O+P))\to H^1(\mathcal O_E)$ is nonzero.
+Indeed Serre duality pairs the Kodaira--Spencer class with
+$H^0((\Omega_E^1)^{\otimes2}(O+P))$, and multiplication by an
+invariant differential identifies this latter space with
+$H^0(\Omega_E^1(O+P))$. Katz's logarithmic
+curvature--Kodaira--Spencer theorem \cite[Thm.~3.2]{katz1972} identifies this degree-one
+cup map, after Frobenius pullback and up to sign, with the graded
+curvature of $H^1(E\setminus\{O,P\})$ on the conjugate
+filtration. The smooth two-pointed curve has locally free Hodge
+terms and degeneration in degree one; its two nonzero conjugate
+degrees leave no further quotient in this calculation. Dually,
+the Abel relative-period module also has nonzero curvature at
+this fiber. Its absolute and character diagonal curvatures are
+zero there, so the nonzero arrow from $c_5$ supplies the direction
+$E_0$. The comparison to the cubic extension is regular at this
+point, as seen in the explicit Abel section gauge with correction
+$(0,(s-2)/16)^t$.
+
+The six-dimensional space therefore maps onto the two-dimensional
+plane at every regular point; the full kernel has dimension four.
+Hence the square has rank at least $7-4=3$ fiberwise, and it has
+rank at most three by generic rank and regularity. The seven-state
+cube and the generic Jordan partition now give the alternatives
+in the statement.
+\end{proof}

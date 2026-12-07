@@ -1,0 +1,32 @@
+{
+  "source_SHA256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "gauge": "triangular",
+  "prime_bounds_inclusive": [
+    467,
+    467
+  ],
+  "mode": "fourth",
+  "ranks_are_powers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "records": [
+    {
+      "prime": 467,
+      "site_count": 77,
+      "largest_site": 80,
+      "cube_witness": {
+        "point": 2,
+        "ranks": [
+          7,
+          3,
+          1,
+          0
+        ]
+      },
+      "generic_index": 4
+    }
+  ]
+}

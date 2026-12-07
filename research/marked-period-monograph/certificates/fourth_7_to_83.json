@@ -1,0 +1,193 @@
+{
+  "source_SHA256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "prime_bounds_inclusive": [
+    7,
+    83
+  ],
+  "mode": "polynomial",
+  "ranks_are_powers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "records": [
+    {
+      "prime": 7,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 11,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 13,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 17,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 19,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 23,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 29,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 31,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 37,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "prime": 41,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 43,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 47,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 53,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 59,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 61,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 67,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 71,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 73,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 79,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    },
+    {
+      "prime": 83,
+      "generic_index": 4,
+      "regular_cube_content_coefficients": [
+        1
+      ]
+    }
+  ]
+}

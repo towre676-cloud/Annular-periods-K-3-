@@ -1,0 +1,521 @@
+{
+  "regular_ramification": {
+    "s": -6,
+    "c": "-17/8",
+    "w_polynomial": "w**2 + 3*w + 1"
+  },
+  "odd_intermediate_abscissa_polynomial": "x**2 - 7*x + 1",
+  "even_intermediate_abscissa_polynomial": "x**2 + 3*x + 1",
+  "linear_modular_indices": [
+    1,
+    3,
+    8,
+    12
+  ],
+  "denominator_checks": [
+    {
+      "N": 2,
+      "genus": 1,
+      "distinct_abscissas": 2,
+      "absolute_group_dimension": 3,
+      "relative_translation_rank": 2,
+      "relative_group_dimension": 5
+    },
+    {
+      "N": 3,
+      "genus": 2,
+      "distinct_abscissas": 6,
+      "absolute_group_dimension": 3,
+      "relative_translation_rank": 4,
+      "relative_group_dimension": 7
+    },
+    {
+      "N": 4,
+      "genus": 3,
+      "distinct_abscissas": 4,
+      "absolute_group_dimension": 6,
+      "relative_translation_rank": 6,
+      "relative_group_dimension": 12
+    },
+    {
+      "N": 5,
+      "genus": 4,
+      "distinct_abscissas": 10,
+      "absolute_group_dimension": 6,
+      "relative_translation_rank": 8,
+      "relative_group_dimension": 14
+    },
+    {
+      "N": 6,
+      "genus": 5,
+      "distinct_abscissas": 6,
+      "absolute_group_dimension": 9,
+      "relative_translation_rank": 10,
+      "relative_group_dimension": 19
+    },
+    {
+      "N": 7,
+      "genus": 6,
+      "distinct_abscissas": 14,
+      "absolute_group_dimension": 9,
+      "relative_translation_rank": 12,
+      "relative_group_dimension": 21
+    },
+    {
+      "N": 8,
+      "genus": 7,
+      "distinct_abscissas": 8,
+      "absolute_group_dimension": 12,
+      "relative_translation_rank": 14,
+      "relative_group_dimension": 26
+    },
+    {
+      "N": 9,
+      "genus": 8,
+      "distinct_abscissas": 18,
+      "absolute_group_dimension": 12,
+      "relative_translation_rank": 16,
+      "relative_group_dimension": 28
+    },
+    {
+      "N": 10,
+      "genus": 9,
+      "distinct_abscissas": 10,
+      "absolute_group_dimension": 15,
+      "relative_translation_rank": 18,
+      "relative_group_dimension": 33
+    },
+    {
+      "N": 11,
+      "genus": 10,
+      "distinct_abscissas": 22,
+      "absolute_group_dimension": 15,
+      "relative_translation_rank": 20,
+      "relative_group_dimension": 35
+    },
+    {
+      "N": 12,
+      "genus": 11,
+      "distinct_abscissas": 12,
+      "absolute_group_dimension": 18,
+      "relative_translation_rank": 22,
+      "relative_group_dimension": 40
+    },
+    {
+      "N": 13,
+      "genus": 12,
+      "distinct_abscissas": 26,
+      "absolute_group_dimension": 18,
+      "relative_translation_rank": 24,
+      "relative_group_dimension": 42
+    },
+    {
+      "N": 14,
+      "genus": 13,
+      "distinct_abscissas": 14,
+      "absolute_group_dimension": 21,
+      "relative_translation_rank": 26,
+      "relative_group_dimension": 47
+    },
+    {
+      "N": 15,
+      "genus": 14,
+      "distinct_abscissas": 30,
+      "absolute_group_dimension": 21,
+      "relative_translation_rank": 28,
+      "relative_group_dimension": 49
+    },
+    {
+      "N": 16,
+      "genus": 15,
+      "distinct_abscissas": 16,
+      "absolute_group_dimension": 24,
+      "relative_translation_rank": 30,
+      "relative_group_dimension": 54
+    },
+    {
+      "N": 17,
+      "genus": 16,
+      "distinct_abscissas": 34,
+      "absolute_group_dimension": 24,
+      "relative_translation_rank": 32,
+      "relative_group_dimension": 56
+    },
+    {
+      "N": 18,
+      "genus": 17,
+      "distinct_abscissas": 18,
+      "absolute_group_dimension": 27,
+      "relative_translation_rank": 34,
+      "relative_group_dimension": 61
+    },
+    {
+      "N": 19,
+      "genus": 18,
+      "distinct_abscissas": 38,
+      "absolute_group_dimension": 27,
+      "relative_translation_rank": 36,
+      "relative_group_dimension": 63
+    },
+    {
+      "N": 20,
+      "genus": 19,
+      "distinct_abscissas": 20,
+      "absolute_group_dimension": 30,
+      "relative_translation_rank": 38,
+      "relative_group_dimension": 68
+    },
+    {
+      "N": 21,
+      "genus": 20,
+      "distinct_abscissas": 42,
+      "absolute_group_dimension": 30,
+      "relative_translation_rank": 40,
+      "relative_group_dimension": 70
+    },
+    {
+      "N": 22,
+      "genus": 21,
+      "distinct_abscissas": 22,
+      "absolute_group_dimension": 33,
+      "relative_translation_rank": 42,
+      "relative_group_dimension": 75
+    },
+    {
+      "N": 23,
+      "genus": 22,
+      "distinct_abscissas": 46,
+      "absolute_group_dimension": 33,
+      "relative_translation_rank": 44,
+      "relative_group_dimension": 77
+    },
+    {
+      "N": 24,
+      "genus": 23,
+      "distinct_abscissas": 24,
+      "absolute_group_dimension": 36,
+      "relative_translation_rank": 46,
+      "relative_group_dimension": 82
+    },
+    {
+      "N": 25,
+      "genus": 24,
+      "distinct_abscissas": 50,
+      "absolute_group_dimension": 36,
+      "relative_translation_rank": 48,
+      "relative_group_dimension": 84
+    },
+    {
+      "N": 26,
+      "genus": 25,
+      "distinct_abscissas": 26,
+      "absolute_group_dimension": 39,
+      "relative_translation_rank": 50,
+      "relative_group_dimension": 89
+    },
+    {
+      "N": 27,
+      "genus": 26,
+      "distinct_abscissas": 54,
+      "absolute_group_dimension": 39,
+      "relative_translation_rank": 52,
+      "relative_group_dimension": 91
+    },
+    {
+      "N": 28,
+      "genus": 27,
+      "distinct_abscissas": 28,
+      "absolute_group_dimension": 42,
+      "relative_translation_rank": 54,
+      "relative_group_dimension": 96
+    },
+    {
+      "N": 29,
+      "genus": 28,
+      "distinct_abscissas": 58,
+      "absolute_group_dimension": 42,
+      "relative_translation_rank": 56,
+      "relative_group_dimension": 98
+    },
+    {
+      "N": 30,
+      "genus": 29,
+      "distinct_abscissas": 30,
+      "absolute_group_dimension": 45,
+      "relative_translation_rank": 58,
+      "relative_group_dimension": 103
+    },
+    {
+      "N": 31,
+      "genus": 30,
+      "distinct_abscissas": 62,
+      "absolute_group_dimension": 45,
+      "relative_translation_rank": 60,
+      "relative_group_dimension": 105
+    },
+    {
+      "N": 32,
+      "genus": 31,
+      "distinct_abscissas": 32,
+      "absolute_group_dimension": 48,
+      "relative_translation_rank": 62,
+      "relative_group_dimension": 110
+    },
+    {
+      "N": 33,
+      "genus": 32,
+      "distinct_abscissas": 66,
+      "absolute_group_dimension": 48,
+      "relative_translation_rank": 64,
+      "relative_group_dimension": 112
+    },
+    {
+      "N": 34,
+      "genus": 33,
+      "distinct_abscissas": 34,
+      "absolute_group_dimension": 51,
+      "relative_translation_rank": 66,
+      "relative_group_dimension": 117
+    },
+    {
+      "N": 35,
+      "genus": 34,
+      "distinct_abscissas": 70,
+      "absolute_group_dimension": 51,
+      "relative_translation_rank": 68,
+      "relative_group_dimension": 119
+    },
+    {
+      "N": 36,
+      "genus": 35,
+      "distinct_abscissas": 36,
+      "absolute_group_dimension": 54,
+      "relative_translation_rank": 70,
+      "relative_group_dimension": 124
+    },
+    {
+      "N": 37,
+      "genus": 36,
+      "distinct_abscissas": 74,
+      "absolute_group_dimension": 54,
+      "relative_translation_rank": 72,
+      "relative_group_dimension": 126
+    },
+    {
+      "N": 38,
+      "genus": 37,
+      "distinct_abscissas": 38,
+      "absolute_group_dimension": 57,
+      "relative_translation_rank": 74,
+      "relative_group_dimension": 131
+    },
+    {
+      "N": 39,
+      "genus": 38,
+      "distinct_abscissas": 78,
+      "absolute_group_dimension": 57,
+      "relative_translation_rank": 76,
+      "relative_group_dimension": 133
+    },
+    {
+      "N": 40,
+      "genus": 39,
+      "distinct_abscissas": 40,
+      "absolute_group_dimension": 60,
+      "relative_translation_rank": 78,
+      "relative_group_dimension": 138
+    },
+    {
+      "N": 41,
+      "genus": 40,
+      "distinct_abscissas": 82,
+      "absolute_group_dimension": 60,
+      "relative_translation_rank": 80,
+      "relative_group_dimension": 140
+    },
+    {
+      "N": 42,
+      "genus": 41,
+      "distinct_abscissas": 42,
+      "absolute_group_dimension": 63,
+      "relative_translation_rank": 82,
+      "relative_group_dimension": 145
+    },
+    {
+      "N": 43,
+      "genus": 42,
+      "distinct_abscissas": 86,
+      "absolute_group_dimension": 63,
+      "relative_translation_rank": 84,
+      "relative_group_dimension": 147
+    },
+    {
+      "N": 44,
+      "genus": 43,
+      "distinct_abscissas": 44,
+      "absolute_group_dimension": 66,
+      "relative_translation_rank": 86,
+      "relative_group_dimension": 152
+    },
+    {
+      "N": 45,
+      "genus": 44,
+      "distinct_abscissas": 90,
+      "absolute_group_dimension": 66,
+      "relative_translation_rank": 88,
+      "relative_group_dimension": 154
+    },
+    {
+      "N": 46,
+      "genus": 45,
+      "distinct_abscissas": 46,
+      "absolute_group_dimension": 69,
+      "relative_translation_rank": 90,
+      "relative_group_dimension": 159
+    },
+    {
+      "N": 47,
+      "genus": 46,
+      "distinct_abscissas": 94,
+      "absolute_group_dimension": 69,
+      "relative_translation_rank": 92,
+      "relative_group_dimension": 161
+    },
+    {
+      "N": 48,
+      "genus": 47,
+      "distinct_abscissas": 48,
+      "absolute_group_dimension": 72,
+      "relative_translation_rank": 94,
+      "relative_group_dimension": 166
+    },
+    {
+      "N": 49,
+      "genus": 48,
+      "distinct_abscissas": 98,
+      "absolute_group_dimension": 72,
+      "relative_translation_rank": 96,
+      "relative_group_dimension": 168
+    },
+    {
+      "N": 50,
+      "genus": 49,
+      "distinct_abscissas": 50,
+      "absolute_group_dimension": 75,
+      "relative_translation_rank": 98,
+      "relative_group_dimension": 173
+    },
+    {
+      "N": 51,
+      "genus": 50,
+      "distinct_abscissas": 102,
+      "absolute_group_dimension": 75,
+      "relative_translation_rank": 100,
+      "relative_group_dimension": 175
+    },
+    {
+      "N": 52,
+      "genus": 51,
+      "distinct_abscissas": 52,
+      "absolute_group_dimension": 78,
+      "relative_translation_rank": 102,
+      "relative_group_dimension": 180
+    },
+    {
+      "N": 53,
+      "genus": 52,
+      "distinct_abscissas": 106,
+      "absolute_group_dimension": 78,
+      "relative_translation_rank": 104,
+      "relative_group_dimension": 182
+    },
+    {
+      "N": 54,
+      "genus": 53,
+      "distinct_abscissas": 54,
+      "absolute_group_dimension": 81,
+      "relative_translation_rank": 106,
+      "relative_group_dimension": 187
+    },
+    {
+      "N": 55,
+      "genus": 54,
+      "distinct_abscissas": 110,
+      "absolute_group_dimension": 81,
+      "relative_translation_rank": 108,
+      "relative_group_dimension": 189
+    },
+    {
+      "N": 56,
+      "genus": 55,
+      "distinct_abscissas": 56,
+      "absolute_group_dimension": 84,
+      "relative_translation_rank": 110,
+      "relative_group_dimension": 194
+    },
+    {
+      "N": 57,
+      "genus": 56,
+      "distinct_abscissas": 114,
+      "absolute_group_dimension": 84,
+      "relative_translation_rank": 112,
+      "relative_group_dimension": 196
+    },
+    {
+      "N": 58,
+      "genus": 57,
+      "distinct_abscissas": 58,
+      "absolute_group_dimension": 87,
+      "relative_translation_rank": 114,
+      "relative_group_dimension": 201
+    },
+    {
+      "N": 59,
+      "genus": 58,
+      "distinct_abscissas": 118,
+      "absolute_group_dimension": 87,
+      "relative_translation_rank": 116,
+      "relative_group_dimension": 203
+    },
+    {
+      "N": 60,
+      "genus": 59,
+      "distinct_abscissas": 60,
+      "absolute_group_dimension": 90,
+      "relative_translation_rank": 118,
+      "relative_group_dimension": 208
+    },
+    {
+      "N": 61,
+      "genus": 60,
+      "distinct_abscissas": 122,
+      "absolute_group_dimension": 90,
+      "relative_translation_rank": 120,
+      "relative_group_dimension": 210
+    },
+    {
+      "N": 62,
+      "genus": 61,
+      "distinct_abscissas": 62,
+      "absolute_group_dimension": 93,
+      "relative_translation_rank": 122,
+      "relative_group_dimension": 215
+    },
+    {
+      "N": 63,
+      "genus": 62,
+      "distinct_abscissas": 126,
+      "absolute_group_dimension": 93,
+      "relative_translation_rank": 124,
+      "relative_group_dimension": 217
+    },
+    {
+      "N": 64,
+      "genus": 63,
+      "distinct_abscissas": 64,
+      "absolute_group_dimension": 96,
+      "relative_translation_rank": 126,
+      "relative_group_dimension": 222
+    }
+  ]
+}

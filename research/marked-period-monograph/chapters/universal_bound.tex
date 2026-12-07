@@ -1,0 +1,163 @@
+\section{A single residual obstruction for the eleven-state connection}
+\label{sec:universal-residual}
+
+We use the geometric comparison of the two $\eta$ pencils and specify
+how it enters the curvature calculation. On a smooth elliptic fibration
+over a parameter $s$, let $v$ be its Hasse horizontal line in the
+elliptic plane. For an elliptic-valued parabolic class on the base,
+the scalar Cartier obstruction obtained by projecting the class against
+$v$ agrees, up to the same nonzero normalization for all classes, with
+the two-dimensional Cartier edge map on the surface. This assertion
+can be checked at the generic point: choose a separating fiber
+coordinate $x$. Modulo exact differentials, the top Cartier map on
+a form $F\,ds\wedge dx$ extracts the $(s^{p-1}x^{p-1})$ coefficient
+in the $p$-basis $(s,x)$ and takes its $p$th root. First extracting the
+$x^{p-1}$ coefficient is relative Cartier on the elliptic curve; its
+kernel is the Frobenius horizontal line. The alternating elliptic
+pairing identifies this quotient with projection against $v$.
+The remaining extraction is Cartier in $s$. Changes of the local
+trivialization multiply every resulting value by the same nonzero
+factor at the generic point, with the corresponding Frobenius
+pullbacks. This argument also applies after the separable sign cover.
+An exact change of primitive from the original base gives zero
+under this projection. A regular global two-dimensional Cartier output
+is determined by its restriction to the generic point.
+
+For clarity, on a smooth proper K3 this edge map on de Rham cohomology
+is the dual of the conjugate-filtration inclusion
+$H^2(\mathcal O)^{(p)}\hookrightarrow H^2_{\rm dR}$, via the
+intersection forms. Degeneration of the conjugate spectral sequence
+follows here from smooth lifting to $W_2$ and $p>2$. Its
+one-dimensional image on the dual side is isotropic, since cup
+multiplication on the coherent group $H^2(\mathcal O)$ in degree
+four is zero. It is perpendicular to all characteristic-zero algebraic
+classes after spreading out: restriction of a Frobenius coherent
+$2$-class to a smooth curve is zero, and divisor classes are generated
+by differences of smooth ample divisors after an extension of constants.
+Away from the finitely many primes dividing the discriminant of
+the algebraic lattice, this Frobenius line thus lies in the nondegenerate
+two-dimensional orthogonal complement to those classes.
+
+In the rational comparison of the two $\eta$ pencils the normalized
+parabolic classes $h_1,h_2$ on the incoming surface have isotropic
+lines $h_1,\ h_2+(8/3)h_1$. The outgoing classes $f_1,f_2$ on the
+other surface belong to its transcendental plane and have isotropic
+lines $f_2,\ f_1-(8/3)f_2$. The algebraic isomorphism of the two
+surfaces identifies the first lines in each list and the second lines
+in each list, as de Rham lines. Thus at almost all $p$ it respects
+the Cartier kernels on those planes, by functoriality. On the incoming
+side the calculated outputs of Section~\ref{sec:seven-cartier} give
+kernel $h_2+(8/3)h_1$ when $\epsilon=1$ and $h_1$ when $\epsilon=-1$.
+It follows that the outgoing row (projection to the elliptic quotient
+by the Hasse line) annihilates $U_p$, where
+\[
+ U_p=\begin{cases}\langle(1,-8/3)\rangle&\epsilon=1,\\
+                         \langle(0,1)\rangle&\epsilon=-1 .
+       \end{cases}
+\]
+This comparison uses identification of the two de Rham lines and
+functoriality of Cartier; it does not determine their normalization
+as Betti lattices. The algebraic-section calculations in
+Section~\ref{sec:sunrise-section} and for the physical marked elliptic
+plane likewise show that $P_{\rm Hasse}\to c_1$ and $M_{\rm Hasse}\to
+c_5$ have zero obstruction, while the curvature images of $1$ and
+$c_5$ in the marked plane lie in its Hasse line.
+
+\begin{theorem}[Uniform path reduction]
+At every sufficiently large good prime the generic nilpotence index
+of the full eleven-state system is four or five. Define $S_{\rm mid}$
+to be the seven-dimensional subquotient supported on
+$M,\eta^{\oplus2},c_5,E$; it differs from the seven-state quotient
+supported on the two sunrise planes. Write $v_E$ for a rational
+nonzero horizontal vector of the marked plane and
+$w_-=(P_-/s)(-sk',k)$. There is a single scalar
+$\kappa_p\in\mathbb F_p(s)$ characterized by
+\[
+ \Psi_{S_{\rm mid}}^3=\kappa_p^p\,v_E w_- .
+\]
+Here and below an outer product is placed in the indicated
+source-to-target block with zeros elsewhere. For the convention
+$\Psi=\partial_s^p$ on horizontal fundamental matrices,
+\[
+ \Psi_{11}^4=
+ \left[-\frac{2880(s^2+9)}{P_+}\kappa_p\right]^p v_E w_+ .
+\]
+Thus the full generic index is four exactly when the middle
+subquotient has cube zero. In every case the full fourth power vanishes
+at $s^2=-9$ on the regular base (choose $v_E$ primitive there).
+\end{theorem}
+\begin{proof}
+Write $N$ for the curvature at the generic point, retaining the
+rational shears made above. Denote the marked and sunrise Hasse
+lines by $E_0,M_0,P_0$. Lift the generator of $P_0$ through the
+bridge by the polynomial $Z_p$ and call it $\widetilde P_0$.
+The curvature sends both $\widetilde P_0$ and $M_0$ into
+\[
+ F=U_p+\langle1,c_5\rangle+E .
+\]
+Indeed their two sunrise components vanish because they are horizontal
+in the bridge. Their two $\eta$ components are constrained by the
+middle-coefficient calculation. The $c_1$ component on
+$\widetilde P_0$ vanishes by the algebraic-section calculation and on
+$M_0$ vanishes by block support. The preceding Cartier comparison
+gives $NF\subset E_0$, and $NE_0=0$. Hence their third powers are
+zero. For any of the five character coordinates the same third-power
+vanishing holds: the sole permitted intermediate character arrow is
+$c_1\to c_5$, and $N(c_5)\subset E_0$.
+
+Choose a vector $m_*$ with $w_-(m_*)=1$. Its image is a combination
+of $M_0$, the terminal characters and $E$. In fact only
+$\eta^{\oplus2},c_5$ occur among characters from $M$. It follows
+that $N^3m_*\in E_0$ and $N^4m_*=0$. Thus $N^3$ on the middle
+subquotient factors from $M/M_0$ to $E_0$. This power is horizontal,
+as are $v_E$ and $w_-$; its sole coefficient belongs to
+$\mathbb F_p(s^p)$, giving the asserted $\kappa_p$. With $w_+(p_*)=1$,
+the image of $p_*$ is a linear combination of $\widetilde P_0$,
+$m_*$, $M_0$, the characters and $E$. Only the $m_*$ term survives
+a further three applications of $N$. Its coefficient is determined
+already on the bridge by applying $N$ a second time:
+$N_Mm_*=-(1/P_-)^p v_-$ and
+$N_{\rm br}^2p_*=[2880(s^2+9)/(P_+P_-)]^p v_-$.
+Their ratio gives the claimed factor. Primitivity of the two Hasse
+coordinates at ordinary base points implies that $\kappa_p$ has no
+pole there in a primitive normalization. The lower bound four follows
+already from the generic seven-state quotient.
+\end{proof}
+
+\begin{corollary}[Two possible Jordan partitions]
+At every sufficiently large good prime,
+$\operatorname{rank}\Psi_{11}=7$ and
+$\operatorname{rank}\Psi_{11}^2=3$ over $\mathbb F_p(s)$.
+The full generic partition is $(4,3,2,2)$ for $\kappa_p=0$ and
+$(5,2,2,2)$ for $\kappa_p\ne0$.
+\end{corollary}
+\begin{proof}
+The projection of a kernel vector to $P$ is a Hasse vector. Its
+image in the trivial character forces this component to vanish by
+the calculation of Section~\ref{sec:seven-cartier}. Its projection
+to $M$ is then a Hasse vector, which must vanish because its
+$\eta$ obstruction $\beta$ is nonzero. On the remaining character
+and elliptic states the $c_1\to c_5$ arrow forces the $c_1$
+component to vanish. Indeed, after adjoining both signs its
+normalized scalar differential is, up to sign,
+\[
+ 8\frac{w}{s^2}\,ds
+ =8\bigl[d\log(s+w)-d(w/s)\bigr],\qquad w^2=s^2-16 .
+\]
+Its nonzero logarithmic residues survive Cartier. The remaining
+six-dimensional space $\eta^{\oplus2}+\langle1,c_5\rangle+E$
+maps onto $E$: the elliptic curvature spans $E_0$, and the
+outgoing $\eta$ row is nonzero in $E/E_0$ by the Cartier comparison.
+Its kernel has dimension four.
+
+Every character maps under $N^2$ into $E_0$, as do
+$\widetilde P_0$ and $M_0$. Thus the image of the square is spanned
+by $E_0$ and at most two further vectors, $N^2m_*$ and $N^2p_*$.
+Its rank is at most three. Since the kernel of $N$ has dimension
+four, $\operatorname{rank}N^2\ge 7-4=3$. It follows that there are
+four Jordan blocks, all of length at least two. Their lengths sum
+to eleven and the largest has length at least four. These conditions
+give exactly the two displayed partitions.
+\end{proof}
+
+The relative threefold realization later in the paper supplies the degree-three bound of Section~\ref{sec:mixed-log-cartier}. It selects the first partition and forces $\kappa_p=0$ at every sufficiently large good prime. The path reduction above also identifies the two distinct sources of this partition: three generic kernel tests come from explicit rank-one arrows, while the last potential length-five path is ruled out by the geometric realization.

@@ -1,0 +1,142 @@
+\section{The discrete unipotent kernel and all its good congruence images}
+\label{sec:pure-radical}
+Let $\Lambda$ be the eleven-dimensional lattice in the signed physical
+marking of Section~\ref{sec:physical-signed-contour}. Write $\Gamma$ for
+its monodromy, $G$ for its rational Zariski closure, $U$ for the
+unipotent radical, and $\Gamma_u=\Gamma\cap U(\mathbb Q)$.
+Membership in $\Gamma_u$ requires the action on every elliptic and
+every character constituent to be the identity. An individual
+unipotent meridian can act nontrivially on an elliptic constituent.
+
+\begin{theorem}\label{thm:actual-radical}
+The Zariski closure of $\Gamma_u$ is the $33$-dimensional group
+$1+\mathfrak w$ obtained from the $39$ radical directions by imposing
+zero on the adjacent maps $P\to1$ and $M\to\eta^{\oplus2}$. Its
+successive lower central dimensions are $33,12,4,0$. Its center has
+dimension six. The group $\Gamma_u$ has finite index in
+$(1+\mathfrak w)(\mathbb Q)\cap\mathrm{GL}(\Lambda)$.
+\end{theorem}
+\begin{proof}
+On the reflected sunrise and the two outgoing character lines the
+adjacent extension has singularities only at $0,-1,-9,\infty$.
+The incoming scalar representatives $h_1,h_2$ in the repeated-character
+comparison give this directly. On $P\to1$ the four positive sunrise
+cusps suffice. At the sole additional point $s=-1$ the double and
+simple coefficients of the forcing row are
+$d=(-96,-262/5)$ and $r=(1048/5,-24/5)$ in the flux basis. With
+$A_+(-1)=\left(\begin{smallmatrix}0&-1/20\\4&0\end{smallmatrix}\right)$
+one has $r+dA_+(-1)=0$. The row primitive $-d/(s+1)$ removes the
+principal part. Both short extensions therefore factor topologically
+through the corresponding four-punctured sphere. Its projective
+sunrise representation is faithful by Theorem~\ref{thm:actual-reductive}.
+A word acting trivially on all graded pieces acts trivially on both
+short extensions. The two vanished adjacent blocks remove exactly
+$2+4$ independent directions. The remaining blocks form an associative
+matrix subalgebra $\mathfrak w$, with $\mathfrak w^4=0$.
+
+For the reverse inclusion the certificate works in the integral row
+convention of the nine measured matrices $G_a$. Define
+\[
+\begin{gathered}
+ A_1=G_1,\ A_2=G_9,\ B_1=G_{-1},\ B_2=G_{-9},\
+ D=G_{-12},\ J=G_{-16},\\
+ C=G_0D^{-1},\qquad S=G_{-4},\qquad T=G_4D^{-1}J^{-1}D .
+\end{gathered}
+\]
+On the marked elliptic plane $G_0=D$ and $G_4=D^{-1}JD$ in this
+row convention. The source matrices preserve a saturated
+rank-two lattice with these identities. Equivalently the equalities
+follow from the integral elliptic comparison, with the convention
+for multiplying based loops reversed on passing to the row action.
+The three possible finite elliptic supports of the original generators
+are $\{0,1,9\}$, $\{0,-1,-9\}$ and $\{0,4,-12,-16\}$. Consequently
+the following are actual words in $\Gamma_u$: commutators between
+generators with disjoint elliptic supports, $S^2,T^2$,
+$[A_i,C^nB_jC^{-n}]$, commutators involving $S,T$, and the
+commutators of $D,J$ with $A_i,B_j,C$. In the last two lists one
+excludes $[D,J]$. Character signs commute, and squaring removes them
+in $S^2,T^2$. Conjugation by any $G_a$ preserves membership.
+
+For each selected word $h$, put $N=h-I$. Matrix multiplication checks
+$N^4=0$ and
+$6\log h=6N-3N^2+2N^3$. These vectors belong to the Lie algebra of
+the Zariski closure: $\exp(t\log h)$ is a polynomial curve and its
+integral parameter values are powers of $h$. Flatten the matrices in
+row order. A $33$-row minor is nonzero modulo $1009$. The certificate
+lists its words, columns and entire integer determinant. This proves
+equality over $\mathbb Q$. In the remaining strict-block algebra, a
+bracket composes two compatible elementary maps. Enumeration gives
+dimensions $12$ and four for brackets of lengths two and three.
+Exactly $P\to E$ and $1\to E$ commute with every remaining block.
+An integral subgroup of a rational unipotent matrix group has finite
+index in its integral points if it is Zariski dense. For instance,
+apply the central-series lattice criterion successively in its
+rational vector quotients: the logarithms and their commutators
+generate the full rational nilpotent Lie algebra, hence the subgroup
+has full Hirsch rank in the finitely generated nilpotent integral
+group. This proves the index assertion.
+\end{proof}
+
+\begin{theorem}[Local congruence density]\label{thm:local-congruence}
+At every prime $\ell\ge5$, put
+$W_\ell=\mathfrak w(\mathbb Q_\ell)\cap\mathrm{End}(\Lambda_{\mathbb Z_\ell})$.
+The closure of $\Gamma_u$ is exactly $1+W_\ell$. Its image modulo
+$\ell^a$ has order $\ell^{33a}$ for every $a\ge1$.
+The closure of the full $\Gamma$ contains the full principal
+level-$\ell$ subgroup of $G(\mathbb Q_\ell)\cap\mathrm{GL}(\Lambda_{\mathbb Z_\ell})$.
+In particular its successive congruence kernels from level $\ell^a$
+to level $\ell^{a+1}$ have order $\ell^{48}$ for $a\ge1$.
+At $\ell=2,3$ the full closure contains the principal levels $2^{22}$ and $3^{11}$, respectively.
+\end{theorem}
+\begin{proof}
+In the selected physical lattice the largest Smith factor of the
+rectangular matrix of the $33$ selected $6\log h$ is
+$2^8 3^5\cdot5\cdot7\cdot19\cdot89$. No other prime can make
+these rows lose rank. Repeating the word selection at each of
+$5,7,19,89$ gives rank $33$ at every one of them. Thus these
+logarithms together span the saturated lattice $W_\ell$ at every
+$\ell\ge5$ by reduction and Nakayama's lemma. Logarithm and
+exponential on $1+W_\ell$ and $W_\ell$ terminate in degree three.
+On each finite quotient the Lazard correspondence identifies
+subgroups with Lie subrings, since the class is at most three
+and $\ell>3$ \cite{lazard}. The additive span already fills the
+whole Lie ring. Taking inverse limits proves the first statement.
+Saturation of the matrix lattice identifies its reduction modulo
+$\ell^a$ with a free module of rank $33$ over $\mathbb Z/\ell^a$.
+
+Add the nine squared meridians and conjugates of their logarithms.
+They too have $(h-I)^4=0$. Now $48$ flattened integer logarithms
+are independent. Their final Smith factor is
+$2^{10}3^5\cdot5\cdot7\cdot19\cdot89$, and the four exceptional
+odd-prime selections again have full rank $48$. The resulting
+rational Lie span is all $\mathfrak g=\mathrm{Lie}(G)$, of dimension
+$48$ by the block computation. At each $\ell\ge5$ they span its
+saturated integral lattice $\mathfrak g_\ell$.
+
+For clarity, if $g\in G(\mathbb Q_\ell)$ is congruent to $I$
+modulo $\ell^a$, $a\ge1$, then $\log(g)$ lies in $\ell^a\mathfrak
+g_\ell$. Indeed $g^t=\exp(t\log g)$ lies in the algebraic group
+for $t\in\mathbb Z_\ell$ by continuity from integer powers, and
+differentiation at zero proves the assertion. For the selected
+word $h$, the power $h^{\ell^a}$ has leading matrix
+$I+\ell^a\log h$ modulo $\ell^{a+1}$. Their products realize
+all first corrections in $\mathfrak g_\ell/\ell$. Multiplying by
+the inverse corrections and iterating at the next level approximates
+every such $g$ in the closure. It gives all $48$ independent
+directions at each level and proves the claim for $\ell\ge5$.
+For any prime the curves $t\mapsto\exp(t\log h)$ still lie in the
+local closure for $t$ sufficiently close to zero. The differential
+of the product of $48$ such curves has full rank over $\mathbb Q_\ell$.
+The local inverse function theorem gives an open neighborhood of the
+identity, including at the two small primes. For explicit levels let $X_i=6\log h_i$ and $p=2$ or $3$. Their
+integer Smith factors give $p^e\mathfrak g_p\subset\sum\mathbb Z_p X_i$
+with $e=10$ or $5$. For $g$ at level $p^t$, write
+$p^{e-t}\log g=\sum a_i X_i$, $a_i\in\mathbb Z_p$. The product
+of the powers $(h_i^6)^{p^{t-e}a_i}$ belongs to the closure.
+Its linear term is $\log g$. Its error has order at least
+$2(t-e)-[p=2]$ by the degree-three exponential and multiplication.
+Thus it agrees with $g$ modulo $p^{t+1}$ as soon as
+$t\ge2e+1+[p=2]$. Successive lifting proves the two explicit
+levels. Applying the same argument with the $33$ pure logarithms
+gives levels $2^{18},3^{11}$ in $1+\mathfrak w$. Theorem~\ref{thm:small-conductors} determines the sharp full-group levels by computing the exceptional layers.
+\end{proof}

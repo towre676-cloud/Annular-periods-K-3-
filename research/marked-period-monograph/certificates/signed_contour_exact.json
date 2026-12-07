@@ -1,0 +1,53 @@
+{
+  "immutable_members": {
+    "k3pi6/phi_circle.txt": "9ce71e30830bc87de67571c1f07479d9ac91e739313f7e4125195dac74bdd503",
+    "k3pi6/V_path.txt": "9b3d65a3aea3ae603b62b3aecb0834c2f24f13836f885769fd3ba003831a6d69",
+    "k3pi6/line_regular_38.json": "6531d8859495caf0319b341b5b4dce8d4f75dcca157d1398d7928ed6b4d24b43",
+    "k3pi6/active_sup.json": "1c9109f6a809b03d5c1a0cb29c5208cbd79caea42b2fb452aadeddc9892d3924"
+  },
+  "exact_reduction": {
+    "marked_outer_factors": [
+      "w",
+      "w - 4",
+      "w - 1",
+      "s**2 - 2*s*w - 2*s + w**2 - 2*w + 1",
+      "s**2 - 2*s*w + 14*s + w**2 - 2*w + 1",
+      "-s + w - 1",
+      "s**2 - 2*s*w + 18*s + w**2 - 2*w + 1",
+      "s + w - 1",
+      "s**2 + 2*s*w + 2*s + w**2 - 2*w + 1"
+    ],
+    "specialized": [
+      "w",
+      "w - 4",
+      "w - 1",
+      "w**2 + 30*w + 289",
+      "w**2 + 30*w + 33",
+      "w + 15",
+      "(w - 1)*(w + 31)",
+      "w - 17",
+      "(w - 25)*(w - 9)"
+    ],
+    "collisions": [
+      [
+        2,
+        6,
+        "w - 1"
+      ]
+    ],
+    "moving_root_transverse_w_derivative": 32,
+    "radial_specialization": "s*(s + 16)",
+    "node_angular_curve": "(1+y^2)^2*(5+y^2)",
+    "outer_residue_to_cut_squared_factor": "s^2/16"
+  },
+  "interval": {
+    "ordinary_scalar_variation": "[2180.456690976612657749322903 +/- 8.34e-25] + [676.907123352101640306472706 +/- 8.89e-25]j",
+    "elliptic_half_period": "[0.377118163163967981028245663064295822760467088209477447629240158411392 +/- 2.80e-70] + [0.079407714858766261672176154828377416811101164146248644324759034168924 +/- 5.71e-70]j",
+    "euler_series_absolute_tail_before_prefactor": "[5.444735390563610311289659253646222222222222222222222222222222222222222222222222222222222222222e-70 +/- 6.59e-164]",
+    "ratio": "[-2.000000000000000000000000000 +/- 5.16e-28] + [+/- 5.14e-28]j",
+    "distance_to_minus_two_upper": "[7.2728690552549727601561505468358242970630986911420847267016006834225548228498098514438460085407e-28 +/- 1.15e-123]",
+    "certified_half_integer": -2,
+    "threshold_scalar_coefficient": "-17496*sqrt(3)*pi",
+    "transport_input_status": "archived outward Taylor enclosures"
+  }
+}

@@ -1,0 +1,108 @@
+\section{An explicit integral basis from two meridians}
+\label{sec:integral-hankel}
+Let $M_a$ denote the positive monodromy matrix at the finite puncture $a$. Use column vectors and let the rightmost letter of a word act first. Base the loops at $3i$ and join them to their punctures inside the upper half-plane. Transport within that half-plane identifies them with the earlier physical loops based at $9.5$. Put $N=M_1-I$ and $D=M_{-16}-I$. Their ranks are one by the rational local monodromy calculation. Each nonzero column $u$ of $N$ spans its image and each nonzero row $l$ of $D$ spans its row space. Write
+\[
+ \mu(w)=\frac{lM_wu}{lM_9u}.
+\]
+The denominator is nonzero as shown below. This ratio is unchanged under simultaneous conjugation or independent nonzero rescalings of $l$ and $u$.
+
+\begin{lemma}\label{lem:hankel-marking}
+Suppose $u$ is cyclic and $l$ is cyclic for the dual action on a complex $d$-dimensional representation. The field generated over $\mathbb Q$ by all $\mu(w)$ is the smallest subfield of $\mathbb C$ over which the matrices admit simultaneous conjugation. It suffices to take words of length at most $2d-1$.
+\end{lemma}
+\begin{proof}
+Filter the span of the orbit of $u$ by word length. Equality of two consecutive terms makes this span invariant under every generator, hence under each inverse as well. It follows that an orbit basis $M_{b_i}u$ can be chosen with word lengths at most $d-1$. The same argument gives a dual orbit basis $lM_{a_j}$. The matrices
+\[
+ H_{ji}=\mu(a_jb_i),\qquad H^{(g)}_{ji}=\mu(a_j g b_i)
+\]
+satisfy $H^{-1}H^{(g)}=[M_g]$ in the chosen orbit basis. Thus the moments in the indicated finite range give a realization. Conversely $D M_w N=\mu(w)D M_9 N$ with $D M_9 N\ne0$. In any realization over a subfield, taking a nonzero matrix entry of this identity puts every $\mu(w)$ in that field.
+\end{proof}
+
+\begin{theorem}\label{thm:exact-hankel-marking}
+The nine original $B_{11}$ meridians are simultaneously conjugate to the transposes of the archived nine integer matrices. A conjugating basis in the original rational differential frame at $3i$ is given by eleven explicit word-orbit columns. The moments of every word lie in $\frac1{12}\mathbb Z$. For these meridians they have exact denominator dividing six as a consequence of the integer model and its two chosen primitive flags.
+\end{theorem}
+\begin{proof}
+Let $V$ be the physical threshold vector and $\ell$ its normalized signed readout at $-16$, so that $n(w)=\ell M_w V$. The readout lies in the row space of $D$ because it is a scalar readout after varying by that meridian. The physical-contour theorem gives $n(w)\in\mathbb Z$ for all words, with $n(1)=-1$ for the empty word. Two scalar enclosures from the original 38-state transports fix the scale. Their real parts satisfy
+\[
+ |\Re n(M_9)+1|<4.18\cdot10^{-28},\qquad
+ |\Re n(M_9M_1)-11|<2.18\cdot10^{-24}.
+\]
+They give $\ell M_9NV=12$, which proves that $NV$ and $\ell$ are valid representatives of the two marked lines. Consequently
+\[
+ \mu(w)=\frac{n(wM_1)-n(w)}{12}\in\tfrac1{12}\mathbb Z.
+\]
+The anchor calculation only uses the two stem-and-circle pairs at $1,9$, the fixed terminal corridor and circle at $-16$, the original threshold vector, the compact period and the row $e_{60}(I-\Pi_0)$. The supplement retains the outward intervals from these inputs and the hashes of their original archive members.
+
+Use the following two word lists; parentheses enclose words and $e$ denotes the empty word. The input list is
+\[
+\begin{gathered}
+ e,\ (-12),\ (-1),\ (0),\ (4),\ (9),\\
+ (-16,-12),\ (-9,-1),\ (-4,-1),\ (0,-1),\ (0,0).
+\end{gathered}
+\]
+The dual list is
+\[
+\begin{gathered}
+ e,\ (-12),\ (-9),\ (-4),\ (-1),\ (0),\ (4),\ (9),\\
+ (-12,0),\ (-12,1),\ (-4,4).
+\end{gathered}
+\]
+Calculate the ten $11\times11$ arrays $H,H^{(g)}$ independently from the rational $B_{11}$ connection. For reproducibility we describe the error bound. Write its gauge-transformed matrix in exact partial fractions. On a disc of radius $R$ around $z_0$ let $M$ majorize its maximum row-sum norm there. The fundamental solution with initial value $I$ has norm at most $e^{RM}$ on that disc by integration along radial paths. For a step $h$ and $q=|h|/R<1$, Cauchy's estimate bounds the entrywise Taylor tail after degree $n$ by $e^{RM}q^{n+1}/(1-q)$. The implementation bisects rational segments, chooses $R$ equal to half the nearest pole distance, and requires this tail to be less than $2^{-175}$. Each loop follows a straight upper stem and a positive diamond of radius $1/4$ at $-1,0,1$ or $3/4$ at the other punctures. The replay uses degree $190$, working precision $440$ bits and $852$ analytic steps.
+
+Every one of the $1210$ entries lies within $1.830\cdot10^{-37}$ of its rational candidate computed from the transposed integral matrices. Each candidate value belongs to $\frac1{12}\mathbb Z$. The spacing just proved therefore gives exact equality in all ten arrays. Their common initial determinant is $-64/27$, so both word lists are bases. Lemma~\ref{lem:hankel-marking} now proves simultaneous conjugacy. For example the nine single-letter moments in ascending order of puncture are
+\[
+ 0,\quad 1/6,\quad 0,\quad 0,\quad 1/2,\quad 1/3,\quad 0,\quad 0,\quad 1.
+\]
+The empty moment is zero.
+
+More explicitly, let $L$ have columns $M_{b_i}u$ in the working differential frame and let $L_{\mathbb Z}$ be the corresponding matrix using the first nonzero column of the candidate $N$. If $G_0$ sends the original frame to that working frame at $3i$, then
+\[
+ C=G_0^{-1}L L_{\mathbb Z}^{-1},\qquad M_a^{\rm original} C=C\rho_a^{\mathsf T}.
+\]
+This exact definition is independent of finite-precision rounding. The receipt records its selected input column and encloses all 121 entries of $C$. In particular $C\mathbb Z^{11}$ is a specified invariant lattice in the original basepoint fiber. To recover the sharp denominator let $u_0$ be a primitive integral column spanning the image of $N$ and $l_0$ a primitive integral row spanning the row space of $D$ in the candidate basis. Here $|l_0M_9u_0|=12$. Let $A$ be the lattice generated by the orbit of $u_0$ and $B$ the lattice generated by the orbit of $l_0$. Successive Hermite reductions enlarge a column basis $K$ to the basis of $K+\sum_a M_aK$. The dual computation uses the transposed action. The ranks at word lengths $0,1,2$ are $(1,6,11)$ for $A$ and $(1,8,11)$ for $B$. The source lattice stabilizes at length three and the dual lattice at length two. Equality with the next positive-word lattice ensures stability under inverses by unimodularity on the full lattice. Direct Smith reduction gives
+\begin{align*}
+ [\mathbb Z^{11}:A]&=27648,&[(\mathbb Z^{11})^*:B]&=18432,\\
+ \operatorname{Smith}(B\times A\to\mathbb Z)&=
+ (2,2,2,2,2,4,4,24,24,24,72).
+\end{align*}
+Thus every value $l_0M_wu_0$ is even. Dividing by the baseline gives $\mu(w)\in\frac16\mathbb Z$ for every group word; the single-letter moment at $-12$ attains $1/6$.
+\end{proof}
+
+\subsection{The integral enveloping order and its exceptional reductions}
+Let $\Gamma$ be the marked monodromy group in the integer basis of Theorem~\ref{thm:exact-hankel-marking}. Write $\mathcal O=\mathbb Z[\Gamma]\subset M_{11}(\mathbb Z)$ for the additive span of all group words, and $\mathcal O^{\mathrm{sat}}=(\mathbb Q\mathcal O)\cap M_{11}(\mathbb Z)$.
+\begin{proposition}\label{prop:marked-order}
+The order $\mathcal O$ has rank $55$. Words of length at most three generate it as an abelian group. Its inclusion into its saturation has elementary divisors
+\[
+ 1^{24},\quad 2^{13},\quad 6^3,\quad 12^8,\quad 24^3,\quad 72^2,\quad 144^2,
+\]
+with superscripts indicating multiplicities. Thus $[\mathcal O^{\mathrm{sat}}:\mathcal O]=2^{55}3^{22}$, and $144$ is the least positive integer $m$ with $m\mathcal O^{\mathrm{sat}}\subseteq\mathcal O$. The associative image dimensions in characteristics two, three and at least five are $24,37,55$, respectively. The monodromy group images have orders
+\[
+ |\Gamma\bmod 2|=2^{21},\qquad |\Gamma\bmod 3|=2^6 3^{30}.
+\]
+\end{proposition}
+\begin{proof}
+Identify integer endomorphisms with $121$-component vectors. Starting with $I$, at each step adjoin the left products of a current Hermite basis by all nine generators and reduce again. The ranks after zero, one, two and three steps are $1,10,46,55$. The fourth Hermite basis equals the third exactly. Each inverse generator is an integral polynomial in the generator by its unimodular characteristic equation. Hence this iteration gives the span of all group words. Smith reduction of the stabilized basis gives the displayed invariants, whose nonzero reductions give the stated dimensions.
+
+For the two group orders, work over $\mathbb F_p$ and fix one basis vector at a time. At each stage enumerate the orbit of that vector under the current generators, retaining one transporter $t_x$ from the chosen vector to every image $x$. Schreier's lemma gives the next stabilizer generators as $t_{gx}^{-1}gt_x$. To control the list, successively clear all later vector images using previously retained representatives for the same image. A first unseen image contributes a new generator. Each processed matrix is a product of retained matrices, and the retained matrices lie in the generated group, so this filtering preserves the stabilizer exactly. At the last vector every matrix has the shape $\left(\begin{smallmatrix}I_{10}&v\\0&c\end{smallmatrix}\right)$. Over either exceptional field the subgroup with $c=1$ is determined by the linear span of its translations; when $c=-1$ occurs, include all differences of last columns within that coset. This yields the exact final order by linear algebra.
+
+For the two explicit bases in the certificate, the factors in the two orbit--stabilizer products are
+\[
+\begin{array}{c|rrrrrrrrrrr}
+ p=2&1&1&1&2&2&4&4&4&4&32&64\\
+ p=3&1&8&3&9&18&9&18&27&54&243&59049.
+\end{array}
+\]
+The final factor at $p=3$ is the entire ten-dimensional translation group. All steps use the nine original marked matrices; the arithmetic reduction depends on the specified integral lattice.
+\end{proof}
+
+\begin{corollary}\label{cor:marked-first-principal}
+In the published integral lattice the group orders at the next powers of the two exceptional primes are
+\[
+ |\Gamma\bmod 4|=2^{53},\qquad |\Gamma\bmod 9|=2^6 3^{74}.
+\]
+The two first-principal kernels have dimensions $32$ over $\mathbb F_2$ and $44$ over $\mathbb F_3$.
+\end{corollary}
+\begin{proof}
+Lift the preceding stabilizer computation to $\mathbb Z/p^2$ while retaining its vector-image tables modulo $p$. Any sifted word which fixes the whole basis modulo $p$ has the form $I+pX$. Matrix multiplication of such words adds their $X$'s modulo $p$. Record these vectors by exact linear elimination. In the final stabilizer the reduced generators span an elementary abelian translation group. Choose a translation basis by ordinary echelon reduction using lifted group operations. Record the resulting relations, all $p$th powers of basis lifts, and all their pairwise commutators. Finally close the collected span under conjugation by the original generators modulo $p$. This yields dimensions $32,44$. The certificate also verifies all ranks and the invariance of the resulting bases with independent finite-field matrix elimination.
+
+To see that the list exhausts the kernel, write $W$ for the final invariant span. Every vector accumulated is represented by a group word, hence $I+pW$ lies in the actual kernel. In the quotient by $I+pW$ each discarded Schreier word is trivial, so the retained generators generate each successive stabilizer there. The final translation generators commute, have order dividing $p$, and have independent reductions. Their group therefore has precisely the order of its reduced image. The entire quotient has the same stabilizer orbit factors as its reduction modulo $p$, proving equality of kernels. Multiplication by the prime-field orders from Proposition~\ref{prop:marked-order} proves the formulas.
+\end{proof}

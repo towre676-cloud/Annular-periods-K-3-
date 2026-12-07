@@ -1,0 +1,188 @@
+\section{The physical threefold and the all-prime fourth-power identity}
+\label{sec:physical-curvature}
+The ordinary three-body discontinuity supplies a geometric bound stronger
+than the bound from the block filtration. The dimension of the required
+geometry is three. One integration variable records the logarithm,
+and two record the outer and inner integrations. We give a model on
+which all six faces of the integration domain are regular.
+
+\begin{theorem}[Uniform physical nilpotence]\label{thm:physical-curvature}
+The eleven-state rational connection is a differential subquotient of
+a degree-three relative Gauss--Manin system after a finite separable
+base change in characteristic zero. At every sufficiently large good
+prime its fourth curvature power is identically zero and its generic
+nilpotence index is exactly four. In particular the residual scalar
+$\kappa_p$ of Section~\ref{sec:universal-residual} vanishes identically
+at every such prime. Its generic Jordan partition is $(4,3,2,2)$, with successive ranks $11,7,3,1,0$.
+\end{theorem}
+
+\begin{proof}
+In the notation of Section~\ref{sec:physical-signed-contour}, for real
+$s>9$ and on the positive sheets, one has
+\[
+ \frac{\log((T+bW)/(T-bW))}{W}
+   =\int_0^1\frac{2b\,dt}{T+(2t-1)bW}.
+\]
+The identity extends across $bW=0$ by continuity. In the interior,
+$H=p-y^2\ge0$, $0\le b<1$, $w\ge4$, $T\ge2$ and
+$T^2-b^2W^2=4(1+H/w)^2>0$. Both denominators at $t=0,1$ and their
+linear interpolation are strictly positive on the closed domain.
+
+Put $A=w_--4$ and work over the finite algebraic base containing
+$\sqrt{s}$ and $\sqrt A$. Introduce $0\le z\le1$ and $-1\le a\le1$
+by
+\[
+ L=z^2+(1-z)^2,\quad w=4+A z^2/L,\quad
+ v=2a/(1+a^2),\quad y=kv .
+\]
+These maps are increasing through their interiors and give the original
+limits. With the positive sheet choices write
+\[
+ \begin{split}
+ b=z b_0,\quad b_0^2=A/(Lw),&\qquad
+ k=(1-z)k_0,\quad k_0^2=A(w_+-w)/(4sL),\\
+ H=k^2(1-v^2),\quad h^2=4+H,&\qquad
+ W=k(1-a^2)h/(1+a^2),\quad D^2=1+k^2v^2 .
+ \end{split}
+\]
+The four remaining radicands $b_0^2,k_0^2,h^2,D^2$ are strictly
+positive and finite everywhere on the closed prism. Remove their
+zeros, poles and the poles of the displayed functions, and impose
+$T+(2t-1)bW\ne0$, $w\ne1$. The square-root equations then define
+a smooth open threefold over the parameter field, étale over its
+coordinate domain before the final open restrictions. The closed
+prism in the specified sheet remains inside it. Its six faces lie
+on the pullbacks of $z=0,1$, $a=-1,1$ and $t=0,1$. This relative
+divisor $E$ has simple normal crossings. The algebraic three-form
+\[
+ \omega=\frac{b\,w'(z)\, k\,v'(a)}
+ {s^2(w-1)D\,[T+(2t-1)bW]}\,dz\wedge da\wedge dt
+\]
+is regular throughout the prism. The based physical germ is its
+period times $-8\pi i$. Indeed $dw\wedge dy=w'(z)kv'(a)\,dz\wedge da$.
+The relative class of this top form can be represented by $(\omega,0)$,
+since its restriction to every smooth component of the faces is zero.
+Generic compactification and embedded resolution, preserving the smooth
+normal-crossing locus of this open pair, give a proper model with
+the divisor of omitted points and the relative divisor in joint
+normal-crossing position. Shrink the base to spread out these properties.
+This construction fixes the period at a real anchor and hence throughout
+analytic continuation.
+
+View the finite base cover of the prism over the complement of its
+branch values. Composing the resolved proper family with this finite
+étale morphism gives a family on the original open base whose
+geometric fibers are finite disjoint unions of threefolds with
+boundary. The de Rham bundle is the restriction of scalars of the
+original one. A relative cycle supported in the physical sheet gives
+the observed scalar, and prior loops may permute the sheets.
+
+Here one must pass to the \emph{marked observable}, since a
+rank bound for a terminal variation need not be a rank bound for the
+undifferenced physical scalar. Send a relative cycle to its period
+germ against the specified three-form. This map commutes with analytic
+continuation. Take the span of the orbit of the physical germ and
+quotient by the common kernel of all its terminal readouts, consisting
+of subsequent words, the nodal variation and evaluation in the fixed
+period units at $s_0$. This kernel is invariant by definition.
+The result is the minimal Hankel representation of the marked series.
+Its dimension is exactly eleven: the signed Hankel minor gives the
+lower bound and the rational $38$-to-$11$ projection proves the upper
+bound, both in Part~\ref{part:physical}. The finite insertion arrays
+identify this complex representation with that of $B_{11}$.
+It is therefore a subquotient of the relative homology representation
+of the threefold pair.
+
+For completeness the transcendental Betti frame in this comparison
+does not obstruct reduction modulo primes. Relative logarithmic
+Gauss--Manin is regular singular in characteristic zero, as is
+$B_{11}$. The algebraic regular-singular Riemann--Hilbert correspondence
+on the punctured curve carries the preceding subquotient to a
+differential subquotient over $\mathbb C(s)$, using duality as
+necessary. This existence statement descends to a number field.
+Indeed choose matrices over $\mathbb C(s)$ for a submodule frame,
+its induced connection, and a surjective intertwiner from that
+submodule to the given rational equation. Bound numerator and
+denominator degrees by those of the chosen witnesses. The two
+intertwining identities after clearing denominators are finite
+polynomial equations over $\overline{\mathbb Q}$. Nonzero denominators
+and maximal minors are imposed by selecting a nonzero polynomial
+coefficient of each and adjoining its multiplicative inverse. The
+complex solution implies a solution over $\overline{\mathbb Q}$ by
+the Nullstellensatz. The finitely many resulting coefficients lie
+in a number field. Dual modules have the same nilpotence index.
+
+Katz's logarithmic nilpotence theorem with a relative divisor gives
+$\Psi^4=0$ on this degree-three module at almost all primes
+\cite[Thm.~6.1]{katz}. In the normal-crossing compactification with
+omitted divisor $D_\infty$, the relative complex is
+$\Omega^\bullet(\log(D_\infty+E))(-E)$. Its coefficient line is the
+ideal of $E$ with the induced logarithmic connection. It has zero
+$p$-curvature since it coincides with exterior differentiation off
+$E$. This checks the coefficient hypothesis. Coherent proper
+cohomology, generic freeness and the algebraic subquotient all spread
+after inverting finitely many elements and shrinking the parameter
+line. Nilpotence descends through the generically separable finite
+pullback by $p$-linearity of curvature and faithful field extension.
+The cube is generically nonzero by the seven-state quotient of
+Section~\ref{sec:seven-cartier}; equivalently the infinity residue
+has a block of size four after the tame sign cover.
+\end{proof}
+
+\begin{corollary}[Minimal geometric dimension]
+Among realizations as a differential subquotient of the Gauss--Manin
+cohomology of a smooth open relative pair, with coefficients of
+curvature zero at almost every prime, the minimum relative dimension
+of a geometric realization of the physical system is exactly three.
+\end{corollary}
+\begin{proof}
+In relative dimension $n$ the bound of
+Section~\ref{sec:mixed-log-cartier} is at most $n+1$ in every degree.
+The cube for the physical connection is generically nonzero at almost
+all primes. Therefore $n\ge3$. The physical prism attains equality.
+\end{proof}
+
+\begin{corollary}[Dimension cost of a regulator jet]
+Fix a regulator degree $j\ge0$. Any realization of the branch $F_j$
+and its continuations as a degree of Gauss--Manin of smooth open
+relative pairs with coefficient curvature zero at almost all primes
+has relative dimension at least $j+1$.
+\end{corollary}
+\begin{proof}
+The nodal meridian on the local cyclic span of $F_j$ has a single
+block of length $j+2$ by Theorem~\ref{thm:regulator-physical-nilpotence}.
+Its nilpotent logarithm retains a nonzero $(j+1)$st power on a tame
+cover. In a nilpotent logarithmic lattice the reduced curvature of
+the Euler derivation at the puncture specializes, up to sign, to
+$R^p-R=-R$ for sufficiently large $p$. The nonzero power persists
+outside finitely many primes, as in the lower-bound argument in the
+first curvature chapter. The bound $n+1$ in relative dimension $n$
+forces $n\ge j+1$. For the ordinary physical observable the stronger
+three-dimensional minimum above uses its global representation.
+\end{proof}
+
+\begin{corollary}[Rational spectral specializations]\label{cor:rational-curvature}
+At each fixed rational nonresonant weight the three-state marked Abel
+system has generic curvature partition $(2,1)$ at every sufficiently
+large good prime. Every finite collection of these systems has
+curvature square zero at such primes.
+\end{corollary}
+\begin{proof}
+Take the common cyclic curve of Section~\ref{sec:cyclicjac} and its
+two marked sections. A regular character gives a relative period in
+degree one. Integral shifts of the differential can introduce poles
+of the second kind at zero or infinity. Locally at $O=(0,1)$ its
+polar primitive is a finite Laurent polynomial in $x$ with algebraic
+coefficients and no constant term. Subtract its exact differential
+and compensate at $P$ by the algebraic endpoint value. This removes
+the pole at $O$ without changing the finite-part branch modulo an
+algebraic function. All remaining poles can be deleted away from the
+two marked sections; a finite algebraic direct summand accounts for
+the endpoint correction. The same relative logarithmic argument in
+degree one gives square-zero curvature on the marked scalar modules.
+The absolute constituent has a nonzero nilpotent cusp residue,
+which stays nonzero in almost all characteristics. Equivalently the
+Euler-derivation curvature specializes to $R^p-R=-R$ at that cusp
+in its logarithmic frame. Thus the generic curvature is nonzero.
+A nonzero square-zero endomorphism on three states has rank one.
+\end{proof}

@@ -1,0 +1,116 @@
+{
+  "status": "midpoint numerical comparison",
+  "s0": [
+    -16,
+    1.5
+  ],
+  "mu_squared": 1,
+  "solver": "DOP853",
+  "relative_tolerance": 2e-13,
+  "absolute_tolerance": 2e-14,
+  "frobenius_degree_direct_jet": 18,
+  "frobenius_degree_finite_jet": 15,
+  "Delta_F0": [
+    3.5273569890582417,
+    -11.362340390516989
+  ],
+  "Delta_F1": [
+    -95.31936497617934,
+    -71.23309128594225
+  ],
+  "Delta_F1_over_Delta_F0": [
+    3.342746925064805,
+    -9.426792634583805
+  ],
+  "Euler_log_derivative": [
+    3.3427469250652244,
+    -3.1436073274092036
+  ],
+  "loading_log_derivative": [
+    -4.192202140984591e-13,
+    -6.283185307174602
+  ],
+  "error_against_minus_two_pi_i": 5.0020555851841294e-12,
+  "finite_samples": [
+    {
+      "epsilon": "-1/25",
+      "physical_loading_ratio": [
+        0.9685831611417124,
+        0.24868988715695772
+      ],
+      "absolute_difference_from_phase": 1.5280200108509676e-11
+    },
+    {
+      "epsilon": "1/25",
+      "physical_loading_ratio": [
+        0.9685831611411689,
+        -0.24868988716195706
+      ],
+      "absolute_difference_from_phase": 1.2868364603438773e-11
+    },
+    {
+      "epsilon": "-1/30",
+      "physical_loading_ratio": [
+        0.9781476007719591,
+        0.20791169084951444
+      ],
+      "absolute_difference_from_phase": 4.96393581438341e-11
+    },
+    {
+      "epsilon": "1/30",
+      "physical_loading_ratio": [
+        0.9781476007246794,
+        -0.2079116908043113
+      ],
+      "absolute_difference_from_phase": 1.625233943592072e-11
+    },
+    {
+      "epsilon": "-1/50",
+      "physical_loading_ratio": [
+        0.9921147013398643,
+        0.1253332336065259
+      ],
+      "absolute_difference_from_phase": 4.9266012824357684e-11
+    },
+    {
+      "epsilon": "1/50",
+      "physical_loading_ratio": [
+        0.9921147013036025,
+        -0.12533323351458275
+      ],
+      "absolute_difference_from_phase": 5.089698034290504e-11
+    },
+    {
+      "epsilon": "-1/100",
+      "physical_loading_ratio": [
+        0.9980267284759806,
+        0.06279051949741579
+      ],
+      "absolute_difference_from_phase": 5.738998194932313e-11
+    },
+    {
+      "epsilon": "1/100",
+      "physical_loading_ratio": [
+        0.9980267284448993,
+        -0.06279051954216608
+      ],
+      "absolute_difference_from_phase": 2.1016003601487816e-11
+    },
+    {
+      "epsilon": "-1/1000",
+      "physical_loading_ratio": [
+        0.9999802608246597,
+        0.006283143953705127
+      ],
+      "absolute_difference_from_phase": 3.363537375889427e-11
+    },
+    {
+      "epsilon": "1/1000",
+      "physical_loading_ratio": [
+        0.9999802608731823,
+        -0.006283143961289757
+      ],
+      "absolute_difference_from_phase": 1.7571651118603302e-11
+    }
+  ]
+}

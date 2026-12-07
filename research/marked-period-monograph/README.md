@@ -2,7 +2,7 @@
 
 **Differential Galois groups, logarithmic periods and elliptic K3 surfaces**
 
-Annular Periods Project · December 7, 2026
+Annular Periods Project · Expanded edition · December 7, 2026
 
 [Read the monograph](monograph.pdf) · [LaTeX source](monograph.tex) · [Machine certificates](certificates/) · [Run the calculations](replay.py)
 
@@ -25,7 +25,22 @@ The input is the eleven-state rational connection at repository revision `a8ce52
 | Specialization arithmetic | All 39 nonlinear primitive division factors through order 20 have full symmetric Galois group and jointly linearly disjoint splitting fields. |
 | Finite characteristic | At every prime from 29 through 101, the curvature partition across every regular geometric fiber is $(4,3,2,2)$, except at $(p,s)=(37,18)$ where it is $(3,3,3,2)$. |
 
-The monograph distinguishes the rational connection, its marked abstract cycles and a particular normalization of the original loaded physical threshold contour. The last comparison retains the hypothesis attached to the archived manuscript.
+## Results of the expanded edition
+
+| Object | Result |
+| --- | --- |
+| Physical seed | With positive based meridians the threshold scalar is multiplied by $-2\pi^2i/3^{15/2}$. Its subsequent $-16$ variation has coefficient $-17496\sqrt3\,\pi$ in the ordinary seed convention. |
+| Integral eleven-state action | The physical normalized moment belongs to $\mathbb Z$ for every continued word. The nine archived matrices give an invariant lattice. Two analytic comparisons use 81,000 and 1,210 entries respectively. |
+| Regulator tower | The local variation at regulator order $j$ has block length $j+2$. Its highest logarithm is fixed by the signed ordinary physical period. |
+| Discrete elliptic image | Two rank-three free modular groups with equal winding number, times the rank-two free projective Legendre group. This Zariski-dense subgroup has infinite index. |
+| Actual pure translations | Hirsch rank 33, lower central dimensions 33, 12, 4, and center dimension six. At every prime $\ell\ge5$ their image modulo $\ell^a$ has order $\ell^{33a}$. |
+| Full local closures | The first complete positive-depth levels are exactly 16 at two and 9 at three. At each $\ell\ge5$ the congruence kernels of the full group have order $\ell^{48}$ from the first level onward. |
+| Repeated character | An explicit birational map identifies the two K3 twists over $\mathbb Q$. Their common transcendental form is $\langle2,6\rangle$. The minimum product of adjacent pencil indices is three. |
+| Cyclic Jacobians | The genus-$N-1$ family has full-rank actual relative translations of rank $2N-2$. Its absolute group is thin for $N\ge4$. The software computes primitive Euler factors by Frobenius orbits. |
+| Fixed spectral weights | At a rational nonresonant weight the marked scalar has minimal order three and continued transcendence degree five. The entire joint field has degree $3a+2b$ for the equivalence classes specified in the paper. |
+| Uniform curvature | The seven-state quotient has generic partition $(4,2,1)$. A degree-three relative period proves the full fourth power vanishes at all sufficiently large good primes, giving full generic partition $(4,3,2,2)$. At those primes only $s^2=-9$ can support a vanishing full cube. |
+
+The threshold proof fixes both labeled cuts and the upper connector to the nodal comparison point. The large-prime curvature proof and fixed-weight lattice theorems are uniform. Individual prime receipts and historical Taylor balls have their specific coverage documented beside the relevant inputs.
 
 ## Reproduction
 
@@ -40,7 +55,7 @@ pdflatex -interaction=nonstopmode -halt-on-error monograph.tex
 pdflatex -interaction=nonstopmode -halt-on-error monograph.tex
 ```
 
-The replay recomputes the new JSON receipts in memory and compares them to the published values. The inherited option additionally executes the nine predecessor symbolic and interval checks. To regenerate the four PDF illustrations after reproducing their inputs, run `python make_figures.py`. The mathematical tests do not depend on the figures. The standalone arithmetic and analytic checks include full polynomial identities at every odd prime through 101 for the spectral family. The general odd-prime result is proved in the monograph.
+The replay recomputes the new JSON receipts in memory and compares them to the published values. The inherited option additionally executes the nine predecessor symbolic and interval checks. To regenerate the six PDF illustrations after reproducing their inputs, run `python make_figures.py`. The mathematical tests do not depend on the figures. The standalone arithmetic and analytic checks include full polynomial identities at every odd prime through 101 for the spectral family. The general odd-prime result is proved in the monograph.
 
 ## Reading the certificates
 
@@ -52,3 +67,21 @@ The replay recomputes the new JSON receipts in memory and compares them to the p
 - [Independent K3 discriminant-form check](certificates/eta_discriminant.json), [deformation identity and CM list](certificates/modular_deformation_receipt.json), [independent analytic period enclosure](certificates/k3_period_receipt.json), and [geometric curvature strata](certificates/rank_eleven_pcurvature.json).
 
 The scalar operator, factorization witnesses and characteristic-$p$ calculations concern this explicit source. The general results on all indices, all logarithmic degrees, and the K3 period map are proved in the text.
+
+## Expanded source materials
+
+The sibling [physical source directory](../uncut-threshold-source/) contains the losslessly compressed 65-state two-parameter equation, the 38-state analysis inputs, the nine integral matrices and the enclosures used for the first comparison. The [provenance](../uncut-threshold-source/PHYSICAL_SOURCE_PROVENANCE.md) distinguishes recomputed matrix products from the archived Taylor bounds. The independent eleven-state transport can be repeated from the rational differential equation and its two scalar normalization anchors.
+
+The program [cyclic_euler.py](cyclic_euler.py) computes the zeta numerator of a spectral curve, subject to an explicit finite-field size budget.
+
+## Extended replay
+
+The default checks include the recovered threshold lattice and its first comparison, the physical threefold, both K3 pencils, the integral enveloping algebra, the two residual matrix groups and the Lie algebra computations. Add **--transport** to repeat the independent eleven-state Taylor comparison with rigorous balls. Add **--survey** to recompute the extended prime-by-prime polynomials and fiber ranks. The survey uses the requested job count within a single prime range at a time. Both options can be combined with **--inherited**.
+
+On the unvaried physical sheet the scalar is holomorphic through −16. At the neighboring threshold −18 its leading nonanalytic term is $z^2\log(z)\,\pi/(8748\sqrt3)$, with $z=s+18$.
+
+The geometric proof is independent of prime enumeration. The native eleven-state gauge has a denominator divisible by 467, so this prime is studied separately in an equivalent triangular integral model. The extended finite survey certifies generic index four at all 364 primes from 7 through 2477. Its two exceptional regular cube fibers are (37,18) and (313,238).
+
+The supplementary quadratic-locus test then inspects the next 1,125 primes through 12,497. Across all 1,489 primes from 7 through that point its only vanishing cubes occur at (37,18) and (313,238). Unlike the 77-site verification through 2477, this extension tests the two candidate geometric points at each prime.
+
+For the optional physical regulator midpoint illustration, install NumPy, SciPy and mpmath and run [illustrate_physical_loading.py](illustrate_physical_loading.py). Its output depends on floating-point tolerances. The exact regulated-line generator and the main analytic and algebraic receipts use the stated SymPy/FLINT dependencies.

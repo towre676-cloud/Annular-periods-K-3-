@@ -1,0 +1,142 @@
+\section{A reciprocal Hasse identity for the two sunrise planes}
+\label{sec:reciprocal-bridge}
+
+Write $P_\pm=s(s\mp1)(s\mp9)$,
+$L_\pm=\partial_s P_\pm\partial_s+(s\mp3)$, and
+$h=H_p(s), k=H_p(-s)$ for the normalized polynomial Hasse solutions.
+In the elliptic frames with states $(y,sy')$ put
+\[
+ v_+=(h,sh')^t,\qquad v_-=(k,sk')^t,\qquad
+ w_+=\frac{P_+}{s}(-sh',h).
+\]
+The row $w_+$ is horizontal in the dual connection. The following
+identity concerns the four-dimensional quotient containing the two
+sunrise planes and omitting the character rows. It is distinct from
+the four-dimensional marked elliptic submodule.
+
+\begin{theorem}[Universal squared curvature of the sunrise bridge]
+For every sufficiently large good prime the curvature of the
+two-sunrise bridge satisfies $\Psi_{\rm br}^3=0$ and
+\[
+ (\Psi_{\rm br}^2)_{M,P}=
+ \left(\frac{2880(s^2+9)}{P_+P_-}\right)^p v_-w_+ .
+\]
+Every other block of the square vanishes. In particular its generic
+Jordan partition is $(3,1)$, and its square drops to zero on the
+regular base precisely at $s^2=-9$. The formula below on a simplified
+rational model is valid for $p>5$.
+\end{theorem}
+
+\begin{proof}
+Put $t_\pm=(s\mp1)(s\mp9)$. In the rational seven-state Fuchsian
+frame take the first four coordinates in the order $(P,M)$. Subtract
+$J$ times the first plane from the second, with
+\[
+\begin{split}
+ J_{11}&=6t_+(71s^2+302s-153)/t_-,\\
+ J_{12}&=12t_+(71s^3+122s^2-899s-54)/(s t_-),\\
+ J_{21}&=-6s(71s^3-567s^2-791s+6087)/t_-,\\
+ J_{22}&=-12t_+(71s^2-37s-686)/t_-.
+\end{split}
+\]
+Direct rational substitution gives the two scalar equations
+\[
+ L_+y=0,\qquad L_-z=c[sy+(s^2+9)y'],\quad c=2880 .
+\]
+Indeed the resulting mixed matrix has just its bottom row nonzero,
+equal to $c(s/t_-,(s^2+9)/(s t_-))$. An off-diagonal shear does
+not change the sole nonzero block of the squared curvature of a bridge
+with square-zero diagonal blocks.
+
+Let $n=p-1$. Two elementary symmetries show that $h$ has degree $n$,
+with leading coefficient of square one, and
+\[
+ h(0)^2=h(1)^2=h(9)^2=1,\qquad h(9/s)=\epsilon s^{-n}h(s),\quad\epsilon^2=1.
+\]
+For each of $R=9/s,\,9(s-1)/(s-9)$ put $W=1/s,\,1/(s-9)$,
+respectively. One has the differential identity
+$L_+(W y(R))=W (L_+y)(R)$. Multiply by the $p$th power of the
+denominator of $W$ in characteristic $p$. The resulting transform
+of $h$ is a nonzero polynomial solution of degree at most $n$.
+Such solutions span a line: the first nonzero term at zero of an
+unnormalized solution has degree $j$ with $9j^2=0$, which forces $j=0$
+for $0\le j<p$. The same observation applied to a difference proves
+uniqueness. The two M\"obius matrices square to $9I$ and $72I$,
+so both transform eigenvalues have square one. Evaluation at zero
+and at one gives the three cusp values and the leading term.
+In particular the zeros of $h$ off the cusps are simple: a zero of
+multiplicity $1<j<p$ at an ordinary point violates the leading
+coefficient $P_+(a)j(j-1)$ in its differential equation. The same
+statements hold by reflection for $k$.
+
+For a rational differential $a(s)\,ds$ let $\mathcal C(a)$ denote
+the coefficient of its Cartier transform, with constants taken in
+a perfect field. If it has only simple poles after subtraction of
+exact differentials and decays at infinity, then
+\[
+ \mathcal C(a)=\sum_{b}\frac{\operatorname{Res}_b(a\,ds)^{1/p}}{s-b}
+\]
+in the convention identifying the Frobenius twist of the variable;
+in the uses below all nonzero residues are at prime-field cusps, so
+the expression is simply their original partial fractions. Equivalently
+$-\partial_s^{\,p-1}a=\mathcal C(a)^p$. Write
+\[
+ A=\frac1{P_+h^2},\qquad B=\frac1{P_-k^2}.
+\]
+At ordinary zeros of $h$, the double poles of $A$ have zero
+residue by $L_+h=0$. At its three cusps it has the same residues
+as $1/P_+$ and it is proper at infinity. Thus
+$\mathcal C(A)=1/P_+$, and similarly $\mathcal C(B)=1/P_-$.
+
+Variation of constants writes $y=h x$, $z=kY$ and
+\[
+ x'=A u,\qquad u'=0,\qquad Y'=B v,\qquad
+ v'=f x+g u
+\]
+with $f=ck[sh+(s^2+9)h']$, $g=c(s^2+9)k/(P_+h)$.
+The polynomial $f$ has a primitive $F$ which may be chosen with
+\[
+ F(s)+F(-s)=c(s^2+9)h(s)k(s),\qquad
+ F(0)=9c/2,\qquad [s^{2p}]F=c/2 .
+\]
+To see this, subtract $\tfrac c2[(s^2+9)hk]'$ from $f$. What remains
+is $\tfrac c2(s^2+9)(kh'-k'h)$, an even polynomial $Q$ of degree
+at most $2p-2$. The reciprocal symmetry of $h$ and $k$ gives
+$Q(9/s)=-s^{-2n}Q(s)$. Consequently the sole possibly nonintegrable
+coefficient $[s^{p-1}]Q$ is zero. Its termwise odd primitive,
+with zero constant and no $s^p$ term, has degree at most $2p-1$.
+Adding $\tfrac c2(s^2+9)hk$ gives the asserted $F$.
+
+Put $v_0=v-Fx$ and $U=g-FA$, $V=FB$. The new equations are
+\[
+ x'=A u,\qquad v_0'=Uu,\qquad Y'=Bv_0+Vx.
+\]
+This strict triangular system has only paths of length two. Its
+curvature cube therefore vanishes, and its square sends $u$ to $Y$
+with coefficient
+\[
+ [\mathcal C(B)\mathcal C(U)+\mathcal C(V)\mathcal C(A)]^p .
+\]
+Indeed only first-adjacent entries matter in the square and their
+curvatures are $\partial_s^{p-1}$ of the respective entries.
+
+At a zero of $h$, $FA$ has at most a double pole. Its residue there is
+$F'/(P_+ h'^2)$ evaluated at that zero, exactly the residue of $g$.
+The possible double poles of $FB$ at a zero of $k$ have residue zero
+since $F'=f$ vanishes there. At a positive-sunrise cusp $a=0,1,9$,
+the residue of $U$ is $F(-a)/P_+'(a)$, by the symmetry of $F$.
+The residue of $V$ at $-a$ is the same, since $P_-'(-a)=P_+'(a)$.
+Both forms have leading asymptotic $c/(2s)$ at infinity.
+It follows that
+\[
+ \mathcal C(U)=\frac{T(s)}{P_+(s)},\qquad
+ \mathcal C(V)=\frac{T(-s)}{P_-(s)}
+\]
+for a polynomial $T$ of degree two with leading coefficient $c/2$
+and constant coefficient $9c/2$. The last coefficient follows from
+the residue at zero. Adding the two contributions cancels the unknown
+linear coefficient. This gives the claimed coefficient
+$c(s^2+9)/(P_+P_-)$. Returning from scalar variation of constants gives
+the vector and covector displayed in the statement. They never vanish
+as whole vectors on the regular base, by simplicity of the Hasse zeros.
+\end{proof}

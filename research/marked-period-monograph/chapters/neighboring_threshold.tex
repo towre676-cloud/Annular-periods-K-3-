@@ -1,0 +1,60 @@
+\section{The neighboring threshold on the unvaried physical sheet}
+For the uncut, unit-mass scalar on $t=u=-s/2$ use the normalizations of
+Section~\ref{sec:physical-signed-contour}. On the projective simplex $\sum a_i=1$
+its Euclidean-continuation value at zero regulator is
+\[
+ I(s)=-2\int_{\Delta^6}\frac{U\,da}{F^3},\quad
+ F=U-sP_s+\tfrac{s}{2}(P_t+P_u),\qquad U=lm+ln+mn,
+\]
+where $l=a_1+a_2+a_3$, $m=a_4+a_5$, $n=a_6+a_7$,
+$P_s=a_1a_3(m+n)+a_1a_5a_7+a_3a_4a_6$, $P_t=a_2a_5a_6$ and $P_u=a_2a_4a_7$.
+The minus sign and the factor two are the seven-propagator Wick sign and $\Gamma(3)$,
+respectively. Here $da$ denotes the usual simplex measure obtained by eliminating one coordinate.
+
+\begin{theorem}
+The physical sheet is holomorphic near every real $-18<s<0$, including $s=-16$.
+At its left endpoint put $z=s+18>0$. There are constants $b_0,b_1,b_2$ such that
+\[
+ I(-18+z)=b_0+b_1z+\frac{\pi}{8748\sqrt3}\,z^2\log z+b_2z^2+O(z^{5/2}).
+\]
+\end{theorem}
+\begin{proof}
+For $v=-s>0$, $P_t+P_u\le lmn$ and
+$(l+m+n)(lm+ln+mn)\ge9lmn$. Thus $F\ge(1-v/18)U$ for $v<18$.
+Each cubic numerator divided by $U$ on the simplex is bounded; for $P_s$ this follows,
+for example, from $a_1a_3(m+n)\le lU$ and $a_1a_5a_7+a_3a_4a_6\le lmn$.
+The density after projecting to the three sums is proportional to $l^2mn$. Hence $U^{-2}$
+is integrable, including all three vertices of the sums triangle, proving holomorphy
+by uniform bounds in a complex neighborhood. At $v=18$ equality with $U\ne0$ forces
+$l=m=n=1/3$, $a_2=l$, and either $(a_5,a_6)=(m,n)$ or $(a_4,a_7)=(m,n)$.
+Near $U=0$ one has $lmn/U=(1/l+1/m+1/n)^{-1}\to0$. Away from fixed small
+neighborhoods of the two points the same domination is consequently uniform at $v=18$.
+
+At the first point use $L=l-1/3$, $M=m-1/3$ and inward coordinates
+$(x_1,x_2,x_3,x_4)=(a_1,a_3,a_4,a_7)$. The affine Jacobian in absolute value is one.
+The complementary coordinates give the same expansion at the other point. Set
+$Q=2(L^2+LM+M^2)$, $\rho=Q+\sum x_i$, $t_0=z/54$. Direct expansion gives
+\[
+ F=t_0+\rho+O(\rho^{3/2}+z\sqrt\rho),\quad
+ F_z=1/54+O(\sqrt\rho),\quad U=1/3+O(\rho).
+\]
+Indeed, $U-9lmn=Q+9LM(L+M)$ and
+$P_t+P_u=lmn-\frac19\sum x_i+O(\rho^{3/2})$, whereas $P_s=O(\rho^2)$.
+The quadratic form has determinant three and is positive definite. In the indicated
+neighborhoods $F$ and $t_0+\rho$ are uniformly comparable.
+
+Three derivatives give $I'''=120\int U F_z^3 F^{-6}da$. The model integral per point is
+\[
+ \int_{\mathbb R^2\times\mathbb R_+^4}
+ \frac{dL\,dM\,d^4x}{(t_0+Q+\sum x_i)^6}=
+ \frac{\pi}{120\sqrt3}\,t_0^{-1}.
+\]
+This follows by a positive Laplace transform, one Gaussian integral and four elementary
+positive-ray integrals. Replacing the original integrand by its model incurs
+$O(z^{-1/2})$: the error is bounded by a constant times
+$\sqrt\rho\,(t_0+\rho)^{-6}$, with radial density proportional to $\rho^4d\rho$.
+The deleted model tails are bounded uniformly. Combining both points gives
+$I'''(-18+z)=2\pi/(8748\sqrt3\,z)+O(z^{-1/2})$. Integration three times proves the stated
+expansion. The uniform first-sheet neighborhood through $-16$ distinguishes this threshold
+from the nodal monodromy of the based three-particle variation.
+\end{proof}

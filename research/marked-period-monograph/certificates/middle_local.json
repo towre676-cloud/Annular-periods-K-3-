@@ -1,0 +1,364 @@
+{
+  "source_SHA256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "local_types": {
+    "0": {
+      "ramification": 2,
+      "nilpotent_rank": 2,
+      "fuchsian_shear_weights": [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -3,
+        -3
+      ],
+      "details": {
+        "0": {
+          "residue_roots": {
+            "0": 2,
+            "2": 2
+          },
+          "logarithm_nullities": [
+            2,
+            4
+          ],
+          "jordan_blocks": [
+            2,
+            2
+          ]
+        },
+        "1/2": {
+          "residue_roots": {
+            "-1/2": 1,
+            "1/2": 1,
+            "3/2": 1
+          },
+          "logarithm_nullities": [
+            3
+          ],
+          "jordan_blocks": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "1": {
+      "ramification": 1,
+      "nilpotent_rank": 0,
+      "fuchsian_shear_weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "details": {
+        "0": {
+          "residue_roots": {
+            "0": 7
+          },
+          "logarithm_nullities": [
+            7
+          ],
+          "jordan_blocks": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "-1": {
+      "ramification": 1,
+      "nilpotent_rank": 1,
+      "fuchsian_shear_weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "details": {
+        "0": {
+          "residue_roots": {
+            "-1": 1,
+            "0": 6
+          },
+          "logarithm_nullities": [
+            6,
+            7
+          ],
+          "jordan_blocks": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "9": {
+      "ramification": 1,
+      "nilpotent_rank": 0,
+      "fuchsian_shear_weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "details": {
+        "0": {
+          "residue_roots": {
+            "0": 7
+          },
+          "logarithm_nullities": [
+            7
+          ],
+          "jordan_blocks": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "-9": {
+      "ramification": 1,
+      "nilpotent_rank": 1,
+      "fuchsian_shear_weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "details": {
+        "0": {
+          "residue_roots": {
+            "-1": 1,
+            "0": 6
+          },
+          "logarithm_nullities": [
+            6,
+            7
+          ],
+          "jordan_blocks": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "4": {
+      "ramification": 1,
+      "nilpotent_rank": 1,
+      "fuchsian_shear_weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "details": {
+        "0": {
+          "residue_roots": {
+            "0": 7
+          },
+          "logarithm_nullities": [
+            6,
+            7
+          ],
+          "jordan_blocks": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "-4": {
+      "ramification": 2,
+      "nilpotent_rank": 0,
+      "fuchsian_shear_weights": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        -1
+      ],
+      "details": {
+        "0": {
+          "residue_roots": {
+            "0": 5,
+            "1": 1
+          },
+          "logarithm_nullities": [
+            6
+          ],
+          "jordan_blocks": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "1/2": {
+          "residue_roots": {
+            "-1/2": 1
+          },
+          "logarithm_nullities": [
+            1
+          ],
+          "jordan_blocks": [
+            1
+          ]
+        }
+      }
+    },
+    "-12": {
+      "ramification": 1,
+      "nilpotent_rank": 1,
+      "fuchsian_shear_weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "details": {
+        "0": {
+          "residue_roots": {
+            "0": 5,
+            "1": 2
+          },
+          "logarithm_nullities": [
+            6,
+            7
+          ],
+          "jordan_blocks": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "-16": {
+      "ramification": 1,
+      "nilpotent_rank": 1,
+      "fuchsian_shear_weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "details": {
+        "0": {
+          "residue_roots": {
+            "0": 7
+          },
+          "logarithm_nullities": [
+            6,
+            7
+          ],
+          "jordan_blocks": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "infinity": {
+      "ramification": 2,
+      "nilpotent_rank": 2,
+      "fuchsian_shear_weights": [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        -2,
+        -3
+      ],
+      "details": {
+        "0": {
+          "residue_roots": {
+            "1": 3,
+            "3": 1,
+            "4": 1
+          },
+          "logarithm_nullities": [
+            3,
+            4,
+            5
+          ],
+          "jordan_blocks": [
+            3,
+            1,
+            1
+          ]
+        },
+        "1/2": {
+          "residue_roots": {
+            "1/2": 1,
+            "3/2": 1
+          },
+          "logarithm_nullities": [
+            2
+          ],
+          "jordan_blocks": [
+            1,
+            1
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "source_SHA256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "gauge": "triangular",
+  "prime_bounds_inclusive": [
+    467,
+    467
+  ],
+  "mode": "roots",
+  "ranks_are_powers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "records": [
+    {
+      "prime": 467,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    }
+  ]
+}

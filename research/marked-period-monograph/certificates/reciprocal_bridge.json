@@ -1,0 +1,396 @@
+{
+  "source_SHA256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "symbolic_checks": [
+    "rational_bridge_gauge",
+    "two_eta_rows",
+    "trivial_row",
+    "two_sunrise_Abel_rows",
+    "cubic_telescoper",
+    "algebraic_endpoint"
+  ],
+  "effective_denominators": {
+    "source_frame_constant_primes": [
+      2,
+      3,
+      5,
+      467
+    ],
+    "original_matrix_constant_primes": [
+      2,
+      3,
+      5,
+      467
+    ],
+    "triangular_matrix_constant_primes": [
+      2,
+      3,
+      5
+    ],
+    "all_finite_denominator_roots_in": [
+      0,
+      1,
+      -1,
+      4,
+      -4,
+      9,
+      -9,
+      -12,
+      -16
+    ],
+    "source_frame_determinant": "-2000*s^5/((s-1)^2*(s-9)^2*(s+1)*(s+9))"
+  },
+  "finite_checks": [
+    {
+      "p": 11,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 13,
+      "epsilon": 1,
+      "eta_hasse_inputs": [
+        [
+          5,
+          4
+        ],
+        [
+          12,
+          7
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 17,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 19,
+      "epsilon": 1,
+      "eta_hasse_inputs": [
+        [
+          7,
+          13
+        ],
+        [
+          16,
+          8
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 23,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 29,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          14
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 31,
+      "epsilon": 1,
+      "eta_hasse_inputs": [
+        [
+          7,
+          2
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 37,
+      "epsilon": 1,
+      "eta_hasse_inputs": [
+        [
+          32,
+          1
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 41,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          14
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 43,
+      "epsilon": 1,
+      "eta_hasse_inputs": [
+        [
+          29,
+          23
+        ],
+        [
+          37,
+          16
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 47,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 53,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 59,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          51
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 61,
+      "epsilon": 1,
+      "eta_hasse_inputs": [
+        [
+          39,
+          18
+        ],
+        [
+          48,
+          55
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 67,
+      "epsilon": 1,
+      "eta_hasse_inputs": [
+        [
+          53,
+          15
+        ],
+        [
+          61,
+          16
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 71,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          58
+        ],
+        [
+          0,
+          46
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 73,
+      "epsilon": 1,
+      "eta_hasse_inputs": [
+        [
+          68,
+          62
+        ],
+        [
+          42,
+          34
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 79,
+      "epsilon": 1,
+      "eta_hasse_inputs": [
+        [
+          64,
+          40
+        ],
+        [
+          69,
+          53
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 83,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 89,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          57
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 97,
+      "epsilon": 1,
+      "eta_hasse_inputs": [
+        [
+          29,
+          52
+        ],
+        [
+          23,
+          68
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    },
+    {
+      "p": 101,
+      "epsilon": -1,
+      "eta_hasse_inputs": [
+        [
+          0,
+          38
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "squared_bridge_polynomial_identity": true,
+      "horizontal_lift": true
+    }
+  ]
+}

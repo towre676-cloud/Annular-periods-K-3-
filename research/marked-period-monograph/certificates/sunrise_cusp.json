@@ -1,0 +1,103 @@
+{
+  "source_sha256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "row_flux": [
+    "(s - 9)*(s - 1)*(71*s**2 + 218*s + 99)/(10*(s + 1)**2)",
+    "(213*s**3 - 102*s**2 - 1319*s - 480)/(10*s*(s + 1)**2)"
+  ],
+  "minus_one_double": [
+    "-96",
+    "-262/5"
+  ],
+  "minus_one_simple": [
+    "1048/5",
+    "-24/5"
+  ],
+  "regularizing_primitive_row": [
+    "96/(s + 1)",
+    "262/(5*(s + 1))"
+  ],
+  "finite_invariant_residues": {
+    "0": 0,
+    "1": 0,
+    "9": 0
+  },
+  "normalized_period_at_infinity": "z*(639*z**4 + 93*z**3 + 15*z**2 + 3*z + 1)",
+  "infinity_forcing_principal_part": "144/z - 959/(10*z**2) + 71/(5*z**3)",
+  "infinity_shift_units_of_(2pi_i)^2": 144,
+  "cusp_order": [
+    0,
+    1,
+    9,
+    "infinity"
+  ],
+  "primitive_integer_monodromy": [
+    [
+      [
+        -5,
+        2,
+        0
+      ],
+      [
+        -18,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        -5,
+        3,
+        0
+      ],
+      [
+        -12,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        -6,
+        1,
+        0
+      ],
+      [
+        -6,
+        1,
+        1
+      ]
+    ]
+  ]
+}

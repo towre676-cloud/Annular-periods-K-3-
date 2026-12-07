@@ -1,0 +1,98 @@
+\section{An integral comparison across the repeated character}
+\label{sec:eta-transmission}
+The multiplicity space $U$ of $\eta=s^{-1/2}$ occurs as a target for the reflected sunrise plane $M$ and as a source for the marked elliptic plane $E$. A change of basis in $U$ acts contragrediently on the two pairs of extension classes. Consequently the separate rationality of their spans does not suffice to mark both pairs. In this section we determine their common marking and the obstruction to simultaneous primitivity.
+
+Let $H_M=H^1_{\rm par}(M^\vee\otimes\eta)$ and $H_E=H^1_{\rm par}(E\otimes\eta^{-1})$. The polarizations identify the dual elliptic planes with the original planes up to a scalar. Let $T_M,T_E$ denote the transcendental lattices of the corresponding quadratic twists. Correspondence statements below concern only the two adjacent extension pencils. They do not assert the descent of the higher extension data in the whole eleven-dimensional representation.
+
+\begin{theorem}\label{thm:eta-transport}
+The incoming pencil identifies $U^*$ over $\mathbb C$ with $T_{M,\mathbb C}=H_M$. The outgoing pencil identifies $U$ with $T_{E,\mathbb C}\subset H_E$, the orthogonal complement of the algebraic section. The two K3 twists are birational over $\mathbb Q$ and both transcendental lattices are $\langle2,6\rangle$. After contraction in $U$, the tensor of the two pencils is, up to one nonzero scalar, the tensor of the integral Hodge isometry supplied by this birational map. Both adjacent pencils therefore admit a common rational Betti marking and, after changes of integral scale, a common integral marking.
+\end{theorem}
+
+\subsection{The two de Rham pencils}
+Let $h_1,h_2$ be the incoming classes, and $f_1,f_2$ the outgoing classes in the original order of the two equal-character coordinates. We use the same letters for their scalar representatives. Write $p=s(s+1)(s+9)$, $S=s(s+12)$, $P=S(S-64)$ and $r=S'=2(s+6)$. On the incoming side undo the rational scaling in the second sunrise coordinate, obtaining the flux basis $(y,py')$. Given a forcing row $(a,b)$ into $\eta$, use the symplectic identification $(a,b)\mapsto (b,-a)^{\mathsf T}$ and subtract the covariant derivative of $(0,-pb)^{\mathsf T}$. The resulting column is $(0,h)^{\mathsf T}$, where $h=-a+(pb)'+pb/(2s)$. From the actual eleven-state rows one obtains
+\[
+ h_1=\frac1{20s},\qquad h_2=\frac{11s^4+14s^3+16s^2-78s-27}{120s^2(s+1)^2}.
+\]
+On the outgoing side use the flux basis $(Y,P\partial_S Y)$. The inhomogeneous equation $D Y=f\eta$, $D=\partial_S P\partial_S+1/4$, gives a column $(0,rf)^{\mathsf T}$ after division by $\eta$. The original column reduction gives
+\begin{align*}
+ f_1&=\frac{25s^5+450s^4+1168s^3-14528s^2-94720s+70656}{1024(s+6)^3},\\
+ f_2&=\frac{3s^6-2s^5-720s^4+28512s^3+294144s^2+276480s+1548288}{2048s(s+6)^3(s+12)^2}.
+\end{align*}
+The section class has representative $g=-(s^2+42s-144)/(8(s+6)^3)$. The foregoing expressions all refer to the indicated rational flux coordinates.
+
+\begin{lemma}\label{lem:eta-cups}
+In these coordinates the parabolic residue pairings give
+\[
+ B_M=\begin{pmatrix}0&-2/75\\-2/75&32/225\end{pmatrix},\qquad
+ B_E=\begin{pmatrix}-1/6&-1/32&0\\-1/32&0&0\\0&0&3/4\end{pmatrix}
+\]
+in the respective bases $(h_1,h_2)$ and $(f_1,f_2,g)$. The incoming holomorphic line is $\mathbb C h_1$ and the outgoing one is $\mathbb C f_2$. More precisely, $[1/r]=-16[f_2]$ on the outgoing surface.
+\end{lemma}
+\begin{proof}
+For a parabolic class take a formal meromorphic solution of its inhomogeneous system at each puncture. Pair this primitive with the second forcing one-form and sum the residues. This is the de Rham cup pairing with local supports: on punctured disks the parabolic form is exact, so a lift to compactly supported cohomology is given by subtracting the covariant derivatives of cutoff local primitives. Integration by parts gives the sum of boundary residues, up to a sign common to both systems. An alternative formal primitive gives the same residue since its difference is horizontal and the second forcing is locally exact.
+
+If $v_i$ denotes the first component of the local primitive in the flux frame, the integrands on the two sides are $s v_i h_j\,ds$ and $v_i r f_j\,ds/s$. The scalar prefactors $s,1/s$ follow by solving the determinant equation for the alternating pairing after twisting. The finite computation is reproducible without quadrature. On the incoming side $v_i$ solves
+\[
+ p v_i''+(p'-2\beta p)v_i'+\big((\beta^2-\beta')p-\beta p'+s+3\big)v_i=h_i,
+ \qquad \beta=-1/(2s).
+\]
+On the outgoing side it solves $\eta^{-1}D(\eta v_i)=f_i$. Substitute local Laurent series at $0,-1,-9,\infty$ for $M$, and $0,4,-6,-12,-16,\infty$ for $E$. The point $-6$ occurs in the scalar coefficients. The lower exponent is bounded by the lowest forcing order after subtraction of the indicial shift and the smallest integral indicial root. Solve through the largest integral resonance and every coefficient entering the residue. The exact certificate checks that all remaining free coefficients cancel. For instance, the local contributions to $B_M(h_1,h_2)$ at $0,-1,-9,\infty$ are $-1/200,-1/300,0,-11/600$. For $E$ the extra row and column for $1/r$ have pairings $(1/2,0,0,0)$ with $(f_1,f_2,g,1/r)$. The three-dimensional parabolic pairing is nondegenerate, proving the displayed relation.
+
+For the cubic invariant differential $\omega=dX/(2Y)$, the holomorphic two-form on each twist is $ds/\sqrt{s}\wedge\omega$. This is regular on the minimal K3 by the elliptic canonical bundle formula, or in the double-plane models below. Incoming $h$ represents $\sqrt{s}\,h\,ds\wedge\omega_M$, so $h_1$ is $1/20$ of that form. Outgoing $f$ represents $r f\,ds/\sqrt{s}\wedge\omega_E$, making $1/r$ the corresponding holomorphic representative. Since the outgoing plane is orthogonal to the algebraic class and has dimension two, it is the full transcendental plane.
+\end{proof}
+
+\subsection{A rational map between the K3 models}
+The reflected sunrise cubic in the flux convention is
+\[
+ y_M^2=x_M\big(x_M^2+((s+3)^2-12)x_M/4-s\big).
+\]
+This follows from the Weierstrass model of the sunset pencil with modular variable $t=-s$ in Bloch--Vanhove, equations (4.4)--(4.6). Its original fibers at $0,-1,-9,\infty$ are $I_2,I_3,I_1,I_6$. The twist by $s$ has fibers $I_2^*,I_3,I_1,I_6^*$. Their root ranks already give Picard rank twenty and Mordell--Weil rank zero. Torsion injects into the component group at an additive fiber in characteristic zero, so the $I_2^*$ bounds its exponent by two. The other two-torsion roots require the square root of $(s+1)^3(s+9)$, proving that the torsion order is two. Shioda's formula gives Néron--Severi determinant $-4\cdot3\cdot4/4=-12$. In particular $H_M$ is wholly transcendental. The following map identifies its integral lattice with that of the outgoing twist without relying on discriminant alone.
+
+For the outgoing polynomial cubic substitute $s=x$, $X=x(x+y+12)$. Its twisted surface becomes
+\[
+ W^2=xy(xy+64)(x+y+12).
+\]
+Its holomorphic form $\Omega_E=ds/\sqrt{s}\wedge dX/(2Y)$ equals $dx\wedge dy/(2W)$. For the incoming sunrise plane take the two symmetric coordinates $A=u+v$, $B=uv$ in the cubic pencil, where
+\[
+ t=(A+1)(A+B)/B,\quad s=-t,\quad
+ x_M=-(A+1)/B,\quad 2y_M=(t-1)(u-v)x_M/A.
+\]
+On the sign cover the quotient by sheet exchange followed by elliptic negation has coordinates $A,B,C=B\sqrt{s}(u-v)$. Thus
+\[
+ C^2=-B(A+1)(A+B)(A^2-4B),\qquad
+ \Omega_M=ds/\sqrt{s}\wedge dx_M/(2y_M)=dA\wedge dB/C.
+\]
+The following rational map sends the outgoing surface to the incoming one:
+\[
+ A=-\frac{y(x+16)}{x(y-4)},\qquad B=-\frac yx,\qquad
+ C=\frac{2y(x+4y)}{x^3(y-4)^2}\,W .
+\]
+Its inverse base coordinates are $x=-4(A+4B)/(B(A+1))$ and $y=4(A+4B)/(A+1)$. Substitution verifies the two branch polynomials. Its Jacobian in $(A,B)$ is $-4y(x+4y)/(x^3(y-4)^2)$, hence $\Phi^*\Omega_M=-4\Omega_E$. Since smooth projective K3 surfaces are minimal, this birational correspondence induces an integral Hodge isometry on their transcendental lattices, both isometric to $\langle2,6\rangle$.
+
+\subsection{Identifying the tensor and its integral indices}
+Set $h_-=h_2+8h_1/3$ and $f_-=f_1-8f_2/3$. By the lemma $h_-,f_-$ span the second isotropic lines in the two transcendental planes. Each is the $(0,2)$ line since the $(2,0)$ and $(0,2)$ lines are precisely the two isotropic lines of the complexified rank-two form. Contraction through $U$ gives
+\[
+ h_1\otimes f_1+h_2\otimes f_2=h_1\otimes f_-+h_-\otimes f_2.
+\]
+To identify the scale of each term we also need the relative normalization of the cup pairings in the two flux frames. For a cubic $y^2=F(X)$, express the flux differential in the basis $\omega,X\omega$ by adding $d_X(H/y)$. The identity
+\[
+ -D_*\partial_s F/2=(a+bX)F+2F\partial_XH-H\partial_XF
+\]
+checks $D_*\partial_s\omega\equiv(a+bX)\omega$. On the outgoing family use $S$ as variable and $D_*=P$. One finds $(a,b)=(0,-1/2)$ with $H=(32-S)X+X^2/2$. For the incoming family use $D_*=p$ and $(a,b)=(-s(s+7),-6)$, with $H=(s^2+4s-9)X/2+6X^2$. The form $\langle\omega,X\omega\rangle$ has the same normalization on every monic cubic, as seen from a local parameter at infinity. The map $(v_1,v_2)\mapsto v_2\omega-v_1D_*\partial_s\omega$ therefore multiplies the alternating form by a constant whose incoming-to-outgoing ratio is $12$. Twisting supplies the factors $s$ and $1/s$ already included in the two residue computations.
+
+The holomorphic relation now gives $\Phi^*h_1=(16/5)f_2$. Because $\Phi^*$ preserves Hodge type, $\Phi^*h_-=b f_-$. Preservation of the geometric pairing gives
+\[
+ b=\frac{12(-2/75)}{(16/5)(-1/32)}=\frac{16}{5}.
+\]
+Relative to these isotropic bases, contraction of the inverse cup tensor exchanges the two isotropic lines. The two equal multipliers prove that the contracted tensor is proportional to the tensor of $\Phi^*$ using that pairing. This proves the rational comparison in Theorem~\ref{thm:eta-transport}.
+
+\begin{corollary}\label{cor:eta-lattice-index}
+Fix the two pure transcendental lattices in the common marking $T=\langle2,6\rangle$. For integral images of the two pencils, every possible pair of finite indices has product $3k^2$ for a positive integer $k$. The minimum is three, realized by $(1,3)$ and $(3,1)$. An integral marking respecting either of the original named directions $(0,1)$ or $(1,-8/3)$ as a rational line in $U$ is impossible.
+\end{corollary}
+\begin{proof}
+Use the outgoing pencil to identify a middle lattice with $L\subset T$. The tensor identification makes the incoming image of the dual lattice equal, after the allowed scalar normalization of a simple elliptic factor, to $\lambda L^\vee$, where $L^\vee$ is dual for the quadratic form of $T$. Integrality implies $\lambda T^\vee\subset T$, hence $\lambda=6k$ up to sign by the elementary divisors $2,6$. The full condition on the middle lattice is
+\[
+ 6kT^\vee\subset L\subset T.
+\]
+Its two indices multiply to $(6k)^2/12=3k^2$. At $k=1$ the interval has just two lattices, $T$ and $6T^\vee$. Any integral parabolic extension class in these lattices has an integral cocycle representative; choosing such representatives realizes the adjacent pencil markings. This assertion uses the two canonical cohomology lattices and the allowed vertex scalings. The two named directions map to the distinct outgoing isotropic lines. The positive definite rational space $T_{\mathbb Q}$ contains no isotropic line, so neither direction can be rational in a compatible marking. In a diagonal basis each line individually has exact projective field $\mathbb Q(\sqrt{-3})$.
+\end{proof}

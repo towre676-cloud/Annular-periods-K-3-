@@ -1,0 +1,24 @@
+{
+  "positive_sheet_physical_range": "s>9",
+  "domain_faces": [
+    "z=0",
+    "z=1",
+    "a=-1",
+    "a=1",
+    "t=0",
+    "t=1"
+  ],
+  "nonzero_square_roots_on_closed_prism": [
+    "b0",
+    "k0",
+    "sqrt(4+H)",
+    "sqrt(1+k^2*v^2)"
+  ],
+  "outer_jacobian": "2*A*z*(1-z)/L^2",
+  "angular_jacobian": "-2*(a - 1)*(a + 1)/(a**2 + 1)**2",
+  "endpoint_denominator_product": "4*(1+H/w)^2",
+  "signed_form_multiplier": "-8*pi*i",
+  "cohomology_degree": 3,
+  "relative_dimension": 3,
+  "upper_nilpotence_index_almost_all_primes": 4
+}

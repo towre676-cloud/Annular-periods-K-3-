@@ -1,0 +1,320 @@
+{
+  "coefficient_order": "constant term first",
+  "cases": [
+    {
+      "N": 2,
+      "p": 7,
+      "c": 4,
+      "L": [
+        1,
+        0,
+        7
+      ],
+      "direct_extension_point_counts": [
+        8
+      ],
+      "complete_check_from_point_counts": true
+    },
+    {
+      "N": 3,
+      "p": 5,
+      "c": 2,
+      "L": [
+        1,
+        0,
+        1,
+        0,
+        25
+      ],
+      "direct_extension_point_counts": [
+        6,
+        28
+      ],
+      "complete_check_from_point_counts": true
+    },
+    {
+      "N": 3,
+      "p": 7,
+      "c": 4,
+      "L": [
+        1,
+        2,
+        15,
+        14,
+        49
+      ],
+      "direct_extension_point_counts": [
+        10,
+        76
+      ],
+      "complete_check_from_point_counts": true
+    },
+    {
+      "N": 4,
+      "p": 3,
+      "c": 0,
+      "L": [
+        1,
+        0,
+        5,
+        0,
+        15,
+        0,
+        27
+      ],
+      "direct_extension_point_counts": [
+        4,
+        20,
+        28
+      ],
+      "complete_check_from_point_counts": true
+    },
+    {
+      "N": 4,
+      "p": 7,
+      "c": 4,
+      "L": [
+        1,
+        0,
+        5,
+        0,
+        35,
+        0,
+        343
+      ],
+      "direct_extension_point_counts": [
+        8,
+        60,
+        344
+      ],
+      "complete_check_from_point_counts": true
+    },
+    {
+      "N": 5,
+      "p": 3,
+      "c": 0,
+      "L": [
+        1,
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        81
+      ],
+      "direct_extension_point_counts": [
+        4,
+        10,
+        28,
+        154
+      ],
+      "complete_check_from_point_counts": true
+    },
+    {
+      "N": 5,
+      "p": 7,
+      "c": 4,
+      "L": [
+        1,
+        0,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        0,
+        2401
+      ],
+      "direct_extension_point_counts": [
+        8,
+        50,
+        344,
+        2394
+      ],
+      "complete_check_from_point_counts": true
+    },
+    {
+      "N": 5,
+      "p": 11,
+      "c": 4,
+      "L": [
+        1,
+        2,
+        43,
+        64,
+        705,
+        704,
+        5203,
+        2662,
+        14641
+      ],
+      "direct_extension_point_counts": [
+        14,
+        204,
+        1274,
+        13924
+      ],
+      "complete_check_from_point_counts": true
+    },
+    {
+      "N": 6,
+      "p": 5,
+      "c": 2,
+      "L": [
+        1,
+        2,
+        15,
+        20,
+        109,
+        118,
+        545,
+        500,
+        1875,
+        1250,
+        3125
+      ],
+      "direct_extension_point_counts": [
+        8,
+        52,
+        104,
+        676,
+        3208
+      ],
+      "complete_check_from_point_counts": true
+    },
+    {
+      "N": 7,
+      "p": 3,
+      "c": 0,
+      "L": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        54,
+        0,
+        0,
+        0,
+        0,
+        0,
+        729
+      ],
+      "direct_extension_point_counts": [
+        4,
+        10,
+        28,
+        82,
+        244,
+        1054
+      ],
+      "complete_check_from_point_counts": true
+    },
+    {
+      "N": 8,
+      "p": 3,
+      "c": 0,
+      "L": [
+        1,
+        0,
+        5,
+        0,
+        33,
+        0,
+        117,
+        0,
+        351,
+        0,
+        891,
+        0,
+        1215,
+        0,
+        2187
+      ],
+      "direct_extension_point_counts": [
+        4,
+        20,
+        28,
+        164,
+        244,
+        692,
+        2188
+      ],
+      "complete_check_from_point_counts": true
+    },
+    {
+      "N": 9,
+      "p": 5,
+      "c": 2,
+      "L": [
+        1,
+        0,
+        1,
+        0,
+        25,
+        0,
+        169,
+        0,
+        169,
+        0,
+        4225,
+        0,
+        15625,
+        0,
+        15625,
+        0,
+        390625
+      ],
+      "direct_extension_point_counts": [
+        6,
+        28,
+        126,
+        724,
+        3126,
+        16492
+      ],
+      "complete_check_from_point_counts": false
+    },
+    {
+      "N": 10,
+      "p": 3,
+      "c": 0,
+      "L": [
+        1,
+        0,
+        3,
+        0,
+        20,
+        0,
+        60,
+        0,
+        198,
+        0,
+        594,
+        0,
+        1620,
+        0,
+        4860,
+        0,
+        6561,
+        0,
+        19683
+      ],
+      "direct_extension_point_counts": [
+        4,
+        16,
+        28,
+        144,
+        244,
+        784,
+        2188,
+        6384,
+        19684
+      ],
+      "complete_check_from_point_counts": true
+    }
+  ]
+}

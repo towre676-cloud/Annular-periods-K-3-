@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate the three publication plates from the exact formulas in the paper."""
+"""Regenerate the publication figures from the formulas and certificates in the paper."""
 from pathlib import Path
 
 import json
@@ -110,8 +110,64 @@ def fricke():
     save(fig,"fricke_period")
 
 
+def ramification():
+    fig,(left,right)=plt.subplots(1,2,figsize=(7.35,3.1),gridspec_kw={"width_ratios":[1.08,1]})
+    ss=np.linspace(-13.2,1.2,500)
+    left.plot(ss,ss*(ss+12)/32-1,color=BLUE,lw=2)
+    left.axhline(-17/8,color=GRAY,lw=.8,ls=":")
+    left.scatter([-6],[-17/8],s=37,color=CLAY,zorder=4)
+    left.annotate(r"$s=-6$",(-6,-17/8),xytext=(0,12),textcoords="offset points",ha="center")
+    left.set(xlabel=r"Parameter $s$",ylabel=r"Modulus $c=s(s+12)/32-1$",
+             xticks=[-12,-9,-6,-3,0],yticks=[-17/8,-1.5,-1,-.5],
+             yticklabels=[r"$-17/8$","−1.5","−1","−0.5"])
+    left.grid(axis="y",lw=.4,alpha=.25)
+    phases=np.exp(2j*np.pi*np.arange(5)/5)
+    full=np.exp(2j*np.pi*np.linspace(0,1,400))
+    for sign,tone,marker in [(-1,TEAL,"o"),(1,BLUE,"s")]:
+        radius=((7+sign*3*np.sqrt(5))/2)**.2
+        right.plot((radius*full).real,(radius*full).imag,color=tone,lw=.7,ls=":")
+        pts=radius*phases
+        right.scatter(pts.real,pts.imag,color=tone,s=27,marker=marker)
+    right.axhline(0,color=GRAY,lw=.55,alpha=.55)
+    right.axvline(0,color=GRAY,lw=.55,alpha=.55)
+    right.set(aspect="equal",xlabel=r"$\mathrm{Re}\,x_P$",ylabel=r"$\mathrm{Im}\,x_P$",
+              xlim=(-1.65,1.65),ylim=(-1.65,1.65),xticks=[-1,0,1],yticks=[-1,0,1])
+    fig.tight_layout(w_pad=2.0)
+    save(fig,"ramified_abscissas")
+
+
+def physical_nodes():
+    """Draw the unique radial collision and its two angular lifts."""
+    s = np.linspace(-18, -14, 400)
+    fig, (radial, angular) = plt.subplots(1, 2, figsize=(7.7, 2.65))
+    radial.plot(s, s+1+4*np.sqrt(-s), color=BLUE, lw=1.9, label=r"$N(s)$")
+    radial.axhline(1, color=TEAL, linestyle="--", lw=1.6, label=r"pole $w=1$")
+    radial.scatter([-16], [1], zorder=4, color=CLAY, s=24)
+    height = np.sqrt(-3-s/4)
+    angular.plot(s, height, color=BLUE, lw=1.9,
+                 label=r"$y=\pm\sqrt{p+4}$")
+    angular.plot(s, -height, color=BLUE, lw=1.9)
+    for sign in [-1, 1]:
+        angular.axhline(sign, color=TEAL, linestyle="--", lw=1.6,
+                        label=r"$y=\pm i$" if sign == 1 else None)
+    angular.scatter([-16, -16], [1, -1], color=CLAY, s=24, zorder=4)
+    for axis in (radial, angular):
+        axis.set(xlabel=r"$s$", xlim=(-18, -14), xticks=[-18, -17, -16, -15, -14])
+        axis.legend(loc="center left", frameon=True, facecolor="white", framealpha=.96,
+                    edgecolor="none", fontsize=8)
+        axis.grid(axis="y", alpha=.2, lw=.4)
+    radial.set(title="Radial marked points", ylabel=r"$w$")
+    radial.legend(loc="upper left", frameon=False, fontsize=8)
+    angular.set(title=r"Angular marked points at $w=1$", ylabel=r"$\mathrm{Im}\,y$",
+                ylim=(-1.48, 1.48), yticks=[-1, 0, 1])
+    fig.tight_layout(w_pad=2.15)
+    save(fig, "physical_nodes")
+
+
 if __name__ == "__main__":
     block_graph()
     physical()
     ranks()
     fricke()
+    ramification()
+    physical_nodes()

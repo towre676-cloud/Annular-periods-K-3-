@@ -1,0 +1,172 @@
+{
+  "source_member": "arc/recovered-research/annular-periods/physics/uncut_two_parameter/connection.json",
+  "sha256": "c03918ad6a42b64d7bbd6846e27f4841a3c59c05bb3d8785f7f2ad51a9c2a7bc",
+  "entry_counts": {
+    "s": 1040,
+    "t": 947
+  },
+  "lower_entries": 1337,
+  "corner": {
+    "factors": [
+      "s + 2*t",
+      "s^2*t - 9*s^2 + s*t^2 - 12*s*t - 4*t^2",
+      "s^2*t - s^2 + s*t^2 + 4*s*t - 4*t^2",
+      "3*s^2 + s*t^2 - 4*s*t - 4*t^2"
+    ],
+    "distinct_denominators": 864,
+    "patterns": [
+      [
+        "s",
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        629
+      ],
+      [
+        "s",
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        160
+      ],
+      [
+        "s",
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        40
+      ],
+      [
+        "s",
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        86
+      ],
+      [
+        "s",
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        100
+      ],
+      [
+        "s",
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        25
+      ],
+      [
+        "t",
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        556
+      ],
+      [
+        "t",
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        160
+      ],
+      [
+        "t",
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        40
+      ],
+      [
+        "t",
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        66
+      ],
+      [
+        "t",
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        100
+      ],
+      [
+        "t",
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        25
+      ]
+    ]
+  },
+  "meridians": [
+    {
+      "point": [
+        "27/4",
+        "27/44"
+      ],
+      "polar_entries": 65,
+      "residue_rank": 1,
+      "residue_trace": "d - 5",
+      "no_log_covector_components_verified": 0
+    },
+    {
+      "point": [
+        "27/4",
+        "-81/11"
+      ],
+      "polar_entries": 65,
+      "residue_rank": 1,
+      "residue_trace": "d - 5",
+      "no_log_covector_components_verified": 0
+    },
+    {
+      "point": [
+        "7/3",
+        "7/5"
+      ],
+      "polar_entries": 325,
+      "residue_rank": 1,
+      "residue_trace": "1",
+      "no_log_covector_components_verified": 65
+    }
+  ]
+}

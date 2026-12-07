@@ -1,0 +1,69 @@
+\section{Euler factors from the spectral characters}
+\label{sec:cyclic-euler}
+The same character decomposition gives an exact finite-field calculation
+which retains each primitive denominator. Let $p$ be an odd prime with
+$p\nmid N$, and take $c\in\mathbb F_p$, $c^2\ne1$. Write
+$L_{N,p}(T)$ for the numerator of the zeta function of $C_N$.
+
+\begin{proposition}
+For each $d\mid N$, $d>1$, put $f=\operatorname{ord}_d(p)$ and
+$Q=p^f$. Fix a multiplicative character $\chi$ of order $d$ on
+$\mathbb F_Q^\times$ and let $\eta_Q$ be the quadratic character,
+extended by zero. For $r\in(\mathbb Z/d)^\times$ put
+\[
+ t_r=-\sum_{y\in\mathbb F_Q^\times}
+ \chi^r(y)\eta_Q(1-2cy+y^2).
+\]
+Then
+\[
+ L_{N,p}(T)=\prod_{d\mid N,\ d>1}
+ \prod_{r\bmod\langle p\rangle}
+       (1-t_rT^f+p^fT^{2f}),
+\]
+where the inner product takes one representative of each orbit of
+multiplication by $p$ on $(\mathbb Z/d)^\times$. For each $d$ the
+inner product belongs to $\mathbb Z[T]$. The formula applies at
+specializations with additional endomorphisms as well.
+\end{proposition}
+\begin{proof}
+Work in étale cohomology with a coefficient prime different from $p$.
+Frobenius permutes the $\sigma$-character planes by multiplication by
+$p$ or its inverse according to convention; the orbits coincide.
+Over $\mathbb F_Q$ both the character of order $d$ and the involution
+are defined on $C_d$. Fourier inversion on the cyclic covering
+$y=x^d$ computes the trace on the character plane. Explicitly, in the
+twist $v^2=1-2cbx^d+b^2x^{2d}$ the two points at infinity and the
+fiber over zero have the same counts for every $b\ne0$. On the
+nonzero abscissas the number of lifts of $y$ is
+$\sum_{j=0}^{d-1}\chi^j(y/b)$. The term for $j=0$ satisfies
+$\sum_{y\in\mathbb F_Q}\eta_Q(1-2cy+y^2)=-1$ by completing the square
+and factoring a difference of two squares. Fourier inversion together
+with the curve trace formula therefore gives $t_r$, up to replacing
+$r$ by $-r$. Substitution $y\mapsto1/y$ shows $t_r=t_{-r}$.
+The two-dimensional plane has a nondegenerate alternating pairing
+$(a,b)\mapsto\langle a,\tau b\rangle$, obtained from the polarization.
+Frobenius to power $f$ preserves this pairing with multiplier $Q$,
+so its determinant on the plane is $Q$. On the sum of the planes
+permuted in one orbit the characteristic polynomial in $T$ is obtained
+by substituting $T^f$ into this two-dimensional factor, by cyclic
+block elimination. Rational cyclotomic conjugation permutes all
+the terms of fixed order. Their coefficients are algebraic integers,
+giving integrality. The decomposition of the first cohomology into
+the primitive characters yields the displayed product.
+\end{proof}
+
+For the physical specialization $s=8$ one has $c=4$. At $(N,p)=(5,7)$
+the formula gives
+\[
+ L_{5,7}(T)=1-2T^4+2401T^8 .
+\]
+The first and fourth Frobenius traces are zero and eight. Thus the
+point counts over $\mathbb F_7$ and $\mathbb F_{7^4}$ are eight and
+$7^4+1-8=2394$, respectively.
+The executable \texttt{cyclic\_euler.py} evaluates the character sums
+as integer vectors in a cyclotomic power basis. Its inputs are
+$(N,p,c)$; it returns the integral polynomial for every primitive
+denominator and the total point count. The verification enumerates
+points independently over extension fields and applies Newton's
+identities. Enumeration costs grow with $p^{\operatorname{ord}_d(p)}$;
+the implementation exposes the field-size budget explicitly.

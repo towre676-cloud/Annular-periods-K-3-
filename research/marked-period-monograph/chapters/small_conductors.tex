@@ -1,0 +1,22 @@
+\section{Sharp principal levels at the exceptional primes}
+\label{sec:small-conductors}
+Let $G$ be the rational Zariski closure of the eleven-state group in its published integral basis. Put $G_p=G(\mathbb Q_p)\cap\mathrm{GL}_{11}(\mathbb Z_p)$, let $\Gamma_p$ be the closure of the marked monodromy in $G_p$, and write $G_p(j)$ for the elements congruent to $I$ modulo $p^j$. We determine the least $j\ge1$ for which $G_p(j)\subseteq\Gamma_p$.
+
+\begin{theorem}\label{thm:small-conductors}
+The least principal level at $2$ is $16$. At $3$ it is $9$. If $d_j$ is the dimension of the kernel of reduction of the marked image from $p^{j+1}$ to $p^j$, then
+\[
+\begin{array}{c|c|c}
+ p&\text{initial dimensions in increasing order of }j&\text{all subsequent dimensions}\\
+ \hline 2&32,41,46&48\\
+ 3&44&48
+\end{array}
+\]
+In particular at every $m\ge1$ the full marked group has order $|\Gamma\bmod p|p^{d_1+\cdots+d_{m-1}}$ modulo $p^m$, with the empty sum equal to zero.
+\end{theorem}
+\begin{proof}
+Compute successive kernels as in Corollary~\ref{cor:marked-first-principal}, keeping all matrix lifts modulo a higher prime power. Here a relation $h$ with $h\equiv I\pmod{p^j}$ contributes $p^{-j}(h-I)\bmod p$ in the $j$th layer. Maintain distinct pivots of the flattened matrices at each layer. Sift the word itself by the inverse of the chosen group lift for each pivot, canceling that digit before moving to the next place. A first unused pivot retains a new generator. In addition to all conjugates by the original group, sift the $p$th powers of these generators and the commutators of all pairs. Repeat for every newly retained generator. The paper's verifier records the successive layer ranks and checks the linear independence of the retained matrices by a separate finite-field elimination.
+
+This collection gives both bounds on each finite kernel. Each retained representative is an actual monodromy word. Conversely order the representatives first by congruence depth and then by their pivots. Commutators move strictly deeper than both inputs, and $p$th powers move strictly deeper than their input. After the indicated relations have closed, descending induction on depth shows that every product collects to an ordered word with exponents $0,\ldots,p-1$. Independent pivot vectors show these normal forms give distinct matrices. The collected group is normal under the original generators, and the remaining quotient has the mod-$p$ stabilizer presentation. Thus the computed sizes are exact. The finite calculations reach dimension $48$ at the first levels stated in the theorem.
+
+For the infinite tail take $j\ge2$ if $p=2$, and $j\ge1$ if $p=3$. On the ambient principal matrices, $\log$ and $\exp$ identify $G_p(j)$ with $p^j\mathfrak g_p$, where $\mathfrak g_p=\operatorname{Lie}(G)(\mathbb Q_p)\cap M_{11}(\mathbb Z_p)$ is saturated of rank $48$. Indeed the powers of an element in $G_p(j)$ interpolate analytically in $G$ and differentiate to its logarithm. Conversely exponentiating a sufficiently small element of the Lie algebra stays in the analytic subgroup. One can see this by differentiating each defining equation along its invariant vector field. The convergent exponential series then satisfies those equations. At these levels the $p$th power carries any marked leading digit in layer $j$ to the same digit in layer $j+1$. Once all $48$ ambient leading directions occur, they persist forever. Successive digit correction and completeness then give $G_p(j)\subseteq\Gamma_p$. The preceding deficient layer proves minimality. The odd-prime logarithm applies to the deficient first layer at $3$.
+\end{proof}

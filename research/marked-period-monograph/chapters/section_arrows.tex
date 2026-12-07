@@ -1,0 +1,115 @@
+\section{Two sunrise couplings from the same marked point}
+\label{sec:sunrise-section}
+In the rational Fuchsian block gauge of the source, let $h$ solve $L_+h=0$.
+After dividing the $c_1$ equation by its homogeneous solution, its
+forcing from $P$ is a scalar differential. Integration by parts puts
+this form in the shape $\mu h\,ds/c_1$, up to an exact differential,
+with
+\[
+ \mu=-\frac{24(s-2)(2s^2+s+9)}{s^2(s-4)^2}.
+\]
+Reflecting the $M\to c_5$ arrow uses $s\mapsto-s$ and the identity of
+squareclasses $c_5(-s)\sim c_1(s)$. Choose the common constant sign
+so that the reflected forcing has coefficient
+\[
+ \mu_2=\frac{23s^2-213s+324}{30s^3}.
+\]
+In particular these two arrows give distinct extensions in the
+original module, but their algebraic origins are related.
+
+\begin{proposition}
+On the sunrise cubic
+\[
+ y^2=f(x,s)=x\big[x^2+(s^2-6s-3)x+16s\big]
+\]
+write $w^2=s(s-4)$ and
+\[
+ X_R=-4s(s-4)/3,\qquad
+ Y_R=4\sqrt{-3}\,s(s-1)w/9,\qquad I_R=\int_\infty^R\frac{dx}{2y}.
+\]
+Let $c_1=w/s$. Then $g=\sqrt{-3}\,c_1 L_+ I_R=-3(s+1)/(s(s-4))$.
+In the differential extension group the normalized first arrow is
+$12g$, and the reflected second is $-g/30$ with the above sign.
+At every sufficiently large good prime each scalar Cartier obstruction
+from the Hasse line of its sunrise source to the indicated character
+vanishes identically.
+\end{proposition}
+\begin{proof}
+Substituting the section in the cubic verifies its ordinate. For fixed
+$x$ a rational primitive for $L_+(dx/(2y))$ is $b/(2y^3)$, with
+\[
+ b=-2x^2(x-4)(s^2+sx-2s-3x+9).
+\]
+Indeed $f b_x-\tfrac32 f_xb$ equals
+$P_+(3f_s^2/4-ff_{ss}/2)-P_+' ff_s/2+(s-3)f^2$.
+The primitive tends to zero at infinity. Differentiating the moving
+endpoint adds to $b$ the terms
+$-P_+X_R'f_s-P_+(X_R')^2 f_x/2+(P_+X_R')'f$ at $x=X_R$.
+Division by $2Y_R^3$ gives the stated $g$. The forcing coefficients
+above are recovered from a rational source row $(a,b)$ into a character
+with logarithmic derivative $\lambda$ as $a-(sb)'+\lambda sb$.
+Under reflection the multiplier accounting for the two homogeneous
+solutions is, up to the stated common sign, $(s-4)^2/s$. Direct
+rational differentiation verifies
+\[
+ \mu=c_1L_+\!\left(\frac{12}{s c_1}\right)+12g,\qquad
+ \mu_2=c_1L_+\!\left(\frac{-2/(15s)+8/(15s^2)}{c_1}\right)-g/30 .
+\]
+Self-adjointness of $L_+$ removes all displayed rational primitive
+terms. Nonsplitting of the two source arrows, already checked over the
+function field, also proves that the marked logarithm is nontorsion.
+
+For the reduction statement, the dual Abel-logarithm extension is
+realized by the relative cohomology of the elliptic curve and its two
+sections, equivalently by logarithmic differentials on the complement
+with residue divisor $R-O$. Its curvature squares to zero for almost
+all $p$ by Katz's nilpotence theorem in relative cohomological degree
+one. One can obtain the necessary vanishing directly from the absolute
+Cartier map described below: the class represented by an algebraic
+section has zero image in the top Cartier quotient of its smooth
+elliptic surface, since divisor classes have conjugate filtration at
+most one. Over the sign cover this is the scalar obstruction formed
+by pairing its source with the Hasse horizontal line. Its vanishing
+descends through the separable cover.
+\end{proof}
+
+\begin{proposition}[The unit-character elliptic arrow]
+In the scalar elliptic coordinate $u=sE_1$ the arrow $1\to E$
+is the Abel integral $I_G=\int_O^G dX/(2Y)$ of the primitive
+rational section
+\[
+ G=((s+12)(s+16),16(s+12)(s+16))
+\]
+with multiplier one, up to an explicitly rational summand.
+Consequently the curvature image of the trivial character lies in
+the elliptic Hasse line at all sufficiently large good primes.
+\end{proposition}
+\begin{proof}
+For $S=s(s+12)$ put $P=S(S-64)$, $F=X(X-S)(X-S+64)$ and
+$L_S=\partial_S P\partial_S+1/4$. A telescoper for
+$L_S(dX/(2Y))$ is the exact differential of $b/(2Y^3)$ with
+\[
+ b=\tfrac12X^2(S^2-64S+4096-X^2).
+\]
+The polynomial identity is
+$F b_X-\tfrac32 F_X b
+ =P(3F_S^2-2F F_{SS})/4-P_S F F_S/2+F^2/4$.
+The primitive vanishes at the zero section. Substitute the moving
+endpoint $X_G$ and add the total derivative terms
+$-P(\partial_S X_G)F_S-P(\partial_S X_G)^2F_X/2
+ +\partial_S(P\partial_S X_G)F$, then divide by $2Y_G^3$.
+Using $\partial_S=[2(s+6)]^{-1}\partial_s$ gives
+\[
+ L_S I_G=-\frac{15}{2(s+6)^3}.
+\]
+Elimination of the second elliptic coordinate in the original
+unit-character arrow gives the right-hand side
+\[
+ L_S\!\left(\frac{305}{96}-\frac{77s}{320}-\frac{27s^2}{320}
+            -\frac{110}{3(s+12)}\right)-\frac{15}{2(s+6)^3}.
+\]
+This rational equality is also verified against the source matrix
+by the accompanying program. Subtracting the rational scalar and
+its first-order elliptic derivative identifies the Abel extension.
+The last assertion is the degree-one relative logarithmic bound.
+\end{proof}

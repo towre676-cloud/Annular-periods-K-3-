@@ -1,0 +1,9 @@
+{
+  "input_bundle_SHA256": "837a34fa1e041b4be5ef25464d28033ed8f842df2998aa158267425bbd7d7502",
+  "convention": "column transport, rightmost meridian first",
+  "physical_n_empty": "[-1.000000000000000000000000000 +/- 4.17e-28] + [+/- 4.09e-28]j",
+  "physical_n_M9": "[-1.000000000000000000000000000 +/- 4.17e-28] + [+/- 4.09e-28]j",
+  "physical_n_M9_M1": "[11.00000000000000000000000 +/- 2.17e-24] + [+/- 2.18e-24]j",
+  "integer_anchor_after_contour_theorem": 12,
+  "normalized_moment_denominator_divides": 12
+}

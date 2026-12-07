@@ -1,0 +1,4709 @@
+{
+  "source_SHA256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "prime_bounds_inclusive": [
+    7,
+    2477
+  ],
+  "mode": "roots",
+  "ranks_are_powers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "records": [
+    {
+      "prime": 7,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 11,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 13,
+      "root_ranks": {
+        "2": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "11": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 17,
+      "root_ranks": {
+        "5": null,
+        "12": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 19,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 23,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 29,
+      "root_ranks": {
+        "7": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "22": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 31,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 37,
+      "root_ranks": {
+        "18": [
+          7,
+          3,
+          0,
+          0
+        ],
+        "19": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 41,
+      "root_ranks": {
+        "14": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "27": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 43,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 47,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 53,
+      "root_ranks": {
+        "16": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "37": null
+      }
+    },
+    {
+      "prime": 59,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 61,
+      "root_ranks": {
+        "28": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "33": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 67,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 71,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 73,
+      "root_ranks": {
+        "8": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "65": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 79,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 83,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 89,
+      "root_ranks": {
+        "13": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "76": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 97,
+      "root_ranks": {
+        "31": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "66": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 101,
+      "root_ranks": {
+        "30": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "71": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 103,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 107,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 109,
+      "root_ranks": {
+        "10": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "99": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 113,
+      "root_ranks": {
+        "45": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "68": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 127,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 131,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 137,
+      "root_ranks": {
+        "26": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "111": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 139,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 149,
+      "root_ranks": {
+        "17": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "132": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 151,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 157,
+      "root_ranks": {
+        "73": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "84": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 163,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 167,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 173,
+      "root_ranks": {
+        "67": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "106": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 179,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 181,
+      "root_ranks": {
+        "57": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "124": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 191,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 193,
+      "root_ranks": {
+        "50": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "143": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 197,
+      "root_ranks": {
+        "42": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "155": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 199,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 211,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 223,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 227,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 229,
+      "root_ranks": {
+        "92": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "137": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 233,
+      "root_ranks": {
+        "34": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "199": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 239,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 241,
+      "root_ranks": {
+        "49": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "192": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 251,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 257,
+      "root_ranks": {
+        "48": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "209": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 263,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 269,
+      "root_ranks": {
+        "23": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "246": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 271,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 277,
+      "root_ranks": {
+        "97": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "180": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 281,
+      "root_ranks": {
+        "122": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "159": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 283,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 293,
+      "root_ranks": {
+        "121": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "172": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 307,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 311,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 313,
+      "root_ranks": {
+        "75": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "238": [
+          7,
+          3,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 317,
+      "root_ranks": {
+        "25": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "292": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 331,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 337,
+      "root_ranks": {
+        "107": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "230": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 347,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 349,
+      "root_ranks": {
+        "59": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "290": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 353,
+      "root_ranks": {
+        "126": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "227": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 359,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 367,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 373,
+      "root_ranks": {
+        "61": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "312": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 379,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 383,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 389,
+      "root_ranks": {
+        "44": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "345": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 397,
+      "root_ranks": {
+        "189": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "208": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 401,
+      "root_ranks": {
+        "60": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "341": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 409,
+      "root_ranks": {
+        "20": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "389": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 419,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 421,
+      "root_ranks": {
+        "87": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "334": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 431,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 433,
+      "root_ranks": {
+        "104": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "329": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 439,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 443,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 449,
+      "root_ranks": {
+        "201": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "248": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 457,
+      "root_ranks": {
+        "130": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "327": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 461,
+      "root_ranks": {
+        "144": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "317": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 463,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 467,
+      "status": "coefficient denominator divisible by p"
+    },
+    {
+      "prime": 479,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 487,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 491,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 499,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 503,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 509,
+      "root_ranks": {
+        "115": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "394": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 521,
+      "root_ranks": {
+        "184": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "337": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 523,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 541,
+      "root_ranks": {
+        "156": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "385": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 547,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 557,
+      "root_ranks": {
+        "203": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "354": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 563,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 569,
+      "root_ranks": {
+        "258": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "311": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 571,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 577,
+      "root_ranks": {
+        "72": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "505": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 587,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 593,
+      "root_ranks": {
+        "231": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "362": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 599,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 601,
+      "root_ranks": {
+        "226": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "375": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 607,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 613,
+      "root_ranks": {
+        "105": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "508": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 617,
+      "root_ranks": {
+        "35": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "582": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 619,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 631,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 641,
+      "root_ranks": {
+        "179": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "462": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 643,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 647,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 653,
+      "root_ranks": {
+        "206": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "447": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 659,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 661,
+      "root_ranks": {
+        "318": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "343": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 673,
+      "root_ranks": {
+        "174": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "499": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 677,
+      "root_ranks": {
+        "78": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "599": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 683,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 691,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 701,
+      "root_ranks": {
+        "296": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "405": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 709,
+      "root_ranks": {
+        "288": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "421": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 719,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 727,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 733,
+      "root_ranks": {
+        "326": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "407": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 739,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 743,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 751,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 757,
+      "root_ranks": {
+        "261": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "496": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 761,
+      "root_ranks": {
+        "117": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "644": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 769,
+      "root_ranks": {
+        "186": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "583": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 773,
+      "root_ranks": {
+        "178": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "595": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 787,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 797,
+      "root_ranks": {
+        "152": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "645": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 809,
+      "root_ranks": {
+        "145": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "664": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 811,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 821,
+      "root_ranks": {
+        "64": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "757": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 823,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 827,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 829,
+      "root_ranks": {
+        "91": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "738": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 839,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 853,
+      "root_ranks": {
+        "146": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "707": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 857,
+      "root_ranks": {
+        "236": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "621": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 859,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 863,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 877,
+      "root_ranks": {
+        "424": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "453": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 881,
+      "root_ranks": {
+        "280": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "601": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 883,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 887,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 907,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 911,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 919,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 929,
+      "root_ranks": {
+        "43": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "886": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 937,
+      "root_ranks": {
+        "349": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "588": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 941,
+      "root_ranks": {
+        "291": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "650": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 947,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 953,
+      "root_ranks": {
+        "373": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "580": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 967,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 971,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 977,
+      "root_ranks": {
+        "221": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "756": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 983,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 991,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 997,
+      "root_ranks": {
+        "483": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "514": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1009,
+      "root_ranks": {
+        "398": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "611": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1013,
+      "root_ranks": {
+        "135": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "878": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1019,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1021,
+      "root_ranks": {
+        "101": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "920": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1031,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1033,
+      "root_ranks": {
+        "32": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1001": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1039,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1049,
+      "root_ranks": {
+        "229": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "820": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1051,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1061,
+      "root_ranks": {
+        "309": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "752": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1063,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1069,
+      "root_ranks": {
+        "322": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "747": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1087,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1091,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1093,
+      "root_ranks": {
+        "497": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "596": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1097,
+      "root_ranks": {
+        "74": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1023": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1103,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1109,
+      "root_ranks": {
+        "47": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1062": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1117,
+      "root_ranks": {
+        "475": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "642": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1123,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1129,
+      "root_ranks": {
+        "504": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "625": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1151,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1153,
+      "root_ranks": {
+        "420": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "733": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1163,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1171,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1181,
+      "root_ranks": {
+        "452": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "729": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1187,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1193,
+      "root_ranks": {
+        "558": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "635": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1201,
+      "root_ranks": {
+        "147": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1054": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1213,
+      "root_ranks": {
+        "272": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "941": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1217,
+      "root_ranks": {
+        "234": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "983": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1223,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1229,
+      "root_ranks": {
+        "562": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "667": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1231,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1237,
+      "root_ranks": {
+        "401": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "836": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1249,
+      "root_ranks": {
+        "506": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "743": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1259,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1277,
+      "root_ranks": {
+        "339": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "938": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1279,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1283,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1289,
+      "root_ranks": {
+        "148": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1141": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1291,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1297,
+      "root_ranks": {
+        "108": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1189": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1301,
+      "root_ranks": {
+        "153": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1148": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1303,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1307,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1319,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1321,
+      "root_ranks": {
+        "550": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "771": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1327,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1361,
+      "root_ranks": {
+        "481": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "880": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1367,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1373,
+      "root_ranks": {
+        "631": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "742": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1381,
+      "root_ranks": {
+        "283": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1098": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1399,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1409,
+      "root_ranks": {
+        "53": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1356": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1423,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1427,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1429,
+      "root_ranks": {
+        "431": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "998": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1433,
+      "root_ranks": {
+        "193": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1240": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1439,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1447,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1451,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1453,
+      "root_ranks": {
+        "38": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1415": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1459,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1471,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1481,
+      "root_ranks": {
+        "86": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1395": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1483,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1487,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1489,
+      "root_ranks": {
+        "675": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "814": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1493,
+      "root_ranks": {
+        "197": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1296": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1499,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1511,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1523,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1531,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1543,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1549,
+      "root_ranks": {
+        "264": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1285": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1553,
+      "root_ranks": {
+        "536": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1017": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1559,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1567,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1571,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1579,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1583,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1597,
+      "root_ranks": {
+        "233": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1364": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1601,
+      "root_ranks": {
+        "120": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1481": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1607,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1609,
+      "root_ranks": {
+        "40": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1569": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1613,
+      "root_ranks": {
+        "381": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1232": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1619,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1621,
+      "root_ranks": {
+        "498": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1123": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1627,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1637,
+      "root_ranks": {
+        "689": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "948": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1657,
+      "root_ranks": {
+        "692": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "965": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1663,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1667,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1669,
+      "root_ranks": {
+        "660": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1009": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1693,
+      "root_ranks": {
+        "276": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1417": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1697,
+      "root_ranks": {
+        "455": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1242": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1699,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1709,
+      "root_ranks": {
+        "539": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1170": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1721,
+      "root_ranks": {
+        "302": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1419": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1723,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1733,
+      "root_ranks": {
+        "503": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1230": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1741,
+      "root_ranks": {
+        "177": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1564": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1747,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1753,
+      "root_ranks": {
+        "386": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1367": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1759,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1777,
+      "root_ranks": {
+        "548": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1229": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1783,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1787,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1789,
+      "root_ranks": {
+        "383": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1406": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1801,
+      "root_ranks": {
+        "671": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1130": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1811,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1823,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1831,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1847,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1861,
+      "root_ranks": {
+        "183": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1678": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1867,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1871,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1873,
+      "root_ranks": {
+        "338": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1535": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1877,
+      "root_ranks": {
+        "411": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1466": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1879,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1889,
+      "root_ranks": {
+        "896": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "993": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1901,
+      "root_ranks": {
+        "654": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1247": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1907,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1913,
+      "root_ranks": {
+        "223": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1690": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1931,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1933,
+      "root_ranks": {
+        "139": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1794": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1949,
+      "root_ranks": {
+        "182": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1767": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1951,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1973,
+      "root_ranks": {
+        "777": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1196": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1979,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1987,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 1993,
+      "root_ranks": {
+        "509": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1484": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1997,
+      "root_ranks": {
+        "761": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1236": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 1999,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2003,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2011,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2017,
+      "root_ranks": {
+        "687": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1330": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2027,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2029,
+      "root_ranks": {
+        "947": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1082": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2039,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2053,
+      "root_ranks": {
+        "732": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1321": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2063,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2069,
+      "root_ranks": {
+        "492": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1577": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2081,
+      "root_ranks": {
+        "306": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1775": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2083,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2087,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2089,
+      "root_ranks": {
+        "278": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1811": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2099,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2111,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2113,
+      "root_ranks": {
+        "195": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1918": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2129,
+      "root_ranks": {
+        "1013": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1116": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2131,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2137,
+      "root_ranks": {
+        "888": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1249": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2141,
+      "root_ranks": {
+        "884": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1257": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2143,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2153,
+      "root_ranks": {
+        "696": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1457": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2161,
+      "root_ranks": {
+        "441": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1720": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2179,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2203,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2207,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2213,
+      "root_ranks": {
+        "1036": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1177": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2221,
+      "root_ranks": {
+        "149": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "2072": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2237,
+      "root_ranks": {
+        "826": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1411": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2239,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2243,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2251,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2267,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2269,
+      "root_ranks": {
+        "677": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1592": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2273,
+      "root_ranks": {
+        "870": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1403": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2281,
+      "root_ranks": {
+        "151": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "2130": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2287,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2293,
+      "root_ranks": {
+        "493": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1800": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2297,
+      "root_ranks": {
+        "1095": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1202": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2309,
+      "root_ranks": {
+        "245": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "2064": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2311,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2333,
+      "root_ranks": {
+        "324": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "2009": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2339,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2341,
+      "root_ranks": {
+        "459": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1882": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2347,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2351,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2357,
+      "root_ranks": {
+        "458": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1899": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2371,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2377,
+      "root_ranks": {
+        "1025": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1352": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2381,
+      "root_ranks": {
+        "207": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "2174": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2383,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2389,
+      "root_ranks": {
+        "855": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1534": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2393,
+      "root_ranks": {
+        "520": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1873": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2399,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2411,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2417,
+      "root_ranks": {
+        "641": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1776": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2423,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2437,
+      "root_ranks": {
+        "1194": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1243": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2441,
+      "root_ranks": {
+        "425": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "2016": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2447,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2459,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2467,
+      "irreducible_quadratic_ranks": [
+        7,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "prime": 2473,
+      "root_ranks": {
+        "772": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "1701": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "prime": 2477,
+      "root_ranks": {
+        "268": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "2209": [
+          7,
+          3,
+          1,
+          0
+        ]
+      }
+    }
+  ]
+}

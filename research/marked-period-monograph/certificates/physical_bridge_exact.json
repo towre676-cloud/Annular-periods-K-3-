@@ -1,0 +1,28 @@
+{
+  "regular_line_to_archived_frame": true,
+  "nonzero_entries_in_fuchsian_frame": 449,
+  "rank12_projection_identity_entries": 456,
+  "rank12_identity_column_minor": [
+    0,
+    1,
+    2,
+    16,
+    17,
+    18,
+    21,
+    24,
+    28,
+    29,
+    33,
+    37
+  ],
+  "nodal_adjoint_is_first_top_residue_row": true,
+  "adjoint_factors_through_Q_at_minus16": true,
+  "squarezero_residue_rank": 2,
+  "threshold_hyperplane_covector_pullback_is_lower_polynomial": true,
+  "nonzero_polynomial_lower_entries": 16,
+  "threshold_germ_order": 2,
+  "threshold_covector_ode": "(s-1)/(2s(s+1))",
+  "physical_upper_bound": 11,
+  "verified_11_by_11_rational_connection_entries": 121
+}

@@ -1,0 +1,115 @@
+\section{The complete seven-state curvature at almost all primes}
+\label{sec:seven-cartier}
+Retain the normalized bridge $L_+y=0$, $L_-z=c[sy+(s^2+9)y']$,
+$c=2880$. Let $q=(p-1)/2$ and $\epsilon=(-3/p)$. In the following
+calculations the powers of the curvature use the derivation
+$\partial_s$, and ranks are taken over $\mathbb F_p(s)$ unless a
+fiber is specified.
+
+\begin{theorem}
+For every sufficiently large good prime the original seven-state
+quotient has generic curvature partition $(4,2,1)$. Its curvature
+cube vanishes on the regular geometric base exactly at $s^2=-9$.
+Each vanishing has multiplicity $p$ as a common zero of the entries
+in any regular invertible frame. In particular the full eleven-state
+curvature cube can vanish only at these two points.
+\end{theorem}
+\begin{proof}
+Write $\lambda=-1/(2s)$. Rational shears of the two $\eta$ states
+put their equations in the form
+\[
+ a_1'-\lambda a_1=-z/(20s),\qquad
+ a_2'-\lambda a_2=(4/(15s)+6/(5s^2))z-6912 y/s^2.
+\]
+Here are scalar witnesses for this further normalization. For a
+source row $(d_0,d_1)$ from $v,sv'$, subtract $sd_1v$ from the
+target coordinate first. This realizes integration by parts and
+replaces the source coefficient by $d_0-(sd_1)'+\lambda s d_1$.
+After the bridge shear in Section~\ref{sec:reciprocal-bridge},
+perform this for $z$ and then $y$. Define
+$L_{\pm,\lambda}r=s^{-1/2}L_\pm(s^{1/2}r)$. In the second
+$\eta$ row the remaining reflected coefficient differs from the
+desired coefficient by $L_{-,\lambda}r$ with
+$r=-(11s+13)/(30s(s+1))$. Integration by parts moves this term
+to $r L_-z$; the induced direct coefficient of $y$ becomes
+$b+c[rs-((s^2+9)r)'+\lambda(s^2+9)r]$, where $b$ is the previous
+direct coefficient. This differs from $-6912/s^2$ by
+$L_{+,\lambda}[-48(3s^2-31s-20)/(s(s+1))]$. These identities
+are rational and can be checked before reduction. The original
+source basis on the two $\eta$ lines is preserved; only lifts change.
+
+The mod-$p$ homogeneous solution of the character equation is $s^q$.
+On its two rows evaluated at the horizontal vector $v_-$, the
+curvature is therefore a common nonzero scalar function $-s^{q-p}$
+times the vector
+\[
+ \beta=\left(-k_q/20,\quad 4k_q/15+6k_{q+1}/5\right)^t,\qquad
+ k_j=[s^j]H_p(-s).
+\]
+Indeed after division by $s^q$ the Laurent ranges of the two
+forcings contain only one Cartier-surviving exponent, namely $-1$.
+The leading coefficient in the reciprocal identity of
+Section~\ref{sec:reciprocal-bridge} is
+$\sum_{j=0}^q\binom{2j}{j}=(-3)^q=\epsilon$ modulo $p$:
+$\binom{2j}{j}\equiv(-4)^j\binom qj$, and the omitted
+larger central binomials vanish modulo $p$. For $h_j=[s^j]h$ the
+middle equations of the recurrence and of reciprocity give
+\[
+ h_{q-1}+9h_{q+1}=2h_q,\qquad h_{q-1}=9\epsilon h_{q+1}.
+\]
+If $\epsilon=1$, then $h_{q+1}=h_q/9$ and $h_q\ne0$.
+If $\epsilon=-1$, then $h_q=0$ and $h_{q+1}\ne0$. Two adjacent
+zeros at these indices would propagate back to $h_0=1$.
+Thus $\beta$ is nonzero and spans the line $(1,-8/3)$ in the
+split case or $(0,1)$ in the inert case.
+
+The unique possible third-power block is $\eta\leftarrow P$.
+It is the product of the $\eta\leftarrow M$ obstruction on
+$v_-$ with the squared bridge from the preceding section.
+The $\eta$ homogeneous factor has no zeros on the regular locus;
+$v_\pm$ and $w_+$ are primitive there. Thus the cube has exactly
+the asserted zero divisor and generic rank one, and the fourth
+power is zero. To determine the number of Jordan blocks use the
+separate arrow $P\to1$. Integration by parts reduces its coefficient
+to $L_+r-144$ with
+$r=-262/[5(s+1)]-71s/5+708/5$. Its evaluation on $v_+$ has
+Cartier proportional to $-144h_{p-1}\ne0$. Any vector in the kernel
+of the seven-state curvature must have its $P$ component in
+$\langle v_+\rangle$, and this trivial-line test forces that
+component to vanish. Its $M$ component then lies in $\langle
+v_-\rangle$ and the nonzero $\beta$ forces it to vanish as well.
+The three terminal character coordinates form the entire kernel.
+Rank seven, three Jordan blocks, and largest block four give the
+partition $(4,2,1)$.
+\end{proof}
+
+A second identity gives simultaneous control of both $\eta$ columns
+on lifts of the two sunrise Hasse vectors.
+\begin{proposition}
+Put $b_0=0$ and $b_j=c/j-b_{j-1}$ for $1\le j<p$. Then
+\[
+ Z_p(s)=\sum_{j=0}^{p-1} b_j h_j s^j
+\]
+is a polynomial horizontal lift of $y=h$ through the bridge. The
+two $\eta$ curvature outputs on this lift belong to the same line
+$\mathbb F_p(s)\,\beta$ as the outputs on $v_-$.
+\end{proposition}
+\begin{proof}
+In degree $j$ the $L_+$ recurrence is
+$j^2h_{j-1}+9(j+1)^2h_{j+1}
+  =(10j(j+1)+3)h_j$. The middle sign reverses for $L_-$.
+Consequently the coefficient of $L_-Z_p$ is
+\[
+ j^2(b_{j-1}+b_j)h_{j-1}
+ +9(j+1)^2(b_{j+1}+b_j)h_{j+1}
+ =c[j h_{j-1}+9(j+1)h_{j+1}].
+\]
+This applies at both ends after omission of the zero terms. In the
+inert case $Z_{p,q}=0$, so the first $\eta$ output is zero.
+In the split case apply $(8/3,1)$ to the output vector. Up to
+the common $\eta$ scalar the result is
+\[
+ (2/15)b_q h_q +(6/5)b_{q+1}h_{q+1}-6912h_{q+1}=0
+\]
+by $h_{q+1}=h_q/9$, $b_{q+1}=2c-b_q$ and $4c/15=6912/9$.
+\end{proof}

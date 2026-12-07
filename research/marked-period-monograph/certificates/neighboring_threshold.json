@@ -1,0 +1,24 @@
+{
+  "spectral_parameter": -18,
+  "critical_faces": [
+    [
+      2,
+      5,
+      6
+    ],
+    [
+      2,
+      4,
+      7
+    ]
+  ],
+  "quadratic_determinant": 3,
+  "linear_inward_slopes": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "s_derivative_at_both_faces": "1/54",
+  "coefficient_of_z_squared_log_z": "pi/(8748*sqrt(3))"
+}

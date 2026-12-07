@@ -1,0 +1,17 @@
+{
+  "original_connection_sha256": "c03918ad6a42b64d7bbd6846e27f4841a3c59c05bb3d8785f7f2ad51a9c2a7bc",
+  "regulated_line_sha256": "931e156ecc6e0ad350bb294fdb6f5b9573d81cad89a46d282fd0c9b10093626b",
+  "variables": [
+    "s",
+    "d"
+  ],
+  "projector_rank": 2,
+  "projector_nonzero_entries": 191,
+  "regulated_line_nonzero_entries": 1046,
+  "vanishing_residual_counts": {
+    "projector": 0,
+    "tangent_pole": 0,
+    "normal_resonance": 0,
+    "tangent_resonance": 0
+  }
+}

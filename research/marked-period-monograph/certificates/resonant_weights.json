@@ -1,0 +1,37 @@
+{
+  "tested_recurrence_indices": [
+    -12,
+    12
+  ],
+  "factor_pair_gcds": 36,
+  "columns": [
+    "R0",
+    "R1",
+    "Q0"
+  ],
+  "places": [
+    "h=0",
+    "root of B+",
+    "h=i"
+  ],
+  "valuation_matrix": [
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      -1,
+      1,
+      -2
+    ]
+  ],
+  "absolute_root_class_rank": 3,
+  "regular_marked_order": 2,
+  "finite_part_marked_order": 2
+}

@@ -1,0 +1,67 @@
+\section{A degree bound for open relative periods}
+\label{sec:mixed-log-cartier}
+
+\begin{lemma}[Relative logarithmic Cartier bound]
+Let $f:X\to S$ be a smooth proper family of relative dimension $n$
+over a smooth characteristic-zero curve, defined over a number
+field. Suppose $D$ and $B$ have no common component and $D+B$ is
+a reduced relative simple normal-crossings divisor. In degree $i$,
+the Gauss--Manin module of the pair
+$(X\setminus D,\ B\setminus D)$ and each of its differential
+subquotients have generic curvature nilpotence exponent at most
+\[
+ 1+\min(i,2n-i)
+\]
+at every sufficiently large prime of good reduction. In particular
+degree three in relative dimension three has fourth power zero.
+\end{lemma}
+\begin{proof}
+The relative group is computed in characteristic zero by the
+coherent logarithmic de Rham complex
+\[
+ C^\bullet=
+ \Omega^\bullet_{X/S}(\log(D+B))\otimes\mathcal O_X(-B)
+\]
+with exterior differential. To see the boundary condition locally,
+include $C^\bullet$ in $\Omega^\bullet_{X/S}(\log D)$ and restrict
+to the components of $B$, then to alternating intersections of those
+components. The resulting augmented restriction sequence is exact.
+In a crossing coordinate $x_j=0$ belonging to $B$, a coefficient
+on a differential monomial must be divisible by $x_j$ precisely
+when $dx_j$ is absent. This is the kernel represented by the indicated
+logarithmic twist; the higher exactness is the coordinate
+inclusion--exclusion resolution. Applying logarithmic comparison on
+each smooth stratum identifies the hypercohomology with that of the
+topological pair. The construction is compatible with the absolute
+de Rham complexes that induce Gauss--Manin.
+
+After spreading out and shrinking the base, this coherent complex
+and its cohomology compute the reduction of the differential module.
+The ideal line $\mathcal O(-B)$ with the connection inherited from
+exterior differentiation is a logarithmic connection for $D+B$.
+Its absolute logarithmic curvature is zero in characteristic $p$:
+every derivation tangent to the divisor preserves the ideal and
+on it $\delta^p-(\delta^{[p]})$ is identically zero. Apply
+Katz's logarithmic higher-direct-image theorem with coefficients,
+\cite[Thm.~6.1, especially (6.1.2)--(6.1.4)]{katz}, at the generic
+point of the base. An input of curvature exponent one gives
+exponent at most the number of possible nonempty graded pieces of
+the conjugate filtration. In degree $i$, these have indices
+$(a,b)$ with $a+b=i$ and $0\le a,b\le n$. This gives the bound.
+
+Explicitly, in a crossing coordinate of $B$ the allowed monomials
+in the logarithmic basis have exponent at least one. Those with
+exponent not divisible by $p$ contract under the logarithmic
+Euler derivation divided by that exponent. Thus the inclusion with
+coefficient ideal $\mathcal O(-pB)$ in place of $\mathcal O(-B)$
+is a quasi-isomorphism after reduction. Its generator is the $p$th
+power of a local equation of $B$, and all transition factors are
+horizontal. The logarithmic Cartier identification on the
+$E_2$ page therefore gives the Frobenius pullbacks of
+$R^a f_*\Omega^b_{X/S}(\log(D+B))(-B)$ with their canonical
+connections. The graded terms on the final page are subquotients
+of these zero-curvature terms, so the bound does not require
+degeneration of that spectral sequence. Polynomial identities in the
+curvature descend to differential submodules and quotients after
+spreading out their defining morphisms.
+\end{proof}

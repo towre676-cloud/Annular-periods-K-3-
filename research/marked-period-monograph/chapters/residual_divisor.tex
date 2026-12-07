@@ -1,0 +1,192 @@
+\section{A bounded divisor for the residual curvature}
+\label{sec:residual-divisor}
+
+The last scalar of Section~\ref{sec:universal-residual} has bounded
+complexity independent of the characteristic before applying the geometric vanishing theorem. This gives an independent finite-prime certificate, including characteristics outside the unspecified spreading-out bound. We give both the
+three-point criterion obtained from local monodromy and a larger
+finite criterion requiring only the original polynomial gauge.
+
+\begin{lemma}
+Let a differential module over a characteristic-zero curve have
+unipotent local monodromy with nilpotent logarithm of rank $r$ at a
+puncture after a tame extension of ramification index $e$. Suppose
+the reduction is generically nilpotent. At almost all primes, in the
+nilpotent logarithmic lattice on the cover with coordinate $t$, the
+$k$th power of its curvature for $t\partial_t$ has entries divisible
+by $t^{p\max(0,k-r)}$.
+\end{lemma}
+\begin{proof}
+The nilpotent-residue logarithmic lattice is obtained by finitely
+many integral shifts of the residue exponents and spreads out away
+from finitely many primes. Write its logarithmic connection matrix
+as $R_0+O(t)$, with $R_0$ nilpotent of rank $r$. For $p\nmid j$ the
+operator $jI-\operatorname{ad}R_0$ is invertible. Formal gauge
+transformations $I+t^jG_j$ therefore remove successively every
+coefficient of degree not divisible by $p$, leaving a matrix
+$R(t^p)$ in an invertible power-series frame. The logarithmic
+curvature is, up to the overall convention, $R(t^p)^p-R(t^p)$,
+since $t\partial_t$ annihilates its coefficients and
+$(t\partial_t)^{[p]}=t\partial_t$. Denote it by $L$. For
+$p$ larger than the rank, $L$ has rank $r$ modulo $t^p$.
+Its generic nilpotence implies
+$(I-zL)^{-1}=\operatorname{adj}(I-zL)$.
+On the left the coefficient of $z^k$ is $L^k$; on the right its
+entries are linear combinations of minors of order $k$ of $L$.
+Each such minor is divisible by $t^{p(k-r)}$ for $k\ge r$,
+by elementary row and column operations on the constant matrix.
+Changing back by a regular invertible frame preserves the bound.
+\end{proof}
+
+\begin{proposition}[Three-point test]
+Normalize $w_-$ as in Section~\ref{sec:universal-residual} and
+$v_E$ by the following first period coordinate in the physical
+scalar frame $u=s E_1$:
+\[
+ S=s(s+12),\qquad
+ H_E(S)=S^q\sum_{j=0}^q\binom qj^2(1-64/S)^j,\qquad q=(p-1)/2.
+\]
+At every sufficiently large good prime there is a polynomial
+$Q_p\in\mathbb F_p[s]$ of degree at most two such that
+\[
+ \kappa_p(s)=\frac{Q_p(s)}
+ {s^2(s+4)(s+1)(s+9)(s-4)(s+12)(s+16)} .
+\]
+Consequently the full curvature has generic index four if its
+fourth power vanishes at three distinct regular geometric points
+outside $s^2=-9$.
+\end{proposition}
+\begin{proof}
+The finite nilpotent-logarithm ranks in $S_{\rm mid}$ after killing
+the signs and the requisite tame ramification indices are
+\[
+\begin{array}{c|ccccc}
+ a & 0 & -4 & -1,-9,4,-12,-16 & 1,9 & \infty\\
+ \hline
+ e &2&2&1&1&2\\
+ r &2&0&1&0&2 .
+\end{array}
+\]
+For reproducibility the direct Frobenius indicial calculation is
+included in the accompanying verifier, applied to the original
+matrix on the indicated subquotient. At zero its unipotent block
+sizes are $(2,2)$ on the plus space and $(1,1,1)$ on the minus
+space. At infinity they are $(3,1,1)$ and $(1,1)$ respectively.
+The remaining nonzero cases have one block of size two.
+
+In the canonical logarithmic elliptic lattices $w_-$ and $v_E$ are
+primitive at all finite points. For $M$, at a cusp $a$, the frame
+$(z,(s-a)z')$ gives second dual coordinate
+$P_- k/(s-a)$, a unit there. At an ordinary point the two
+coordinates cannot vanish together by simplicity of Hasse zeros.
+For $E$ use $(u,S(S-64)\partial_Su)$ with $u=H_E(S)$. The cusp
+values at $S=0,64$ are nonzero, and the Hasse polynomial
+has simple roots off its cusps. This period frame over $S$
+continues to work at the branch $s=-6$. At infinity normalize
+each elliptic scalar $v=z,u$ by the local frame
+$(sv,-s\partial_s(sv))$, where the scalar exponent becomes
+zero. The first coordinate of $v_E$ is $sH_E(S)$ with pole $p$,
+since $\sum_j\binom qj^2=\binom{2q}q\ne0$. The second
+coordinate has pole at most $p$. The second dual coordinate
+of $w_-$ there is $-P_-k/s^2$, also of pole $p$, and its first
+has pole at most $p$. The submodule and quotient logarithmic
+lattices agree with the induced polarized elliptic lattices: after
+a tame cover all residues are nilpotent and the extension of a
+regular-singular morphism between nilpotent-residue lattices is
+strict. This follows directly from invertibility of the positive
+integer minus the commutator of the characteristic-zero residues;
+the finitely many lattice changes spread out.
+
+At a finite point write $s-a=t^e$. Curvature for $t\partial_t$
+is $[e(s-a)]^p$ times curvature for $\partial_s$. The lemma
+with $k=3$ gives
+$\operatorname{ord}_a\kappa_p\ge
+ -3+\lceil(3-r)/e\rceil$.
+At infinity take $s=t^{-e}$. The two primitive factors contribute
+total pole $2ep$, while cubing the derivation factor contributes
+a pole $3ep$. Hence
+$\operatorname{ord}_{\infty}\kappa_p\ge
+5+\lceil(3-r)/e\rceil=6$. The finite bounds give a denominator
+of degree eight. Subtracting the forced order six at infinity
+proves the claim. The full fourth power differs from the scalar
+by a known nonzero factor and primitive vectors off the two
+excluded points.
+\end{proof}
+
+\begin{proposition}[Unconditional finite interpolation]
+For any prime for which the given polynomial gauge reduces, 77
+distinct regular geometric zeros of the full fourth power force it
+to vanish generically.
+\end{proposition}
+\begin{proof}
+Write the original system as $D Y'=A Y$ with $\deg D=14$ and
+$\deg A\le19$. The recursion
+$N_{j+1}=N_jA+D N_j'-jD'N_j$, starting at $N_0=I$, bounds
+$\deg N_p\le19p$. The curvature's fourth power therefore has
+a numerator of degree at most $76p$ with denominator $D^{4p}$.
+Its horizontality implies that if its matrix vanishes at an
+ordinary $a$, then all entries vanish to order at least $p$:
+expand $T'=[B,T]$ in $s-a$ and successively compare coefficients
+through degree $p-2$. Thus 77 such zeros force every numerator
+entry to be zero.
+\end{proof}
+
+\paragraph{Exact geometric cube divisors and finite experiments.}
+For the avoidance of any spreading-out cutoff in the candidate
+locus, the seven-state proof works directly on its rational
+normalized model in every characteristic $p>5$. The determinant
+of the original seven-state frame is a unit away from its displayed
+punctures and $2,5$; the auxiliary numerator row has denominator
+$1120800=2^5\cdot3\cdot5^2\cdot467$. All other denominators of
+the seven-state shears have constant prime factors only $2,3,5$.
+Thus the cube of the original full matrix can vanish only where
+$s^2+9=0$ at each regular point whenever $p>5$, $p\ne467$.
+At either candidate, if the full matrix cube vanishes, horizontality
+forces its entries to share a zero of order at least $p$. The visible
+seven-state quotient has a common zero of order exactly $p$, hence
+this is the full common multiplicity as well.
+
+An independent direct finite-field calculation tests both roots,
+including the irreducible quadratic over $\mathbb F_p$ when
+$p\equiv3\pmod4$. For $7\le p\le2477$ the full cube
+vanishes at precisely
+\[
+       (p,s)=(37,18),\qquad (313,238).
+\]
+Here the reduction at $467$ uses the rational triangular model
+instead of the undefined original polynomial gauge. Its cleared
+matrix has constant denominators supported on $2,3,5$ and its
+seven-state quotient is already in the admissible frame. At $17$
+and $53$ one of the two split roots is itself a pole of the
+original system and is omitted. Each exceptional specialization has
+ranks $(11,7,3,0,0)$, giving Jordan partition $(3,3,3,2)$.
+Every other tested regular quadratic-root specialization has ranks
+$(11,7,3,1,0)$. These range statements concern the entire
+geometric cubic zero scheme, without a search over unspecified
+higher extensions of the prime field.
+
+For the large finite survey the recurrence comes directly from
+$D Y'=A Y$, expanded at $s=a+z$. With $Y_0=I$ one obtains
+\[
+ (j+1)D_0Y_{j+1}=
+ \sum_{k=0}^{j} A_kY_{j-k}
+ -\sum_{k=1}^{j+1}D_k(j+1-k)Y_{j+1-k}.
+\]
+At $j=p-1$ the obstruction divided by $-D_0$ is the specialized
+curvature, by Wilson's theorem. The calculation stores at most
+twenty previous coefficient matrices. In a quadratic field its
+regular representation replaces $a+b\sqrt{-9}$ by
+$\left(\begin{smallmatrix}a&-9b\\ b&a\end{smallmatrix}\right)$;
+matrix ranks over the prime field are then divided by two. Complete
+polynomial recursion at the small primes is independent of this
+Taylor test. For $p\ge89$ we also use the 77-site fourth-power
+criterion above to obtain generic index four without relying on
+the threefold identification. The receipts give the precise prime
+ranges, deterministic sites, and a nonzero cube witness.
+
+A separate extension of the quadratic-root survey covers the next
+$1125$ primes, from $2503$ to $12497$. At both geometric candidates
+in every one of these characteristics the ranks are $(11,7,3,1,0)$.
+Thus the full geometric cube zero scheme has no additional
+exception in this longer range. These additional runs use the
+quadratic-root test alone; the 77-site generic-index certification
+above ends at $2477$.

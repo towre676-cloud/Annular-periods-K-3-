@@ -1,0 +1,221 @@
+{
+  "source_SHA256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "unit_character_Abel": {
+    "section": "((s + 12)*(s + 16), 16*(s + 12)*(s + 16))",
+    "normalized_LS": "-15/(2*(s + 6)**3)",
+    "rational_summand": "-27*s**2/320 - 77*s/320 + 305/96 - 110/(3*(s + 12))"
+  },
+  "partial_fractions": [
+    "25*s**3/512 + 75*s**2/256 - 383*s/128 - 193/64 - 1315/(32*(s + 6)) + 3945/(8*(s + 6)**2)",
+    "3*s/1024 - 55/512 + 1/(6*(s + 12)) + 32/(s + 12)**2 + 1025/(768*(s + 6)) - 1025/(64*(s + 6)**2) + 7/(24*s)"
+  ],
+  "finite_checks": [
+    {
+      "prime": 11,
+      "outgoing_Cartier_constants": [
+        4,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 13,
+      "outgoing_Cartier_constants": [
+        8,
+        3
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 17,
+      "outgoing_Cartier_constants": [
+        14,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 19,
+      "outgoing_Cartier_constants": [
+        2,
+        15
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 23,
+      "outgoing_Cartier_constants": [
+        6,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 29,
+      "outgoing_Cartier_constants": [
+        10,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 31,
+      "outgoing_Cartier_constants": [
+        18,
+        30
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 37,
+      "outgoing_Cartier_constants": [
+        8,
+        3
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 41,
+      "outgoing_Cartier_constants": [
+        13,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 43,
+      "outgoing_Cartier_constants": [
+        18,
+        39
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 47,
+      "outgoing_Cartier_constants": [
+        2,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 53,
+      "outgoing_Cartier_constants": [
+        48,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 59,
+      "outgoing_Cartier_constants": [
+        49,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 61,
+      "outgoing_Cartier_constants": [
+        8,
+        3
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 67,
+      "outgoing_Cartier_constants": [
+        2,
+        51
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 71,
+      "outgoing_Cartier_constants": [
+        37,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 73,
+      "outgoing_Cartier_constants": [
+        32,
+        12
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 79,
+      "outgoing_Cartier_constants": [
+        50,
+        78
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 83,
+      "outgoing_Cartier_constants": [
+        64,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 89,
+      "outgoing_Cartier_constants": [
+        48,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 97,
+      "outgoing_Cartier_constants": [
+        32,
+        12
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 101,
+      "outgoing_Cartier_constants": [
+        3,
+        0
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    },
+    {
+      "prime": 313,
+      "outgoing_Cartier_constants": [
+        128,
+        48
+      ],
+      "marked_elliptic_rank_at_minus_six": 1,
+      "absolute_elliptic_rank_at_minus_six": 0
+    }
+  ]
+}

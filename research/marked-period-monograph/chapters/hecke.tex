@@ -1,0 +1,108 @@
+\section{The two parabolic generators and the spectral trace field}
+\label{sec:hecke}
+Write $E_z$ for the absolute equation $(D-z^2)y=0$ on the $S$-line,
+punctured at $0,64,\infty$. Fix positive finite meridians whose product
+is inverse to the meridian at infinity. The two finite monodromies carry
+enough information to determine both the field of definition and the
+discrete group at each real weight.
+
+\begin{theorem}[Simultaneous parabolic form]\label{thm:two-parabolics}
+For $z\notin\tfrac12+\mathbb Z$ put $u=4\cos^2(\pi z)$. There is a
+complex basis in which the two finite monodromies are
+\[
+ U=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
+ L_u=\begin{pmatrix}1&0\\-u&1\end{pmatrix}.
+\]
+Their trace ring is $\mathbb Z[u]$. Their smallest field of definition
+is $\mathbb Q(u)$, and this field is still necessary on every finite
+base cover. A rank-two integral Betti form exists on some finite
+cover precisely when $u\in\mathbb Z$. For rational nonresonant weights
+this gives exactly $z\equiv0,\ \pm1/6,\ \pm1/4,\ \pm1/3\pmod{\mathbb Z}$.
+\end{theorem}
+\begin{proof}
+The distinct fixed lines of the two nonidentity unipotents supply the
+basis vectors by the absolute classification of Section~\ref{sec:jets}.
+Scale their ratio to make the upper-right entry one.
+The inverse product has eigenvalues $-\exp(\pm2\pi i z)$ at infinity.
+Consequently $\operatorname{tr}(UL_u)=2-u$, which gives the displayed
+lower-left entry. Each trace is integral polynomial in $u$, and this
+single trace recovers $u$. A finite cover contains some powers $U^h$
+and $L_u^k$, with $h,k>0$. Their product has trace $2-hku$.
+Thus any field of definition contains $u$ even on the cover. If a
+finite-index subgroup preserves a rank-two lattice then
+$u\in\mathbb Q$. Some power of $UL_u$ preserves that lattice, so each
+eigenvalue of $UL_u$ is an algebraic integer by transitivity of
+integrality. Its trace shows that the rational number $u$ is integral.
+Conversely the displayed pair acts integrally for each integral $u$.
+For rational $z$, the value $2\cos(2\pi z)=u-2$ is a real cyclotomic
+integer of absolute value at most two. The integral values give the
+listed angles after omitting the reducible case $u=0$. In that case the
+degree-zero Legendre reduction instead gives the two opposite translations
+of one logarithm, which have an integral rank-two realization as well.
+\end{proof}
+
+\begin{proposition}[Discrete and dense real images]\label{prop:hecke}
+For real $z$ away from the reducible half-integers the projective image
+is discrete precisely at $z\equiv0$ and $z\equiv\pm1/q\pmod{\mathbb Z}$
+with integer $q\ge3$. All other real weights have image dense in
+$\mathrm{PSL}_2(\mathbb R)$ in the real conjugacy class above. At
+$z=1/q$, the discrete image has index one in the Hecke triangle group
+of parameter $q$ for odd $q$, and index two for even $q$.
+At $z=0$ take $q=\infty$, with index two. The four nonresonant
+integral cases give the following actual groups on the displayed lattice.
+\[
+\begin{array}{c|rrrr}
+z\; (\text{up to sign and integers})&1/3&1/4&1/6&0\\
+u&1&2&3&4\\
+\text{linear image}&\mathrm{SL}_2(\mathbb Z)&\Gamma_1(2)&
+\Gamma_1(3)&\Gamma_1(4)\\
+{[\mathrm{SL}_2(\mathbb Z):\text{image}]}&1&3&8&12
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+After real diagonal conjugacy the matrices become $T:x\mapsto x+\lambda$
+and $JTJ^{-1}$ with $J:x\mapsto-1/x$ and $\lambda=\sqrt u$.
+Their subgroup is normal in $\langle J,T\rangle$ and has index at most
+two. Hecke's discreteness theorem gives $\lambda=2\cos(\pi/q)$ or
+$\lambda\ge2$ \cite{soares}. On this real weight line $\lambda\le2$.
+For finite $q$ the presentation is $J^2=(TJ)^q=1$; for $q=\infty$
+omit the second relation \cite{mphecke}. Killing $T$ gives the asserted
+index. In the remaining cases the real closure has a nonzero Lie
+algebra. It is stable under the two parabolics. Their complex Zariski
+closure is $\mathrm{SL}_2$, so the adjoint representation forces this
+Lie algebra to be all of $\mathfrak{sl}_2(\mathbb R)$.
+
+In the four integral cases the displayed matrices lie in $\Gamma_1(u)$.
+The projective covolume of the Hecke group is $2\pi(1/2-1/q)$,
+including its limiting value for $q=\infty$.
+After multiplication by the stated subgroup index and division by the
+modular covolume $\pi/3$, the projective indices are $1,3,4,6$.
+For $u=1$ the word $(UL_1)^3$ equals $-I$, and for $u=2$ the word
+$(UL_2)^2$ equals $-I$. For $u=3,4$ the congruence on the diagonal
+excludes $-I$. The resulting linear indices agree with those of
+$\Gamma_1(u)$, counted by the primitive first columns modulo $u$.
+\end{proof}
+
+\begin{proposition}[Independence after finite pullback]\label{prop:jointweights}
+Let $u_i$ be distinct nonzero parameters from Theorem~\ref{thm:two-parabolics}.
+On any common finite cover the joint connected group of the corresponding
+absolute equations is $\prod_i\mathrm{SL}_2$. The trace field for one
+factor and all pairwise independence tests can be read from the same
+two marked meridians.
+\end{proposition}
+\begin{proof}
+All projections remain Zariski dense. A proper connected subdirect
+product of simple three-dimensional Lie algebras must identify a pair
+through a Lie algebra isomorphism. For completeness, induct on the
+number of factors, using the kernel of projection onto all but the
+last factor. It is either the entire last simple Lie algebra or zero.
+In the latter case a surjection from the preceding direct sum to the
+last factor factors through one summand. The connected projection on
+this pair therefore identifies the adjoint groups. Every automorphism
+of $\mathrm{PSL}_2(\mathbb C)$ is inner as an algebraic automorphism.
+On a further finite cover this forces equality of the squared traces
+of corresponding words. Taking powers of the two original meridians
+gives $(2-nhku_i)^2=(2-nhku_j)^2$ for every positive integer $n$.
+The linear coefficients force $u_i=u_j$, a contradiction.
+\end{proof}

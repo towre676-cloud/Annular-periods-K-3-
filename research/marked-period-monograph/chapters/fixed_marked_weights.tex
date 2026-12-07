@@ -1,0 +1,136 @@
+\section{Exact field degrees at every fixed rational weight}
+\label{sec:fixedmarked}
+The weight variable may now be specialized before taking a period
+field. This settles the specialization issue left by the order-three
+operator over $K(z)$ in Section~\ref{sec:exponential-abel}. Throughout
+this section the base contains the finite algebraic functions specifying
+the sheets and the rational powers of the marked endpoint. Transcendence
+degrees are unchanged by a further finite algebraic base extension.
+
+\begin{theorem}[One weight and any finite collection]\label{thm:fixedmarked}
+If $z\in\mathbb Q\setminus(1/2+\mathbb Z)$, the unshifted marked
+integral $\Phi_P(z)$, with meromorphic continuation in $z$ where
+needed, has minimal scalar order three. Its differential field on
+one branch has transcendence degree two and its continued field
+has transcendence degree five. The connected group is
+$\mathrm{SL}_2\ltimes\mathbb G_a^2$.
+
+For a finite collection of such weights, let $b$ be the number of
+distinct weights modulo integers, and $a$ the number after also
+identifying signs. The connected group of their joint continued field
+has dimension $3a+2b$. For a given sign pair it is one
+$\mathrm{SL}_2$ acting diagonally on one or two independent standard
+translation spaces according to the number of its characters present.
+Different sign pairs give independent factors.
+\end{theorem}
+\begin{proof}
+Choose $N$ making all $N(1/2-z)$ integral. Write $r=N(1/2-z)$.
+For $r\not\equiv0\pmod N$ the differential
+$\omega_r=x^{r-1}dx/v$ changes by the character $\zeta_N^r$.
+It is of the second kind for every integral representative $r$:
+the only possible poles are over $0,\infty$, and the local expansions
+there move in powers of $x^N$ or $x^{-N}$. Thus no residue can occur.
+When $r<0$ its primitive at the initial point has a polar part with
+no constant term. Subtracting this part gives the same finite value
+as analytic continuation of the termwise Euler formula. The relative
+path periods therefore change along closed loops fixing the endpoints
+by ordinary integrals of $\omega_r$ over the added absolute cycles.
+There is no logarithmic ambiguity from circling its poles. The
+absolute class is nonzero even when the representative lies outside
+$1,\ldots,N-1$. As $c\to1$, the roots coalesce over $x=1$; on the
+limiting branch $v=x^N-1$ the differential has simple-pole residue
+$1/N$. A small loop on that branch enclosing the nearby pair has
+period tending to $2\pi i/N$. The class consequently generates the
+full irreducible character plane.
+
+A full-rank translation lattice from Theorem~\ref{thm:cyclicrelative}
+complexifies to the whole homology, so its projections to all distinct
+character planes are independent and surjective. Periods of the fixed
+differential detect the two-dimensional character plane faithfully:
+the space of cycles giving the identically zero period function is
+invariant, and the character module is irreducible. The affine
+continuations thus provide two independent homogeneous solutions
+for each new character. The particular integral lies outside their
+span since its forcing $e^{zt_P}(A_0+zB_0)$ is nonzero. Indeed $A_0/B_0$
+is nonconstant, as follows directly from the endpoint expressions
+(equivalently, its limits in $w$ at $0,\infty$ are $1/4,-1/4$).
+The rank-three operator previously constructed supplies the upper
+bound. The orbit of the particular lift under the affine group is an
+affine plane, giving one-branch transcendence degree two.
+
+The restriction of the action of relative homology to a character
+retains exactly its standard absolute action and its two translations.
+For different representatives of the same character all these actions
+factor through the very same affine homology representation. Conversely
+each scalar continuation representation is faithful on that affine
+image by the nonzero period and nonzero forcing. Equivalent reciprocal
+characters have the same absolute factor through $\tau$, with independent
+translation coordinates. Proposition~\ref{prop:jointweights} separates
+the remaining factors. These regular singular representations give the
+claimed Picard--Vessiot dimensions by monodromy density.
+\end{proof}
+
+\subsection{The resonant half-integers and their finite parts}
+Let $d=1/2-z$. Set $I_d=(8/i)\Phi_P(z)$ and
+$v=\sqrt{1-2cg+g^2}$ with $g=e^{-t_P}$. For $d\in\mathbb Z_{>0}$
+the original convergent integral is $I_d=\int_0^g y^{d-1}\,dy/v(y)$.
+For $d=-k\le0$ use the constant term at the simple weight pole.
+Define the algebraic functions
+\[
+ R_1=\frac{g-c+v}{1-c},\qquad
+ R_0=\frac{2g}{1-cg+v},\qquad Q_0=\frac{c-1}{c+1}.
+\]
+The branches of logarithms are continued from the physical interval.
+\begin{proposition}
+Up to algebraic terms, $I_j=P_{j-1}(c)\log R_1$ for $j\ge1$, and
+$\operatorname{FP}I_{-k}=P_k(c)\log R_0$ for $k\ge0$.
+Each marked value or marked finite part thus has scalar order two
+and continued transcendence degree one. All of them together with
+the homogeneous periods of the resonant equations generate, over the
+finite algebraic base, a field of transcendence degree three.
+\end{proposition}
+\begin{proof}
+The initial primitives are
+$\int dy/v(y)=\log(y-c+v(y))$ and
+$\int dy/(y v(y))=\log(2y/(1-cy+v(y)))$ up to constants.
+The second primitive has expansion $\log y+O(y)$ at zero,
+which fixes the finite-part normalization. In particular its finite
+part at $g$ uses $R_0$. For integral $j$ differentiate
+$y^{j-1}v(y)$ to obtain the numerator
+\[
+ j y^j-(2j-1)c y^{j-1}+(j-1)y^{j-2}
+\]
+over $v(y)$. Endpoint subtraction contributes only algebraic terms
+(including constant terms of the endpoint expansions).
+The resulting recurrence gives the Legendre coefficient for
+$j\ge1$. Substitution $y\mapsto1/y$, or the same recurrence
+downward starting at $j=0$, gives $P_k$ for the negative indices.
+The coefficients are nonzero functions. On going around a zero
+or pole of the logarithm's argument the marked function gains a
+nonzero multiple of this algebraic coefficient. Its continuation
+span consequently has rank two, while its derivative field lies
+in the extension by that one logarithm. The rational ladder operators
+of Section~\ref{sec:jets} identify all resonant homogeneous period
+fields with the one generated by $\log Q_0$.
+
+For an explicit independence test rationalize the ordinate using
+$h=w+\sqrt{w^2+1}$, so $w=(h^2-1)/(2h)$. Let
+\[
+ A_\pm=h^2+(6\pm4\sqrt3)h+7\pm4\sqrt3,\qquad
+ B_\pm=h^2+(8\pm4\sqrt3)h-7\mp4\sqrt3 .
+\]
+Here $B_-=h^2+(8-4\sqrt3)h-7+4\sqrt3$. Direct substitution gives
+\begin{align*}
+ R_1&=\frac{(h^2+1)A_-}{(h^2-2h-1)B_-},\\
+ R_0&=\frac{64h^2(h^2-1)^2}
+ {(7+4\sqrt3)(h^2+1)(h^2-2h-1)A_- B_-},\\
+ Q_0&=\frac{(h^2-2h-1)^2 B_- B_+}
+ {(h^2+1)^2 A_- A_+}.
+\end{align*}
+At $h=0$ only $R_0$ has nonzero order. A root of $B_+$ occurs only
+in $Q_0$, and $R_1$ is nonconstant. The indicated factors are pairwise
+coprime, as verified by polynomial gcd. Hence the three divisor
+vectors are independent. Small loops about their supports give a
+rank-three lattice of additive translations of the logarithms.
+The joint transcendence degree follows.
+\end{proof}

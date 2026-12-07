@@ -1,0 +1,231 @@
+\section{A quadratic monodromy identity for the full physical regulator}
+\label{sec:physical-regulator-meridian}
+
+Use the mass and meridian conventions of Section~\ref{sec:physical-signed-contour}.
+For the actual causal threshold solution put
+$F(\epsilon)=\Delta_9 I(\epsilon)=\sum_{j\geq0}F_j\epsilon^j$, and let
+$D_*=\Delta_{-16}$ on this continued branch. Its threshold variation is holomorphic in
+$\epsilon$ by compact three-body phase space. The positive nodal multiplier is
+$q=\exp(-4\pi i\epsilon)$.
+
+\begin{theorem}\label{thm:regulator-physical-nilpotence}
+The full physical threshold solution obeys
+\[
+ D_*^2F(\epsilon)=(q-1)D_*F(\epsilon).
+\]
+Consequently, simultaneously for every integer $j\geq0$,
+\[
+ D_*^{j+1}F_j=(-4\pi i)^jD_*F_0\ne 0,\qquad D_*^{j+2}F_j=0.
+\]
+Its local cyclic Jordan block has length $j+2$. The coefficient of $(\log(s+16))^{j+1}$
+is $(-4\pi i)^jD_*F_0/((j+1)!(2\pi i)^{j+1})$. In particular the second positive
+variation of $\Delta_9 I_1$ equals $-4\pi i$ times the nonzero signed ordinary period.
+\end{theorem}
+
+\paragraph{All relevant divisors of the original two-parameter system.}
+In $\partial_s J=A_sJ$, $\partial_t J=A_tJ$, retain the original mass-one
+$65$-master connection over $\mathbb Q(s,t,d)$. It has $1040$ and $947$ nonzero
+entries respectively, of which $1337$ have row index below the five top masters. Put
+\begin{align*}
+ \eta&=s+2t, & K&=3s^2+st^2-4st-4t^2,\\
+ B_1&=s^2t-9s^2+st^2-12st-4t^2, & B_2&=s^2t-s^2+st^2+4st-4t^2.
+\end{align*}
+These four equations exhaust the polar factors at $(s,t,d)=(-16,8,4)$ in the supplied
+connection. The $864$ distinct denominators give nonzero values there after removing
+all powers of these factors. In the lower rows only $\eta$ occurs there.
+The polynomials $B_1,B_2$ are the factors of the $Q_B,Q_C$ collision resultant,
+up to a nonzero unit near the point. Their discriminants as quadratics in $t$ are
+$s^3(s+12)$, and that of $K$ is $-4s^2(3s-16)$. Each is irreducible over
+$\mathbb C[s,t]$. In local coordinates $(s,t)$ the respective gradients of $B_1,B_2,K$
+at the crossing are $(0,128)$, $(-128,-128)$ and $(-64,-256)$. Each curve is smooth and
+each meets the line $\eta=0$ transversely.
+
+\paragraph{Three transverse residue certificates.}
+The following are exact computations over $\mathbb Q(d)$ in the original system. At each
+point the derivative is with respect to $t$, with $s$ fixed.
+\[
+\begin{array}{c|c|c|c|c}
+ \text{component}&(s,t)&\text{number of polar entries}&\mathrm{rank}(R)&\mathrm{tr}(R)\\ \hline
+ B_1&(27/4,-81/11)&65&1&d-5\\
+ B_2&(27/4,27/44)&65&1&d-5\\
+ K&(7/3,7/5)&325&1&1
+\end{array}
+\]
+All poles are simple. In the first two rows the polar part is confined to the last master
+row, with a nonzero entry on every master column. In the third case write $R=uv$ with
+$vu=1$ and write $A_0$ for the regular coefficient. Each of the $65$ covector entries of
+$vA_0(1-uv)$ is zero. The companion program divides every source denominator and evaluates
+numerator and denominator Taylor coefficients at all three points. The computations include
+the proper-sector sources in the top five equations.
+
+For generic $d=4-2\epsilon$, $d-5$ is nonintegral and the $B_i$ residues are semisimple,
+with eigenvalues $0,d-5$. The full meridian $M_i$ therefore has one $q$-eigenline and
+all other eigenvalues one, with $(M_i-1)(M_i-q)=0$. For $K$ the residue is a projector.
+In the frame which multiplies $\operatorname{im}R$ by $t-t_0$, the only possible pole due
+to the resonance between exponents zero and one is $RA_0(1-R)/(t-t_0)$. The computed
+covector removes this term and the transformed connection is holomorphic. Its meridian is
+the identity. These conjugacy classes hold at all generic points of the corresponding
+components: over fixed generic $d$ their smooth loci with other divisors removed are
+connected, and shrinking transverse circles travel along them in the complement. This
+argument only needs the indicated rational smooth slices and flatness of the full connection.
+
+\paragraph{Disjoint top solutions.}
+Near $(-16,8)$ the two $Q_B,Q_C$ collisions take place in disjoint $x$-discs. Each
+supplies a nonzero top solution, represented by the loaded local vanishing path (or its
+regularized Pochhammer contour). Its integrand is proportional to
+$(Q_BQ_C)^{-\epsilon}dx/\sqrt{Q_AQ_BQ_C}$. When the branch points have separation
+$h_i$, substitution $x=x_1+h_i u$ gives $h_i^{-2\epsilon}$ times a holomorphic nonzero
+beta integral. The angular Gram prefactor is analytic and nonvanishing after fixing its
+logs locally. A smooth positive circuit thus multiplies the solution by $q$. The
+maximal-cut identities put this solution in the five-state homogeneous top block with
+zero proper-sector coordinates. Since the full $q$-eigenline is one-dimensional, this
+identifies it in the entire $65$-dimensional system. At the other local collision the
+same contour and its loading extend over that disc in parameter space. Accordingly
+\[
+ (M_1-1)(M_2-1)=(M_2-1)(M_1-1)=0
+\]
+when the meridians are based in a single small neighborhood and use the two separated
+$x$-discs. For small fixed $\eta\ne0$, a positive $s$-circle around the crossing encloses
+one $B_1$, one $B_2$, and one $K$ intersection. The three gradients above and the denominator
+certificate exclude all others there. The $K$ meridian is trivial. The rank-one changes add,
+and their disjointness and individual quadratic relations give
+$(M_1M_2-1)^2=(q-1)(M_1M_2-1)$ on all $65$ coordinates. The assertion is unchanged under
+transport to the chosen remote base point.
+
+\begin{proof}[Proof of Theorem~\ref{thm:regulator-physical-nilpotence}]
+The physical threshold defines a parameter-analytic family in $\eta$ near zero, first in a
+real physical neighborhood at $s>9$. Compact phase-space coordinates give this analyticity
+also for the dimensional integrals near $\epsilon=0$, with the continued branches of the
+threshold powers fixed. To pass to the exact line, take a tubular neighborhood of a
+representative of the prescribed $s$ path and loop. The finitely many other intersections of
+polar curves with $\eta=0$ can be avoided by arbitrarily small homotopies at regular points.
+Shrink the tube so $0<|\eta|<r$ encounters no divisor along its path. An analytic solution
+of the continued $s$ equation there is holomorphic in this punctured $\eta$ disc. Each
+negative Laurent coefficient in $\eta$ is a Cauchy integral over a fixed $\eta$-circle,
+hence analytic along the lifted $s$ path. It vanishes on an initial neighborhood, because
+the original physical function is analytic across the line. The identity theorem propagates
+this vanishing along the path and around the loop. This also works after any finite number
+of continuations and subtractions. It gives the claimed quadratic relation at $\eta=0$ for
+generic $\epsilon$ and then at all nearby parameters by holomorphy in $\epsilon$.
+Iterate the relation to get $D_*^{k+1}F=(q-1)^kD_*F$. Comparing coefficients at $k=j,j+1$
+proves the displayed jumps. The ordinary jump is nonzero by Theorem~\ref{thm:signed-physical-constant}.
+A positive logarithm increments by $2\pi i$. Successive differences identify the highest
+logarithm coefficient as stated. Equivalently one may subtract lower powers recursively,
+leaving single-valued analytic functions on the punctured disc as coefficients.
+\end{proof}
+
+\paragraph{The leading regulator unit on one vanishing path.}
+There is also an all-orders check at the node itself. Write $h=s+16$, $a=\beta-\gamma=sh/16$.
+Take the normalized local twisted vanishing path on the even quotient. Choose the branches
+on the real interval between $\gamma$ and $\beta$ so the logarithms of $t(s+t)$ and of
+$Q_BQ_C$ have the same phase. The separated Gram prefactor, up to its nonzero ordinary
+value, is $e^{2\gamma_E\epsilon}(\mu^2)^{2\epsilon}[t(s+t)]^\epsilon
+\Gamma(1/2)^2/\Gamma(1/2-\epsilon)^2$. Substituting $z=\gamma+au$ gives, for each
+moment, the integral of a holomorphic analytic unit times
+$[u(1-u)]^{-1/2-\epsilon}$ and $|a|^{-2\epsilon}$. For $\Re\epsilon<1/2$ this converges;
+regularized contour continuation supplies the same germ. Euler's beta integral and
+$|a|/h\to1$ for real $h\downarrow0$ show that the ratio of leading coefficients to the
+ordinary leading coefficient, including the Frobenius power, is
+\[
+ \frac{e^{2\gamma_E\epsilon}(\mu^2)^{2\epsilon}64^\epsilon h^{-2\epsilon}}
+ {\Gamma(1-2\epsilon)}.
+\]
+The scale term in the first jet is $2\log\mu^2+6\log2-2\log h$ on this loading.
+The physical theorem above concerns the continued causal solution and automatically retains
+its loading; it determines all its highest logarithms independently of the remaining
+single-valued terms.
+
+\begin{corollary}[Exact first-regulator shape between two points]\label{cor:physical-regulator-shape}
+On a simply connected punctured neighborhood of $s=-16$, choose a regular $s_1$ with
+$D_*F_0(s_1)\ne0$. For every sufficiently small $\epsilon$,
+\[
+ \frac{D_*F(\epsilon,s)}{D_*F(\epsilon,s_1)}=
+ \frac{V(\epsilon,s)}{V(\epsilon,s_1)},
+\]
+where, up to a nonzero $s$-independent normalization and with consistently continued branches,
+\[
+ V(\epsilon,s)=\frac{e^{2\gamma_E\epsilon}(\mu^2)^{2\epsilon}}
+ {s\,\Gamma(1/2-\epsilon)^2}\left(\frac{t(s+t)}{-a^2}\right)^\epsilon
+ \int_0^1\frac{[u(1-u)]^{-1/2-\epsilon}\,du}
+ {\sqrt{(\gamma+au)(\gamma+au-\alpha)}},\qquad a=\beta-\gamma.
+\]
+Write $\langle f\rangle_s$ for expectation against the complex measure given by the
+$\epsilon=0$ integrand divided by its integral. If $H(s)=D_*F_1(s)/D_*F_0(s)$ and
+$L(s)=\log(t(s+t)/(-a^2))$, the entire base-point-subtracted physical first jet is
+\[
+ H(s)-H(s_1)=L(s)-L(s_1)-\langle\log(u(1-u))\rangle_s
+                       +\langle\log(u(1-u))\rangle_{s_1}.
+\]
+\end{corollary}
+\begin{proof}
+The two images of the $B_i$ variations are precisely the two twisted nodal solutions on the
+top sector. At a fixed regular $s$ close to the node the normalized local period vectors are
+holomorphic in $\eta$ and $\epsilon$. On the symmetric line their even coordinates agree and
+their odd coordinates have opposite signs, after choosing compatible orientations. Both their
+zeroth and first moments are nonzero near the nodal limit since the respective collision
+points in the $\xi$ coordinate are $+2$ and $-2$. Thus the two columns stay independent at
+$\eta=0$, also for all sufficiently small $\epsilon$. The rational map from those moment
+columns to the top master basis is generically invertible on the line; its specialized
+ordinary determinant is $-2048/(s^3(s-4)(s+16))$ in the original $x$-moment coordinates.
+The two coefficients of the physical variation can therefore be recovered by a nonsingular
+two-by-two minor before passing to $\eta=0$. They extend holomorphically at any such regular
+point and are constant in $s$ by flatness. Their scalar integrals agree on the line by the
+involution exchanging the two nodal discs. This leaves a single $s$-independent analytic factor
+multiplying $V$, nonzero at zero regulator by the signed ordinary theorem. It cancels in the
+quotient. Differentiation under the Euler integral is justified by an integrable uniform majorant
+$[u(1-u)]^{-1/2-c}(1+|\log(u(1-u))|)$ with $0<c<1/2$. The local logarithms in the two-point
+formula are those continued from a common choice. A first-order loading constant independent of
+$s$ is still required to specify $H(s_1)$ itself.
+\end{proof}
+
+\paragraph{An exact regulator-dependent system on the symmetric line.}
+The transverse divisor $\eta=0$ itself admits a rational regularization on all $65$ states
+over $\mathbb Q(s,d)$. In coordinates $(s,\eta)$ put $B=A_s-A_t/2$ and $C=A_t/2$.
+Write $B=\eta^{-1}B_{-1}+B_0+\eta B_1+\cdots$, $C=\eta^{-1}R+C_0+\cdots$,
+and set $P=1-R$. With prime denoting the derivative along the line, direct rational
+comparison of the original generic-dimensional connection gives
+\[
+ R^2=R,\quad \operatorname{tr}R=2,\quad B_{-1}P=0,\quad
+ RC_0P=0,\quad R X=0,\qquad X=B_0P+B_{-1}R+R'.
+\]
+All equations hold identically in both independent variables. In the frame
+$J=(P+\eta R)\widetilde J$ the normal and tangential equations have no negative powers
+of $\eta$; this follows by multiplying by $P+R/\eta$ and applying the five identities.
+The exact restricted connection is
+\[
+ \widetilde J'=[PX+R(B_1P+B_0R)-RR']\widetilde J.
+\]
+It has $1046$ nonzero entries and $R$ has $191$. The full $d=4$ specialization reproduces
+the archived ordinary line matrix. Differentiating this expression at $d=4-2\epsilon$
+gives a direct physical variational equation without a limit of off-line continuations.
+
+\paragraph{Numerical value of the remaining loading.}
+For $\mu^2=1$, start the threshold Frobenius solution at $s=9+1/16$, continue along the
+upper connector to $s_0=-16+1.5i$, and take a positive sixteen-sided nodal circuit.
+For the based scalar $F(\epsilon)=\Delta_9 I(\epsilon)$, its scalar threshold amplitude is
+\[
+ \kappa(\epsilon)=\frac{-4i\pi^2 e^{2\gamma_E\epsilon}}
+ {3^{15/2-3\epsilon}\Gamma(3-2\epsilon)}.
+\]
+The sole sheared exponent-$d-2$ eigendirection and the first eighteen power-series
+coefficients, including their regulator derivatives, were calculated with rational
+arithmetic. The differential and variational equations were then integrated in ordinary
+floating-point arithmetic using DOP853, relative tolerance $2\times10^{-13}$ and absolute
+tolerance $2\times10^{-14}$. At the indicated point this midpoint calculation gives
+\begin{align*}
+ D_*F_1(s_0)&\simeq -95.3193649762-71.2330912859i,\\
+ \frac{D_*F_1(s_0)}{D_*F_0(s_0)}&\simeq 3.3427469251-9.4267926346i,\\
+ \partial_\epsilon\log V(\epsilon,s_0)|_0&\simeq 3.3427469251-3.1436073274i.
+\end{align*}
+Their difference agrees with $-2\pi i$ to about $10^{-11}$. We also ran the undifferentiated system with degree-fifteen Frobenius recursions at both signs of $\epsilon=1/n$, taking $n$ from the list $25,30,50,100,1000$. The largest absolute discrepancy is $5.74\times10^{-11}$. In the chosen loading they support
+\[
+ \frac{a(\epsilon)}{a(0)}=e^{-2\pi i\epsilon},\qquad D_*F(\epsilon,s)=a(\epsilon)V(\epsilon,s).
+\]
+Here the normalization of $V$ is exactly the displayed Euler formula of
+Corollary~\ref{cor:physical-regulator-shape}, up to a constant independent of both
+$s$ and $\epsilon$. That choice matters for the proposed phase. The leading local Morse unit
+also produces this phase by the identity
+$\Gamma(z)(e^{-2\pi i z}-1)/(-2\pi i)=e^{-\pi i z}/\Gamma(1-z)$ at $z=2\epsilon$.
+The loading identity is a numerical conjecture; the interval proof for the ordinary signed
+scale and the regulator identities of Theorem~\ref{thm:regulator-physical-nilpotence} and
+Corollary~\ref{cor:physical-regulator-shape} do not use these floating-point values.

@@ -1,0 +1,95 @@
+{
+  "distinct_tables": 10,
+  "entries_per_table": 8100,
+  "tables": {
+    "empty": {
+      "max_coordinate_radius": "2.3719926531384771806187927722930908203125000000000000000000000000000000000000000000000000000000e-5",
+      "entries_verified": 8100
+    },
+    "4": {
+      "max_coordinate_radius": "2.4454682034047436900436878204345703125000000000000000000000000000000000000000000000000000000000e-5",
+      "entries_verified": 8100,
+      "determinant": -1
+    },
+    "-12": {
+      "max_coordinate_radius": "2.4189057796775159658864140510559082031250000000000000000000000000000000000000000000000000000000e-5",
+      "entries_verified": 8100,
+      "determinant": 1
+    },
+    "-16": {
+      "max_coordinate_radius": "2.4643401246748908306472003459930419921875000000000000000000000000000000000000000000000000000000e-5",
+      "entries_verified": 8100,
+      "determinant": 1
+    },
+    "1": {
+      "max_coordinate_radius": "0.23189054033719003200531005859375000000000000000000000000000000000000000000000000000000000000000",
+      "entries_verified": 8100,
+      "determinant": 1
+    },
+    "0": {
+      "max_coordinate_radius": "0.34766992321237921714782714843750000000000000000000000000000000000000000000000000000000000000000",
+      "entries_verified": 8100,
+      "determinant": 1
+    },
+    "-1": {
+      "max_coordinate_radius": "2.4891581659858275088481605052947998046875000000000000000000000000000000000000000000000000000000e-5",
+      "entries_verified": 8100,
+      "determinant": 1
+    },
+    "-4": {
+      "max_coordinate_radius": "2.3729127207161582191474735736846923828125000000000000000000000000000000000000000000000000000000e-5",
+      "entries_verified": 8100,
+      "determinant": -1
+    },
+    "-9": {
+      "max_coordinate_radius": "0.00010898446907958714291453361511230468750000000000000000000000000000000000000000000000000000000000",
+      "entries_verified": 8100,
+      "determinant": 1
+    },
+    "9": {
+      "max_coordinate_radius": "2.3811227379155752714723348617553710937500000000000000000000000000000000000000000000000000000000e-5",
+      "entries_verified": 8100,
+      "determinant": 1
+    }
+  },
+  "member_sha256": {
+    "k3pi6/active_sup.json": "1c9109f6a809b03d5c1a0cb29c5208cbd79caea42b2fb452aadeddc9892d3924",
+    "k3pi6/line_regular_38.json": "6531d8859495caf0319b341b5b4dce8d4f75dcca157d1398d7928ed6b4d24b43",
+    "k3pi6/phi_L4.txt": "dc7546f573d25b0beb0951dfafad7503e237957b37bf907a8f01414243bae847",
+    "k3pi6/phi_c4.txt": "5d147a7dc62395a21cc2231af00e4e22dee6d9f50044cab1dcabd2bb7c7f736c",
+    "k3pi6/phi_L12.txt": "965f865afd8919ddcce62fe7d86c6dab3257ab8d83b9d06f2e600ade68046c27",
+    "k3pi6/phi_c12.txt": "33906f09deb08ee245766fec57eb59735ea0d7fd1880282da3b7374dac8f92cf",
+    "k3pi6/phi_L16.txt": "c869051e18df6d7d70add14e5d2af55418d0e3a2f4534d077787cc198c81cf1e",
+    "k3pi6/phi_circle.txt": "9ce71e30830bc87de67571c1f07479d9ac91e739313f7e4125195dac74bdd503",
+    "k3pi6/phi_L1.txt": "671ab6c98622162cf89f88e1130d1cfe158294be0efa7ae9c4860a03b8319dbf",
+    "k3pi6/phi_c1.txt": "04b8d3e8183d426afea81a6409ee20629a14f59bc8c06f85ae6ee7efd627860a",
+    "k3pi6/phi_L0.txt": "c1cb17b1ea138360411f3f1424ac3b4e6b8bbe3a15b0db3030d7794a95976083",
+    "k3pi6/phi_c0.txt": "304c33ee51b2835d495b3d724df27e397498cc677c74ba5d14770fa4a8f3d123",
+    "k3pi6/phi_Lm1.txt": "bf22264ade3b359d7828b89cc0f271b77ebbe56af86e9d5647efdb4227e8062a",
+    "k3pi6/phi_cm1.txt": "2fe5b3a3b1129d0f7de2a8f3935aa60d68e77fe4a10c55bed511e2866748c81a",
+    "k3pi6/phi_Lm4.txt": "675b2eb8880b772d670eeb975cf9179fa821b317f8267447eb15ed58cfffeab1",
+    "k3pi6/phi_cm4.txt": "27b4e1056b0834e8868cba0dec8a8952e864b338088e1f3c0e69c35da560a3f6",
+    "k3pi6/phi_Lm9.txt": "21c5504bc6511a700f4d601dc7b4e0ebb92643f7aedbeba0a374673a433f9a24",
+    "k3pi6/phi_cm9.txt": "c88188c834b1b5427323ecebb89eb2d3b0e5ff16139e9b14b27a8ffa00dd86c0",
+    "k3pi6/phi_L9.txt": "f7eca5aa1a1ec5decdfababebfaf75c8e85be4a2c026faa1efdce9f105b58de4",
+    "k3pi6/phi_c9.txt": "6fe10e23cf18a2f2b00097ad78422bb395a0c7b814ad49898199b1c3df0f9ede",
+    "k3pi6/V_a.txt": "1149bca2a1baab0ee37f1b7b21ceb6614ea59f674a87c32b32553bb990f36f26",
+    "k3pi6/integer_rep.json": "fb01fa29143d8271c08930e3fc76e5c71d0fe11dc61f6dbeaa7018a82d12f869",
+    "k3pi6/rank_certificate.json": "3b0b022ceae0edda8673e44cca779ebc0f01458750851644f2a5a5ce3d1e1f3c"
+  },
+  "minor_determinant": 95551488,
+  "hankel_smith_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    4,
+    4,
+    4,
+    72
+  ],
+  "exact_integral_representation": true
+}
