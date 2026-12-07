@@ -1,0 +1,1000 @@
+<g data-original-id="ytick_7" id="annular-svg-9-ytick_7">
+<g data-original-id="line2d_35" id="annular-svg-9-line2d_35">
+<path clip-path="url(#annular-svg-9-pdd5c22c3f0)" d="M 442.964687 214.67687 
+L 785.81851 214.67687 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_36" id="annular-svg-9-line2d_36">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="442.964687" xlink:href="#annular-svg-9-m115920491b" y="214.67687"></use>
+</g>
+</g>
+<g data-original-id="text_26" id="annular-svg-9-text_26">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 435.964687 218.476089)" x="435.964687" y="218.476089">0.10</text>
+</g>
+</g>
+<g data-original-id="ytick_8" id="annular-svg-9-ytick_8">
+<g data-original-id="line2d_37" id="annular-svg-9-line2d_37">
+<path clip-path="url(#annular-svg-9-pdd5c22c3f0)" d="M 442.964687 163.745897 
+L 785.81851 163.745897 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_38" id="annular-svg-9-line2d_38">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="442.964687" xlink:href="#annular-svg-9-m115920491b" y="163.745897"></use>
+</g>
+</g>
+<g data-original-id="text_27" id="annular-svg-9-text_27">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 435.964687 167.545116)" x="435.964687" y="167.545116">0.15</text>
+</g>
+</g>
+<g data-original-id="ytick_9" id="annular-svg-9-ytick_9">
+<g data-original-id="line2d_39" id="annular-svg-9-line2d_39">
+<path clip-path="url(#annular-svg-9-pdd5c22c3f0)" d="M 442.964687 112.814923 
+L 785.81851 112.814923 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_40" id="annular-svg-9-line2d_40">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="442.964687" xlink:href="#annular-svg-9-m115920491b" y="112.814923"></use>
+</g>
+</g>
+<g data-original-id="text_28" id="annular-svg-9-text_28">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 435.964687 116.614142)" x="435.964687" y="116.614142">0.20</text>
+</g>
+</g>
+<g data-original-id="ytick_10" id="annular-svg-9-ytick_10">
+<g data-original-id="line2d_41" id="annular-svg-9-line2d_41">
+<path clip-path="url(#annular-svg-9-pdd5c22c3f0)" d="M 442.964687 61.88395 
+L 785.81851 61.88395 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_42" id="annular-svg-9-line2d_42">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="442.964687" xlink:href="#annular-svg-9-m115920491b" y="61.88395"></use>
+</g>
+</g>
+<g data-original-id="text_29" id="annular-svg-9-text_29">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 435.964687 65.683169)" x="435.964687" y="65.683169">0.25</text>
+</g>
+</g>
+<g data-original-id="text_30" id="annular-svg-9-text_30">
+<!-- $S_1+2\log(\beta)S_0$ -->
+<g style="fill: #233e4b" transform="translate(407.599062 182.340078) rotate(-90)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="0" y="-0.34375">S</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="48.85791" y="-0.34375">β</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="59.141113" y="-0.34375">S</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #233e4b" x="6.347656" y="1.296875">1</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #233e4b" x="65.48877" y="1.296875">0</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="13.022949" y="-0.34375">+</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="23.350098" y="-0.34375">2</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="29.712402" y="-0.34375">l</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="32.490723" y="-0.34375">o</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="38.608887" y="-0.34375">g</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="44.956543" y="-0.34375">(</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="55.239746" y="-0.34375">)</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="line2d_43" id="annular-svg-9-line2d_43">
+<path clip-path="url(#annular-svg-9-pdd5c22c3f0)" d="M 442.971545 36.434117 
+L 446.399329 41.931985 
+L 449.827112 47.282171 
+L 453.254896 52.490017 
+L 456.68268 57.56062 
+L 460.110464 62.498841 
+L 463.538248 67.309321 
+L 466.966032 71.996494 
+L 470.393816 76.564597 
+L 473.8216 81.017679 
+L 477.249384 85.359616 
+L 480.677168 89.594116 
+L 484.104952 93.724727 
+L 487.532736 97.754851 
+L 490.96052 101.687746 
+L 494.388304 105.526536 
+L 497.816088 109.274216 
+L 501.243872 112.933661 
+L 504.671656 116.50763 
+L 508.09944 119.998772 
+L 511.527224 123.409631 
+L 514.955007 126.742653 
+L 518.382791 130.000189 
+L 521.810575 133.184499 
+L 525.238359 136.297758 
+L 528.666143 139.342057 
+L 532.093927 142.319413 
+L 535.521711 145.231764 
+L 538.949495 148.080979 
+L 542.377279 150.868858 
+L 545.805063 153.597137 
+L 549.232847 156.267489 
+L 552.660631 158.881529 
+L 556.088415 161.440812 
+L 559.516199 163.946842 
+L 562.943983 166.401068 
+L 566.371767 168.804893 
+L 569.799551 171.159667 
+L 573.227335 173.466698 
+L 576.655118 175.72725 
+L 580.082902 177.942542 
+L 583.510686 180.113755 
+L 586.93847 182.242032 
+L 590.366254 184.328475 
+L 593.794038 186.374154 
+L 597.221822 188.380103 
+L 600.649606 190.347324 
+L 604.07739 192.276784 
+L 607.505174 194.169425 
+L 610.932958 196.026155 
+L 614.360742 197.847855 
+L 617.788526 199.63538 
+L 621.21631 201.389559 
+L 624.644094 203.111193 
+L 628.071878 204.801061 
+L 631.499662 206.45992 
+L 634.927446 208.088501 
+L 638.35523 209.687516 
+L 641.783013 211.257655 
+L 645.210797 212.799588 
+L 648.638581 214.313966 
+L 652.066365 215.801419 
+L 655.494149 217.262563 
+L 658.921933 218.697994 
+L 662.349717 220.108289 
+L 665.777501 221.494014 
+L 669.205285 222.855714 
+L 672.633069 224.193922 
+L 676.060853 225.509156 
+L 679.488637 226.801918 
+L 682.916421 228.072698 
+L 686.344205 229.321973 
+L 689.771989 230.550204 
+L 693.199773 231.757844 
+L 696.627557 232.945331 
+L 700.055341 234.113092 
+L 703.483125 235.261544 
+L 706.910908 236.391091 
+L 710.338692 237.502127 
+L 713.766476 238.595038 
+L 717.19426 239.670197 
+L 720.622044 240.727969 
+L 724.049828 241.76871 
+L 727.477612 242.792765 
+L 730.905396 243.800474 
+L 734.33318 244.792164 
+L 737.760964 245.768157 
+L 741.188748 246.728766 
+L 744.616532 247.674297 
+L 748.044316 248.605046 
+L 751.4721 249.521305 
+L 754.899884 250.423357 
+L 758.327668 251.311478 
+L 761.755452 252.18594 
+L 765.183236 253.047004 
+L 768.61102 253.894928 
+L 772.038803 254.729964 
+L 775.466587 255.552356 
+L 778.894371 256.362345 
+L 782.322155 257.160163 
+L 785.749939 257.946039 
+" style="fill: none; stroke: #8c9da6; stroke-width: 1.9; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_44" id="annular-svg-9-line2d_44">
+<path clip-path="url(#annular-svg-9-pdd5c22c3f0)" d="M 442.971545 36.434117 
+L 446.399329 41.931895 
+L 449.827112 47.281817 
+L 453.254896 52.489236 
+L 456.68268 57.559254 
+L 460.110464 62.496742 
+L 463.538248 67.30635 
+L 466.966032 71.992517 
+L 470.393816 76.559488 
+L 473.8216 81.011319 
+L 477.249384 85.351892 
+L 480.677168 89.58492 
+L 484.104952 93.713961 
+L 487.532736 97.742418 
+L 490.96052 101.673557 
+L 494.388304 105.510506 
+L 497.816088 109.256266 
+L 501.243872 112.913717 
+L 504.671656 116.485621 
+L 508.09944 119.974632 
+L 511.527224 123.383299 
+L 514.955007 126.714072 
+L 518.382791 129.969304 
+L 521.810575 133.151261 
+L 525.238359 136.262119 
+L 528.666143 139.303976 
+L 532.093927 142.278848 
+L 535.521711 145.188679 
+L 538.949495 148.03534 
+L 542.377279 150.820634 
+L 545.805063 153.5463 
+L 549.232847 156.214013 
+L 552.660631 158.825389 
+L 556.088415 161.381988 
+L 559.516199 163.885316 
+L 562.943983 166.336823 
+L 566.371767 168.737913 
+L 569.799551 171.089941 
+L 573.227335 173.394216 
+L 576.655118 175.652001 
+L 580.082902 177.864521 
+L 583.510686 180.032955 
+L 586.93847 182.158449 
+L 590.366254 184.242107 
+L 593.794038 186.285001 
+L 597.221822 188.288164 
+L 600.649606 190.2526 
+L 604.07739 192.17928 
+L 607.505174 194.069143 
+L 610.932958 195.923101 
+L 614.360742 197.742036 
+L 617.788526 199.526803 
+L 621.21631 201.278231 
+L 624.644094 202.997124 
+L 628.071878 204.684262 
+L 631.499662 206.340401 
+L 634.927446 207.966274 
+L 638.35523 209.562593 
+L 641.783013 211.130049 
+L 645.210797 212.669313 
+L 648.638581 214.181036 
+L 652.066365 215.665851 
+L 655.494149 217.124371 
+L 658.921933 218.557194 
+L 662.349717 219.964899 
+L 665.777501 221.34805 
+L 669.205285 222.707195 
+L 672.633069 224.042865 
+L 676.060853 225.35558 
+L 679.488637 226.645841 
+L 682.916421 227.91414 
+L 686.344205 229.160953 
+L 689.771989 230.386743 
+L 693.199773 231.591961 
+L 696.627557 232.777047 
+L 700.055341 233.942428 
+L 703.483125 235.08852 
+L 706.910908 236.215728 
+L 710.338692 237.324447 
+L 713.766476 238.415062 
+L 717.19426 239.487947 
+L 720.622044 240.543467 
+L 724.049828 241.581977 
+L 727.477612 242.603825 
+L 730.905396 243.609347 
+L 734.33318 244.598873 
+L 737.760964 245.572725 
+L 741.188748 246.531215 
+L 744.616532 247.474648 
+L 748.044316 248.403324 
+L 751.4721 249.317531 
+L 754.899884 250.217554 
+L 758.327668 251.103669 
+L 761.755452 251.976146 
+L 765.183236 252.835249 
+L 768.61102 253.681235 
+L 772.038803 254.514354 
+L 775.466587 255.334853 
+L 778.894371 256.142971 
+L 782.322155 256.93894 
+L 785.749939 257.72299 
+" style="fill: none; stroke: #006b72; stroke-width: 1.9; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_45" id="annular-svg-9-line2d_45">
+<path clip-path="url(#annular-svg-9-pdd5c22c3f0)" d="M 442.971545 36.434117 
+L 446.399329 41.931625 
+L 449.827112 47.280757 
+L 453.254896 52.486891 
+L 456.68268 57.555156 
+L 460.110464 62.490447 
+L 463.538248 67.297436 
+L 466.966032 71.980585 
+L 470.393816 76.544159 
+L 473.8216 80.992235 
+L 477.249384 85.328715 
+L 480.677168 89.557329 
+L 484.104952 93.681653 
+L 487.532736 97.705109 
+L 490.96052 101.630976 
+L 494.388304 105.4624 
+L 497.816088 109.202395 
+L 501.243872 112.853856 
+L 504.671656 116.41956 
+L 508.09944 119.902172 
+L 511.527224 123.304255 
+L 514.955007 126.628269 
+L 518.382791 129.87658 
+L 521.810575 133.051465 
+L 525.238359 136.15511 
+L 528.666143 139.189622 
+L 532.093927 142.157029 
+L 535.521711 145.059281 
+L 538.949495 147.89826 
+L 542.377279 150.675778 
+L 545.805063 153.393579 
+L 549.232847 156.053349 
+L 552.660631 158.65671 
+L 556.088415 161.205229 
+L 559.516199 163.700417 
+L 562.943983 166.143733 
+L 566.371767 168.536587 
+L 569.799551 170.880338 
+L 573.227335 173.176301 
+L 576.655118 175.425746 
+L 580.082902 177.629901 
+L 583.510686 179.789953 
+L 586.93847 181.907049 
+L 590.366254 183.9823 
+L 593.794038 186.016779 
+L 597.221822 188.011528 
+L 600.649606 189.967551 
+L 604.07739 191.885824 
+L 607.505174 193.76729 
+L 610.932958 195.612863 
+L 614.360742 197.423429 
+L 617.788526 199.199847 
+L 621.21631 200.942947 
+L 624.644094 202.653537 
+L 628.071878 204.332399 
+L 631.499662 205.980291 
+L 634.927446 207.59795 
+L 638.35523 209.186089 
+L 641.783013 210.745402 
+L 645.210797 212.276561 
+L 648.638581 213.780219 
+L 652.066365 215.257012 
+L 655.494149 216.707553 
+L 658.921933 218.132443 
+L 662.349717 219.532262 
+L 665.777501 220.907576 
+L 669.205285 222.258933 
+L 672.633069 223.586867 
+L 676.060853 224.891898 
+L 679.488637 226.174529 
+L 682.916421 227.435252 
+L 686.344205 228.674545 
+L 689.771989 229.892871 
+L 693.199773 231.090682 
+L 696.627557 232.26842 
+L 700.055341 233.426511 
+L 703.483125 234.565374 
+L 706.910908 235.685413 
+L 710.338692 236.787024 
+L 713.766476 237.870591 
+L 717.19426 238.936491 
+L 720.622044 239.985088 
+L 724.049828 241.016739 
+L 727.477612 242.03179 
+L 730.905396 243.030579 
+L 734.33318 244.013436 
+L 737.760964 244.980683 
+L 741.188748 245.932632 
+L 744.616532 246.869589 
+L 748.044316 247.791853 
+L 751.4721 248.699713 
+L 754.899884 249.593455 
+L 758.327668 250.473353 
+L 761.755452 251.339679 
+L 765.183236 252.192695 
+L 768.61102 253.03266 
+L 772.038803 253.859823 
+L 775.466587 254.674431 
+L 778.894371 255.476722 
+L 782.322155 256.26693 
+L 785.749939 257.045284 
+" style="fill: none; stroke: #bb6538; stroke-width: 1.9; stroke-linecap: square"></path>
+</g>
+<g data-original-id="patch_6" id="annular-svg-9-patch_6">
+<path d="M 442.964687 269.021635 
+L 442.964687 25.358521 
+" style="fill: none; stroke: #bdcacf; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g data-original-id="patch_7" id="annular-svg-9-patch_7">
+<path d="M 442.964687 269.021635 
+L 785.81851 269.021635 
+" style="fill: none; stroke: #bdcacf; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g data-original-id="text_31" id="annular-svg-9-text_31">
+<text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b47" transform="rotate(-0 442.964687 11.358521)" x="442.964687" y="11.358521">First coefficient with threshold log removed</text>
+</g>
+<g data-original-id="line2d_46" id="annular-svg-9-line2d_46">
+<g clip-path="url(#annular-svg-9-pdd5c22c3f0)">
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.4" x="477.25007" xlink:href="#annular-svg-9-mb4e2fcf1de" y="85.352749"></use>
+</g>
+</g>
+<g data-original-id="line2d_47" id="annular-svg-9-line2d_47">
+<g clip-path="url(#annular-svg-9-pdd5c22c3f0)">
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.4" x="597.248908" xlink:href="#annular-svg-9-mb4e2fcf1de" y="188.303837"></use>
+</g>
+</g>
+<g data-original-id="line2d_48" id="annular-svg-9-line2d_48">
+<g clip-path="url(#annular-svg-9-pdd5c22c3f0)">
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.4" x="750.93163" xlink:href="#annular-svg-9-mb4e2fcf1de" y="249.174334"></use>
+</g>
+</g>
+<g data-original-id="line2d_49" id="annular-svg-9-line2d_49">
+<g clip-path="url(#annular-svg-9-pdd5c22c3f0)">
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.4" x="511.535452" xlink:href="#annular-svg-9-mb4e2fcf1de" y="123.391387"></use>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clippath data-original-id="pf3f05f5cc0" id="annular-svg-9-pf3f05f5cc0">
+<rect height="243.663114" width="342.853822" x="45.94399" y="25.358521"></rect>
+</clippath>
+<clippath data-original-id="pdd5c22c3f0" id="annular-svg-9-pdd5c22c3f0">
+<rect height="243.663114" width="342.853822" x="442.964687" y="25.358521"></rect>
+</clippath>
+</defs>
+</svg>
+<figcaption><strong class="publication-figure-number">Figure 11. </strong><strong>A finite physical interval.</strong> The ordinary spectral coefficient and the first coefficient after removing its known threshold logarithm, at three scattering angles. Curves are numerical evaluations; marked values have independent rational enclosures. </figcaption></figure>
+<h3>Certificates that do not depend on numerical quadrature</h3>
+<p>Expand the positive box around <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mi>M</mi><mo>/</mo><mn>4</mn></mrow></math>. Its uniform ratio is at most <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>/</mo><mn>7</mn></mrow></math>. Exact simplex moments and rotationally invariant sphere moments give rational partial sums. Explicit geometric tails, their regulator derivatives, and outward bounds for logarithms enclose both coefficients. The angular derivative is bounded independently in total variation. The accompanying data record the rational interval endpoints and every tail contribution.</p>
+<p>For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>β</mi><mo>=</mo><mn>3</mn><mo>/</mo><mn>5</mn></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mo>=</mo><mn>1</mn><mo>/</mo><mn>3</mn></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>κ</mi><mo>=</mo><mn>1</mn></mrow></math>, the finite-energy result is</p>
+<div class="equation" id="eq-244"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0.104061436989592998798710752406</mn><mo>&lt;</mo><msub><mi>S</mi><mn>0</mn></msub><mo>&lt;</mo><mn>0.104061436989592998798710752529</mn><mo>,</mo></mrow></math></div><a aria-label="Equation 37.7" class="eq-number" href="#eq-244">(37.7)</a></div>
+<div class="equation" id="eq-245"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0.232205454286657539048805178875</mn><mo>&lt;</mo><msub><mi>S</mi><mn>1</mn></msub><mo>&lt;</mo><mn>0.232205454286657539048805180241</mn><mo>.</mo></mrow></math></div><a aria-label="Equation 37.8" class="eq-number" href="#eq-245">(37.8)</a></div>
+<p>The same procedure covers rational <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>/</mo><mi>M</mi></mrow></math>, even when <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>β</mi></mrow></math> is irrational. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>M</mi><mo>,</mo><msup><mi>μ</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>5</mn><mo>,</mo><mo>−</mo><mn>5</mn><mo>/</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></math>, it encloses</p>
+<div class="equation" id="eq-246"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>Im</mo><msub><mi>I</mi><mn>0</mn></msub><mo>≈</mo><mo>−</mo><mn>0.0939005995266768031</mn><mo>,</mo></mrow></math></div><a aria-label="Equation 37.9" class="eq-number" href="#eq-246">(37.9)</a></div>
+<div class="equation" id="eq-247"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>Im</mo><msub><mi>I</mi><mn>1</mn></msub><mo>≈</mo><mo>−</mo><mn>0.284329519432176610</mn><mo>.</mo></mrow></math></div><a aria-label="Equation 37.10" class="eq-number" href="#eq-247">(37.10)</a></div>
+<p>The full outward intervals, including the bounds for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi></mrow></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><mn>1</mn><mo>/</mo><mn>5</mn></mrow></msqrt></mrow></math>, are in the certificate. The decimal displays here are readouts of those enclosures. No completeness claim is made above the three-particle threshold.</p>
+<nav aria-label="Section 37 navigation" class="section-navigation"><a href="#part-physical">Part III</a><a data-contents-return="part-physical" href="#publication-contents">Contents</a></nav></section><section id="all-energy-spectral"><h2>38. The complete physical discontinuity at every finite energy</h2>
+<p>The finite-band cut formula of §37 extends to all finite energies. Put <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>M</mi><mo>=</mo><msup><mi>m</mi><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>S</mi><mo>=</mo><mi>s</mi><mo>/</mo><mi>M</mi></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>t</mi><mo>/</mo><mi>s</mi></mrow></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>κ</mi><mo>=</mo><msup><mi>μ</mi><mn>2</mn></msup><mo>/</mo><mi>M</mi></mrow></math>. Retain the loop normalization and upper-minus-lower discontinuity convention of §24. For every finite <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>&gt;</mo><mn>4</mn><mi>M</mi></mrow></math> and every physical angle <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mi>s</mi><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>0</mn></mrow></math>,</p>
+<div class="theorem" data-statement-kind="theorem" data-statement-number="38.1" data-statement-title="Complete physical cut decomposition" id="all-energy-cut-theorem"><p class="label"><a aria-label="Permalink to Theorem 38.1" class="statement-reference" href="#all-energy-cut-theorem">Theorem 38.1</a> · Complete physical cut decomposition</p>
+<div class="equation" id="eq-280"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mo>Disc</mo><mi>s</mi></msub><mi>I</mi><mo>=</mo><msub><mo>Disc</mo><mrow><mn>13</mn></mrow></msub><mi>I</mi><mo>+</mo><msub><mn mathvariant="bold">1</mn><mrow><mi>s</mi><mo>&gt;</mo><mn>9</mn><mi>M</mi></mrow></msub><mo fence="true" maxsize="1.2em" minsize="1.2em" stretchy="true">(</mo><msub><mo>Disc</mo><mrow><mn>157</mn></mrow></msub><mi>I</mi><mo>+</mo><msub><mo>Disc</mo><mrow><mn>346</mn></mrow></msub><mi>I</mi><mo fence="true" maxsize="1.2em" minsize="1.2em" stretchy="true">)</mo><mo>.</mo></mrow></math></div><a aria-label="Equation 38.1" class="eq-number" href="#eq-280">(38.1)</a></div>
+<p>The two three-particle contributions are equal before expansion in the regulator. Their signs and normalization are derived from the original causal integral.</p></div>
+<h3>Why the sum is complete</h3>
+<p>The exhaustive vertex-partition enumeration gives four candidate cut sets: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">{</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo stretchy="false">}</mo></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">{</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>7</mn><mo stretchy="false">}</mo></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">{</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>6</mn><mo stretchy="false">}</mo></mrow></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">{</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>7</mn><mo stretchy="false">}</mo></mrow></math>. The last never has positive-energy support: at a massless outgoing vertex, two future massive vectors cannot sum to a null vector. The remaining external partitions carry spacelike, null or zero momentum. For cut <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>13</mn></mrow></math>, the residual box invariants <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>X</mi><mo>=</mo><mi>M</mi><mo>+</mo><mn>2</mn><mi>x</mi></mrow></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Z</mi><mo>=</mo><mi>M</mi><mo>−</mo><mi>s</mi><mo>−</mo><mn>2</mn><mi>x</mi></mrow></math> remain strictly negative at every finite energy. Consequently <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>F</mi><mi>◻</mi></msub><mo>≥</mo><mn>3</mn><mi>M</mi><mo>/</mo><mn>4</mn></mrow></math>, and the remaining tree denominator stays away from zero. The finite-band upper bound used for rational series tails is unnecessary for this positivity argument.</p>
+<p>For cut <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>157</mn></mrow></math>, write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><msub><mi>p</mi><mn>2</mn></msub></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>r</mi><mn>3</mn></msub><mo>=</mo><mo>−</mo><msub><mi>p</mi><mn>3</mn></msub></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>r</mi><mn>4</mn></msub><mo>=</mo><mo>−</mo><msub><mi>p</mi><mn>4</mn></msub></mrow></math>, and choose future on-shell momenta</p>
+<div class="equation" id="eq-281"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>k</mi><mn>1</mn></msub><mo>=</mo><msub><mi>ℓ</mi><mn>1</mn></msub><mo>,</mo><mspace width="1em"></mspace><msub><mi>k</mi><mn>2</mn></msub><mo>=</mo><msub><mi>ℓ</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>3</mn></msub><mo>,</mo><mspace width="1em"></mspace><msub><mi>k</mi><mn>3</mn></msub><mo>=</mo><mi>P</mi><mo>+</mo><msub><mi>p</mi><mn>3</mn></msub><mo>−</mo><msub><mi>ℓ</mi><mn>1</mn></msub><mo>−</mo><msub><mi>ℓ</mi><mn>2</mn></msub><mo>,</mo><mspace width="1em"></mspace><msub><mi>k</mi><mn>1</mn></msub><mo>+</mo><msub><mi>k</mi><mn>2</mn></msub><mo>+</mo><msub><mi>k</mi><mn>3</mn></msub><mo>=</mo><mi>P</mi><mo>.</mo></mrow></math></div><a aria-label="Equation 38.2" class="eq-number" href="#eq-281">(38.2)</a></div>
+<p>The four residual factors are</p>
+<div class="equation" id="eq-282"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>D</mi><mn>2</mn></msub><mo>=</mo><mo>−</mo><mn>2</mn><msub><mi>p</mi><mn>1</mn></msub><mi>·</mi><msub><mi>k</mi><mn>1</mn></msub><mo>&lt;</mo><mn>0</mn><mo>,</mo><mspace width="1em"></mspace><msub><mi>D</mi><mn>3</mn></msub><mo>=</mo><mo stretchy="false">(</mo><msub><mi>k</mi><mn>2</mn></msub><mo>+</mo><msub><mi>k</mi><mn>3</mn></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo>−</mo><mi>M</mi><mo>≥</mo><mn>3</mn><mi>M</mi><mo>,</mo></mrow></math></div><a aria-label="Equation 38.3" class="eq-number" href="#eq-282">(38.3)</a></div>
+<div class="equation" id="eq-283"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>D</mi><mn>4</mn></msub><mo>=</mo><mo>−</mo><mn>2</mn><msub><mi>r</mi><mn>3</mn></msub><mi>·</mi><msub><mi>k</mi><mn>2</mn></msub><mo>&lt;</mo><mn>0</mn><mo>,</mo><mspace width="2em"></mspace><msub><mi>D</mi><mn>6</mn></msub><mo>=</mo><mo>−</mo><mn>2</mn><msub><mi>r</mi><mn>4</mn></msub><mi>·</mi><msub><mi>k</mi><mn>3</mn></msub><mo>&lt;</mo><mn>0</mn><mo>.</mo></mrow></math></div><a aria-label="Equation 38.4" class="eq-number" href="#eq-283">(38.4)</a></div>
+<p>A nonzero future null vector has positive inner product with every future massive vector. Compactness of phase space at fixed finite energy therefore excludes every residual pinch. Cut <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>346</mn></mrow></math> obeys the same argument. Together with the exact enumeration, these bounds establish completeness throughout the declared real physical region. They do not classify every Landau divisor in the complexified parameter space. The distinction between cuts and successive analytic continuations remains essential. <a class="cite" href="#r46">[46]</a> <a class="cite" href="#r47">[47]</a></p>
+<h3>A positive three-variable kernel through first regulator order</h3>
+<p>For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>S</mi><mo>&gt;</mo><mn>9</mn></mrow></math>, use <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>w</mi><mo>=</mo><mo stretchy="false">(</mo><msub><mi>k</mi><mn>2</mn></msub><mo>+</mo><msub><mi>k</mi><mn>3</mn></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo>/</mo><mi>M</mi></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>v</mi><mo>∈</mo><mo stretchy="false">[</mo><mo>−</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy="false">]</mo></mrow></math>, and a Feynman parameter <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>u</mi><mo>∈</mo><mo stretchy="false">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false">]</mo></mrow></math>. Define</p>
+<div class="equation" id="eq-284"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>E</mi><mo>=</mo><msqrt><mi>S</mi></msqrt><mo>,</mo><mspace width="1em"></mspace><msub><mi>w</mi><mi>±</mi></msub><mo>=</mo><mo stretchy="false">(</mo><mi>E</mi><mi>±</mi><mn>1</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo>,</mo><mspace width="1em"></mspace><mi>λ</mi><mo>=</mo><mo stretchy="false">(</mo><msub><mi>w</mi><mo>−</mo></msub><mo>−</mo><mi>w</mi><mo stretchy="false">)</mo><mo stretchy="false">(</mo><msub><mi>w</mi><mo>+</mo></msub><mo>−</mo><mi>w</mi><mo stretchy="false">)</mo><mo>,</mo><mspace width="1em"></mspace><mi>k</mi><mo>=</mo><mfrac><mrow><msqrt><mi>λ</mi></msqrt></mrow><mrow><mn>2</mn><mi>E</mi></mrow></mfrac><mo>,</mo></mrow></math></div><a aria-label="Equation 38.5" class="eq-number" href="#eq-284">(38.5)</a></div>
+<div class="equation" id="eq-285"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>E</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mi>S</mi><mo>+</mo><mn>1</mn><mo>−</mo><mi>w</mi></mrow><mrow><mn>2</mn><mi>E</mi></mrow></mfrac><mo>,</mo><mspace width="1em"></mspace><msub><mi>E</mi><mi>Q</mi></msub><mo>=</mo><mfrac><mrow><mi>S</mi><mo>−</mo><mn>1</mn><mo>+</mo><mi>w</mi></mrow><mrow><mn>2</mn><mi>E</mi></mrow></mfrac><mo>,</mo><mspace width="1em"></mspace><msubsup><mi>β</mi><mi>w</mi><mn>2</mn></msubsup><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mn>4</mn><mi>w</mi></mfrac><mo>,</mo><mspace width="1em"></mspace><mn>4</mn><mo>≤</mo><mi>w</mi><mo>≤</mo><msub><mi>w</mi><mo>−</mo></msub><mo>.</mo></mrow></math></div><a aria-label="Equation 38.6" class="eq-number" href="#eq-285">(38.6)</a></div>
+<p>The required positive quantities and angular logarithms are</p>
+<div class="equation" id="eq-286"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><msub><mi>E</mi><mn>1</mn></msub><mo>−</mo><mi>k</mi><mi>c</mi><mi>v</mi><mo>,</mo><mspace width="1em"></mspace><msubsup><mi>d</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><mo stretchy="false">(</mo><mi>k</mi><mi>v</mi><mo>−</mo><msub><mi>E</mi><mn>1</mn></msub><mi>c</mi><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>−</mo><msup><mi>c</mi><mn>2</mn></msup><mo>,</mo><mspace width="1em"></mspace><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn><mi>log</mi><mfrac><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><msub><mi>d</mi><mn>1</mn></msub></mrow><mrow><mn>2</mn><msub><mi>d</mi><mn>1</mn></msub></mrow></mfrac><mo>,</mo></mrow></math></div><a aria-label="Equation 38.7" class="eq-number" href="#eq-286">(38.7)</a></div>
+<div class="equation" id="eq-287"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mfrac><mrow><mi>E</mi></mrow><mrow><mn>2</mn><msqrt><mi>w</mi></msqrt></mrow></mfrac><mo stretchy="false">[</mo><msub><mi>E</mi><mi>Q</mi></msub><mo>+</mo><mo stretchy="false">(</mo><mn>2</mn><mi>u</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mi>k</mi><mi>v</mi><mo stretchy="false">]</mo><mo>,</mo></mrow></math></div><a aria-label="Equation 38.8" class="eq-number" href="#eq-287">(38.8)</a></div>
+<div class="equation" id="eq-288"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>K</mi><mo>=</mo><mfrac><mi>S</mi><mi>w</mi></mfrac><mo stretchy="false">[</mo><msub><mi>E</mi><mi>Q</mi></msub><mo>+</mo><mo stretchy="false">(</mo><mn>2</mn><mi>u</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mi>k</mi><mi>v</mi><msup><mo stretchy="false">]</mo><mn>2</mn></msup><mo>+</mo><mi>S</mi><msubsup><mi>β</mi><mi>w</mi><mn>2</mn></msubsup><mi>u</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>u</mi><mo stretchy="false">)</mo><msup><mi>k</mi><mn>2</mn></msup><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mo>,</mo></mrow></math></div><a aria-label="Equation 38.9" class="eq-number" href="#eq-288">(38.9)</a></div>
+<div class="equation" id="eq-289"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>K</mi></mrow><mrow><mi>w</mi><msup><mi>a</mi><mn>2</mn></msup></mrow></mfrac><mo>,</mo><mspace width="2em"></mspace><msub><mi>j</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mrow><mo>atanh</mo><mi>h</mi></mrow><mrow><mi>h</mi></mrow></mfrac><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>.</mo></mrow></math></div><a aria-label="Equation 38.10" class="eq-number" href="#eq-289">(38.10)</a></div>
+<p>Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>K</mi><mo>&gt;</mo><mn>0</mn></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>≤</mo><msup><mi>h</mi><mn>2</mn></msup><mo>&lt;</mo><mn>1</mn></mrow></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>j</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow></math> at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mn>0</mn></mrow></math>. Set</p>
+<div class="equation" id="eq-290"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>W</mi><mo>=</mo><mfrac><mrow><msqrt><mi>λ</mi></msqrt><mspace width="0.167em"></mspace><msub><mi>β</mi><mi>w</mi></msub></mrow><mrow><msup><mi>S</mi><mrow><mn>3</mn><mo>/</mo><mn>2</mn></mrow></msup><mo stretchy="false">(</mo><mi>w</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><msub><mi>d</mi><mn>1</mn></msub><mi>K</mi></mrow></mfrac><mo>,</mo></mrow></math></div><a aria-label="Equation 38.11" class="eq-number" href="#eq-290">(38.11)</a></div>
+<div class="equation" id="eq-291"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi><mo>=</mo><mn>2</mn><mo>+</mo><mi>log</mi><mn>4</mn><mo>+</mo><mn>2</mn><mi>log</mi><mi>κ</mi><mo>+</mo><mi>log</mi><mi>S</mi><mo>−</mo><mi>log</mi><mi>λ</mi><mo>−</mo><mi>log</mi><mo stretchy="false">(</mo><mi>w</mi><mo>−</mo><mn>4</mn><mo stretchy="false">)</mo><mo>−</mo><mi>log</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mo>+</mo><msub><mi>h</mi><mn>1</mn></msub><mo>+</mo><msub><mi>j</mi><mn>2</mn></msub><mo>.</mo></mrow></math></div><a aria-label="Equation 38.12" class="eq-number" href="#eq-291">(38.12)</a></div>
+<p>The complete additional contribution is</p>
+<div class="equation" id="eq-292"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><menclose notation="box"><mrow><msub><mo>Disc</mo><mrow><mn>157</mn></mrow></msub><mi>I</mi><mo>+</mo><msub><mo>Disc</mo><mrow><mn>346</mn></mrow></msub><mi>I</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi><mi>i</mi></mrow><mrow><msup><mi>M</mi><mn>3</mn></msup></mrow></mfrac><msubsup><mo>∫</mo><mn>4</mn><mrow><msub><mi>w</mi><mo>−</mo></msub></mrow></msubsup><mspace width="negativethinmathspace"></mspace><mi>d</mi><mi>w</mi><msubsup><mo>∫</mo><mrow><mo>−</mo><mn>1</mn></mrow><mn>1</mn></msubsup><mspace width="negativethinmathspace"></mspace><mi>d</mi><mi>v</mi><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mspace width="negativethinmathspace"></mspace><mi>d</mi><mi>u</mi><mspace width="0.167em"></mspace><mi>W</mi><mspace width="0.167em"></mspace><mo stretchy="false">[</mo><mn>1</mn><mo>+</mo><mi>ϵ</mi><mi>L</mi><mo>+</mo><mi>O</mi><mo stretchy="false">(</mo><msup><mi>ϵ</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mo>.</mo></mrow></menclose></mrow></math></div><a aria-label="Equation 38.13" class="eq-number" href="#eq-292">(38.13)</a></div>
+<p>The finite-regulator derivation uses two distinct angular hypergeometric functions, with denominator parameters <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>−</mo><mi>ϵ</mi></mrow></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>/</mo><mn>2</mn><mo>−</mo><mi>ϵ</mi></mrow></math>, as required by the respective angular dimensions. The prefactor of a single cut is</p>
+<div class="equation" id="eq-293"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>N</mi><mi>ϵ</mi></msub><mo>=</mo><mfrac><mrow><msup><mn>2</mn><mrow><mo>−</mo><mn>1</mn><mo>+</mo><mn>4</mn><mi>ϵ</mi></mrow></msup><msup><mi>π</mi><mrow><mn>3</mn><mo>/</mo><mn>2</mn></mrow></msup><msup><mi>e</mi><mrow><mn>2</mn><msub><mi>γ</mi><mi>E</mi></msub><mi>ϵ</mi></mrow></msup><msup><mi>κ</mi><mrow><mn>2</mn><mi>ϵ</mi></mrow></msup></mrow><mrow><mi>Γ</mi><mo stretchy="false">(</mo><mn>3</mn><mo>/</mo><mn>2</mn><mo>−</mo><mi>ϵ</mi><mo stretchy="false">)</mo><mi>Γ</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>ϵ</mi><mo stretchy="false">)</mo></mrow></mfrac><mo>.</mo></mrow></math></div><a aria-label="Equation 38.14" class="eq-number" href="#eq-293">(38.14)</a></div>
+<p>The raw three-body phase-space recursion, an independent massless sunset normalization, and a nonrelativistic threshold calculation all reproduce this normalization. The two labelled cuts are equal under <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mi>c</mi><mo>,</mo><mi>v</mi><mo>,</mo><mi>u</mi><mo stretchy="false">)</mo><mo>↦</mo><mo stretchy="false">(</mo><mo>−</mo><mi>c</mi><mo>,</mo><mo>−</mo><mi>v</mi><mo>,</mo><mn>1</mn><mo>−</mo><mi>u</mi><mo stretchy="false">)</mo></mrow></math>. This explains the factor two without inserting an identical-particle symmetry factor into the fixed graph. The underlying phase-space framework is classical. <a class="cite" href="#r43">[43]</a></p>
+<h3>The three-particle threshold and its regulator logarithm</h3>
+<p>For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>δ</mi><mo>=</mo><mo stretchy="false">(</mo><mi>s</mi><mo>−</mo><mn>9</mn><mi>M</mi><mo stretchy="false">)</mo><mo>/</mo><mi>M</mi><mo>↓</mo><mn>0</mn></mrow></math>, write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>Δ</mi><mi>j</mi></msub><mo>=</mo><msub><mo>Disc</mo><mrow><mn>157</mn></mrow></msub><msub><mi>I</mi><mi>j</mi></msub><mo>+</mo><msub><mo>Disc</mo><mrow><mn>346</mn></mrow></msub><msub><mi>I</mi><mi>j</mi></msub></mrow></math>. The leading onset is independent of scattering angle:</p>
+<div class="equation" id="eq-294"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>Δ</mi><mn>0</mn></msub><mo>=</mo><mfrac><mrow><mn>2</mn><msup><mi>π</mi><mn>2</mn></msup><mi>i</mi></mrow><mrow><msup><mn>3</mn><mrow><mn>15</mn><mo>/</mo><mn>2</mn></mrow></msup><msup><mi>M</mi><mn>3</mn></msup></mrow></mfrac><msup><mi>δ</mi><mn>2</mn></msup><mo>+</mo><mi>O</mi><mo stretchy="false">(</mo><msup><mi>δ</mi><mn>3</mn></msup><mo stretchy="false">)</mo><mo>,</mo></mrow></math></div><a aria-label="Equation 38.15" class="eq-number" href="#eq-294">(38.15)</a></div>
+<div class="equation" id="eq-295"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>Δ</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>2</mn><msup><mi>π</mi><mn>2</mn></msup><mi>i</mi></mrow><mrow><msup><mn>3</mn><mrow><mn>15</mn><mo>/</mo><mn>2</mn></mrow></msup><msup><mi>M</mi><mn>3</mn></msup></mrow></mfrac><msup><mi>δ</mi><mn>2</mn></msup><mo fence="true" maxsize="1.2em" minsize="1.2em" stretchy="true">(</mo><mn>3</mn><mo>+</mo><mn>3</mn><mi>log</mi><mn>3</mn><mo>+</mo><mn>2</mn><mi>log</mi><mi>κ</mi><mo>−</mo><mn>2</mn><mi>log</mi><mi>δ</mi><mo fence="true" maxsize="1.2em" minsize="1.2em" stretchy="true">)</mo><mo>+</mo><mi>O</mi><mo fence="true" maxsize="1.2em" minsize="1.2em" stretchy="true">(</mo><msup><mi>δ</mi><mn>3</mn></msup><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mo stretchy="false">|</mo><mi>log</mi><mi>δ</mi><mo stretchy="false">|</mo><mo stretchy="false">)</mo><mo fence="true" maxsize="1.2em" minsize="1.2em" stretchy="true">)</mo><mo>.</mo></mrow></math></div><a aria-label="Equation 38.16" class="eq-number" href="#eq-295">(38.16)</a></div>
+<p>The leading finite-regulator coefficient is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mi>i</mi><msup><mi>π</mi><mn>2</mn></msup><msup><mi>e</mi><mrow><mn>2</mn><msub><mi>γ</mi><mi>E</mi></msub><mi>ϵ</mi></mrow></msup><msup><mi>κ</mi><mrow><mn>2</mn><mi>ϵ</mi></mrow></msup><msup><mi>δ</mi><mrow><mn>2</mn><mo>−</mo><mn>2</mn><mi>ϵ</mi></mrow></msup><mo>/</mo><mo stretchy="false">[</mo><msup><mn>3</mn><mrow><mn>15</mn><mo>/</mo><mn>2</mn><mo>−</mo><mn>3</mn><mi>ϵ</mi></mrow></msup><mi>Γ</mi><mo stretchy="false">(</mo><mn>3</mn><mo>−</mo><mn>2</mn><mi>ϵ</mi><mo stretchy="false">)</mo><msup><mi>M</mi><mn>3</mn></msup><mo stretchy="false">]</mo></mrow></math>. The logarithm follows from the actual dimensional phase-space exponent, with the retained cut convention.</p>
+<figure data-publication-number="12" id="all-energy-figure"><svg aria-label="Complete imaginary coefficients from threshold to s over M equals twenty, resolving the two-particle and new three-particle cuts, with independent uncut transport at twelve." height="309.6pt" role="img" version="1.1" viewbox="0 0 806.4 309.6" width="806.4pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<metadata>
+<rdf:rdf xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<cc:work>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
+<dc:format>image/svg+xml</dc:format>
+<dc:creator>
+<cc:agent>
+<dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+</cc:agent>
+</dc:creator>
+</cc:work>
+</rdf:rdf>
+</metadata>
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g data-original-id="figure_1" id="annular-svg-11-figure_1">
+<g data-original-id="patch_1" id="annular-svg-11-patch_1">
+<path d="M 0 309.6 
+L 806.4 309.6 
+L 806.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"></path>
+</g>
+<g data-original-id="axes_1" id="annular-svg-11-axes_1">
+<g data-original-id="patch_2" id="annular-svg-11-patch_2">
+<path d="M 55.545552 276.221635 
+L 392.8555 276.221635 
+L 392.8555 25.358521 
+L 55.545552 25.358521 
+z
+" style="fill: #ffffff"></path>
+</g>
+<g data-original-id="patch_3" id="annular-svg-11-patch_3">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 160.954911 276.221635 
+L 392.8555 276.221635 
+L 392.8555 25.358521 
+L 160.954911 25.358521 
+z
+" style="fill: #eaf1f1; opacity: 0.65; stroke: #eaf1f1; stroke-linejoin: miter"></path>
+</g>
+<g data-original-id="line2d_1" id="annular-svg-11-line2d_1">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 160.954911 276.221635 
+L 160.954911 25.358521 
+" style="fill: none; stroke: #8c9da6; stroke-width: 0.85; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_2" id="annular-svg-11-line2d_2">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 55.545552 71.519512 
+L 392.8555 71.519512 
+" style="fill: none; stroke: #c8d2d6; stroke-width: 0.7; stroke-linecap: square"></path>
+</g>
+<g data-original-id="matplotlib.axis_1" id="annular-svg-11-matplotlib.axis_1">
+<g data-original-id="xtick_1" id="annular-svg-11-xtick_1">
+<g data-original-id="line2d_3" id="annular-svg-11-line2d_3">
+<defs>
+<path d="M 0 0 
+L 0 3.5 
+" data-original-id="m81694b80d1" id="annular-svg-11-m81694b80d1" style="stroke: #536b75; stroke-width: 0.8"></path>
+</defs>
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="55.545552" xlink:href="#annular-svg-11-m81694b80d1" y="276.221635"></use>
+</g>
+</g>
+<g data-original-id="text_1" id="annular-svg-11-text_1">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 55.545552 290.820072)" x="55.545552" y="290.820072">4</text>
+</g>
+</g>
+<g data-original-id="xtick_2" id="annular-svg-11-xtick_2">
+<g data-original-id="line2d_4" id="annular-svg-11-line2d_4">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="97.709296" xlink:href="#annular-svg-11-m81694b80d1" y="276.221635"></use>
+</g>
+</g>
+<g data-original-id="text_2" id="annular-svg-11-text_2">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 97.709296 290.820072)" x="97.709296" y="290.820072">6</text>
+</g>
+</g>
+<g data-original-id="xtick_3" id="annular-svg-11-xtick_3">
+<g data-original-id="line2d_5" id="annular-svg-11-line2d_5">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="160.954911" xlink:href="#annular-svg-11-m81694b80d1" y="276.221635"></use>
+</g>
+</g>
+<g data-original-id="text_3" id="annular-svg-11-text_3">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 160.954911 290.820072)" x="160.954911" y="290.820072">9</text>
+</g>
+</g>
+<g data-original-id="xtick_4" id="annular-svg-11-xtick_4">
+<g data-original-id="line2d_6" id="annular-svg-11-line2d_6">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="224.200526" xlink:href="#annular-svg-11-m81694b80d1" y="276.221635"></use>
+</g>
+</g>
+<g data-original-id="text_4" id="annular-svg-11-text_4">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 224.200526 290.820072)" x="224.200526" y="290.820072">12</text>
+</g>
+</g>
+<g data-original-id="xtick_5" id="annular-svg-11-xtick_5">
+<g data-original-id="line2d_7" id="annular-svg-11-line2d_7">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="308.528013" xlink:href="#annular-svg-11-m81694b80d1" y="276.221635"></use>
+</g>
+</g>
+<g data-original-id="text_5" id="annular-svg-11-text_5">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 308.528013 290.820072)" x="308.528013" y="290.820072">16</text>
+</g>
+</g>
+<g data-original-id="xtick_6" id="annular-svg-11-xtick_6">
+<g data-original-id="line2d_8" id="annular-svg-11-line2d_8">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="392.8555" xlink:href="#annular-svg-11-m81694b80d1" y="276.221635"></use>
+</g>
+</g>
+<g data-original-id="text_6" id="annular-svg-11-text_6">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 392.8555 290.820072)" x="392.8555" y="290.820072">20</text>
+</g>
+</g>
+<g data-original-id="text_7" id="annular-svg-11-text_7">
+<!-- Energy variable $s/M$ -->
+<g style="fill: #233e4b" transform="translate(174.650526 304.49976)">
+<text>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="0" y="-0.40625">E</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="6.318359" y="-0.40625">n</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="12.65625" y="-0.40625">e</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="18.808594" y="-0.40625">r</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="22.919922" y="-0.40625">g</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="29.267578" y="-0.40625">y</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="35.185547" y="-0.40625"> </tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="38.364258" y="-0.40625">v</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="44.282227" y="-0.40625">a</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="50.410156" y="-0.40625">r</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="54.521484" y="-0.40625">i</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="57.299805" y="-0.40625">a</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="63.427734" y="-0.40625">b</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="69.775391" y="-0.40625">l</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="72.553711" y="-0.40625">e</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="78.706055" y="-0.40625"> </tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="87.094727" y="-0.40625">/</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="81.884766" y="-0.40625">s</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="90.463867" y="-0.40625">M</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="matplotlib.axis_2" id="annular-svg-11-matplotlib.axis_2">
+<g data-original-id="ytick_1" id="annular-svg-11-ytick_1">
+<g data-original-id="line2d_9" id="annular-svg-11-line2d_9">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 55.545552 266.41703 
+L 392.8555 266.41703 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_10" id="annular-svg-11-line2d_10">
+<defs>
+<path d="M 0 0 
+L -3.5 0 
+" data-original-id="m838829b4ce" id="annular-svg-11-m838829b4ce" style="stroke: #536b75; stroke-width: 0.8"></path>
+</defs>
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="55.545552" xlink:href="#annular-svg-11-m838829b4ce" y="266.41703"></use>
+</g>
+</g>
+<g data-original-id="text_8" id="annular-svg-11-text_8">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 48.545552 270.216249)" x="48.545552" y="270.216249">−0.10</text>
+</g>
+</g>
+<g data-original-id="ytick_2" id="annular-svg-11-ytick_2">
+<g data-original-id="line2d_11" id="annular-svg-11-line2d_11">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 55.545552 227.437527 
+L 392.8555 227.437527 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_12" id="annular-svg-11-line2d_12">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="55.545552" xlink:href="#annular-svg-11-m838829b4ce" y="227.437527"></use>
+</g>
+</g>
+<g data-original-id="text_9" id="annular-svg-11-text_9">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 48.545552 231.236745)" x="48.545552" y="231.236745">−0.08</text>
+</g>
+</g>
+<g data-original-id="ytick_3" id="annular-svg-11-ytick_3">
+<g data-original-id="line2d_13" id="annular-svg-11-line2d_13">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 55.545552 188.458023 
+L 392.8555 188.458023 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_14" id="annular-svg-11-line2d_14">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="55.545552" xlink:href="#annular-svg-11-m838829b4ce" y="188.458023"></use>
+</g>
+</g>
+<g data-original-id="text_10" id="annular-svg-11-text_10">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 48.545552 192.257242)" x="48.545552" y="192.257242">−0.06</text>
+</g>
+</g>
+<g data-original-id="ytick_4" id="annular-svg-11-ytick_4">
+<g data-original-id="line2d_15" id="annular-svg-11-line2d_15">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 55.545552 149.478519 
+L 392.8555 149.478519 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_16" id="annular-svg-11-line2d_16">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="55.545552" xlink:href="#annular-svg-11-m838829b4ce" y="149.478519"></use>
+</g>
+</g>
+<g data-original-id="text_11" id="annular-svg-11-text_11">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 48.545552 153.277738)" x="48.545552" y="153.277738">−0.04</text>
+</g>
+</g>
+<g data-original-id="ytick_5" id="annular-svg-11-ytick_5">
+<g data-original-id="line2d_17" id="annular-svg-11-line2d_17">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 55.545552 110.499016 
+L 392.8555 110.499016 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_18" id="annular-svg-11-line2d_18">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="55.545552" xlink:href="#annular-svg-11-m838829b4ce" y="110.499016"></use>
+</g>
+</g>
+<g data-original-id="text_12" id="annular-svg-11-text_12">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 48.545552 114.298234)" x="48.545552" y="114.298234">−0.02</text>
+</g>
+</g>
+<g data-original-id="ytick_6" id="annular-svg-11-ytick_6">
+<g data-original-id="line2d_19" id="annular-svg-11-line2d_19">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 55.545552 71.519512 
+L 392.8555 71.519512 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_20" id="annular-svg-11-line2d_20">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="55.545552" xlink:href="#annular-svg-11-m838829b4ce" y="71.519512"></use>
+</g>
+</g>
+<g data-original-id="text_13" id="annular-svg-11-text_13">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 48.545552 75.318731)" x="48.545552" y="75.318731">0.00</text>
+</g>
+</g>
+<g data-original-id="ytick_7" id="annular-svg-11-ytick_7">
+<g data-original-id="line2d_21" id="annular-svg-11-line2d_21">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 55.545552 32.540008 
+L 392.8555 32.540008 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_22" id="annular-svg-11-line2d_22">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="55.545552" xlink:href="#annular-svg-11-m838829b4ce" y="32.540008"></use>
+</g>
+</g>
+<g data-original-id="text_14" id="annular-svg-11-text_14">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 48.545552 36.339227)" x="48.545552" y="36.339227">0.02</text>
+</g>
+</g>
+<g data-original-id="text_15" id="annular-svg-11-text_15">
+<!-- $M^3\,\mathrm{Im}\,I_0$ -->
+<g style="fill: #233e4b" transform="translate(11.820552 169.490078) rotate(-90)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="0" y="-0.976562">M</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="29.620097" y="-0.976562">I</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #233e4b" x="9.330482" y="-4.804688">3</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #233e4b" x="32.569316" y="0.664062">0</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="15.6811" y="-0.976562">I</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="18.255319" y="-0.976562">m</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="line2d_23" id="annular-svg-11-line2d_23">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 55.545552 71.519512 
+L 59.059198 170.816752 
+L 62.572843 203.720444 
+L 66.086488 224.230122 
+L 69.600134 238.121421 
+L 73.113779 247.790089 
+L 76.627424 254.52945 
+L 80.14107 259.136336 
+L 83.654715 262.142255 
+L 87.16836 263.920887 
+L 90.682005 264.744894 
+L 94.195651 264.818766 
+L 97.709296 264.299129 
+L 101.222941 263.307942 
+L 104.736587 261.941436 
+L 108.250232 260.276364 
+L 111.763877 258.374483 
+L 115.277522 256.285855 
+L 118.791168 254.051299 
+L 122.304813 251.70427 
+L 125.818458 249.272291 
+L 129.332104 246.778084 
+L 132.845749 244.240447 
+L 136.359394 241.674959 
+L 139.873039 239.094546 
+L 143.386685 236.50993 
+L 146.90033 233.930001 
+L 150.413975 231.362123 
+L 153.927621 228.812373 
+L 157.441266 226.285757 
+L 160.954911 223.786369 
+L 166.225379 220.095451 
+L 171.495847 216.481768 
+L 176.766315 212.951381 
+L 182.036783 209.508352 
+L 187.307251 206.155184 
+L 192.577719 202.893165 
+L 197.848187 199.722634 
+L 203.118655 196.6432 
+L 208.389122 193.653907 
+L 213.65959 190.753368 
+L 218.930058 187.939869 
+L 224.200526 185.211461 
+L 229.470994 182.566019 
+L 234.741462 180.001301 
+L 240.01193 177.514988 
+L 245.282398 175.104718 
+L 250.552866 172.768116 
+L 255.823334 170.502811 
+L 261.093802 168.306453 
+L 266.36427 166.176729 
+L 271.634738 164.111368 
+L 276.905206 162.108153 
+L 282.175673 160.164923 
+L 287.446141 158.279577 
+L 292.716609 156.45008 
+L 297.987077 154.67446 
+L 303.257545 152.950811 
+L 308.528013 151.277293 
+L 313.798481 149.652131 
+L 319.068949 148.073614 
+L 324.339417 146.540095 
+L 329.609885 145.049988 
+L 334.880353 143.601768 
+L 340.150821 142.193967 
+L 345.421289 140.825175 
+L 350.691757 139.494036 
+L 355.962224 138.199247 
+L 361.232692 136.939557 
+L 366.50316 135.713762 
+L 371.773628 134.520707 
+L 377.044096 133.359282 
+L 382.314564 132.228421 
+L 387.585032 131.127097 
+L 392.8555 130.054328 
+" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #8c9da6; stroke-width: 1.6"></path>
+</g>
+<g data-original-id="line2d_24" id="annular-svg-11-line2d_24">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 55.545552 71.519512 
+L 59.059198 71.519512 
+L 62.572843 71.519512 
+L 66.086488 71.519512 
+L 69.600134 71.519512 
+L 73.113779 71.519512 
+L 76.627424 71.519512 
+L 80.14107 71.519512 
+L 83.654715 71.519512 
+L 87.16836 71.519512 
+L 90.682005 71.519512 
+L 94.195651 71.519512 
+L 97.709296 71.519512 
+L 101.222941 71.519512 
+L 104.736587 71.519512 
+L 108.250232 71.519512 
+L 111.763877 71.519512 
+L 115.277522 71.519512 
+L 118.791168 71.519512 
+L 122.304813 71.519512 
+L 125.818458 71.519512 
+L 129.332104 71.519512 
+L 132.845749 71.519512 
+L 136.359394 71.519512 
+L 139.873039 71.519512 
+L 143.386685 71.519512 
+L 146.90033 71.519512 
+L 150.413975 71.519512 
+L 153.927621 71.519512 
+L 157.441266 71.519512 
+L 160.954911 71.519512 
+L 166.225379 71.231799 
+L 171.495847 70.473415 
+L 176.766315 69.374596 
+L 182.036783 68.036275 
+L 187.307251 66.536628 
+L 192.577719 64.936097 
+L 197.848187 63.281263 
+L 203.118655 61.607839 
+L 208.389122 59.943007 
+L 213.65959 58.30724 
+L 218.930058 56.715732 
+L 224.200526 55.179526 
+L 229.470994 53.706401 
+L 234.741462 52.301575 
+L 240.01193 50.968265 
+L 245.282398 49.708125 
+L 250.552866 48.521604 
+L 255.823334 47.408222 
+L 261.093802 46.366795 
+L 266.36427 45.395611 
+L 271.634738 44.492574 
+L 276.905206 43.655312 
+L 282.175673 42.88127 
+L 287.446141 42.167775 
+L 292.716609 41.512096 
+L 297.987077 40.911484 
+L 303.257545 40.363205 
+L 308.528013 39.864566 
+L 313.798481 39.412935 
+L 319.068949 39.005755 
+L 324.339417 38.640552 
+L 329.609885 38.314944 
+L 334.880353 38.026646 
+L 340.150821 37.773471 
+L 345.421289 37.55333 
+L 350.691757 37.364234 
+L 355.962224 37.204291 
+L 361.232692 37.071705 
+L 366.50316 36.964772 
+L 371.773628 36.881879 
+L 377.044096 36.821498 
+L 382.314564 36.782186 
+L 387.585032 36.76258 
+L 392.8555 36.76139 
+" style="fill: none; stroke: #bb6538; stroke-width: 1.6; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_25" id="annular-svg-11-line2d_25">
+<path clip-path="url(#annular-svg-11-pce462719f4)" d="M 55.545552 71.519512 
+L 59.059198 170.816752 
+L 62.572843 203.720444 
+L 66.086488 224.230122 
+L 69.600134 238.121421 
+L 73.113779 247.790089 
+L 76.627424 254.52945 
+L 80.14107 259.136336 
+L 83.654715 262.142255 
+L 87.16836 263.920887 
+L 90.682005 264.744894 
+L 94.195651 264.818766 
+L 97.709296 264.299129 
+L 101.222941 263.307942 
+L 104.736587 261.941436 
+L 108.250232 260.276364 
+L 111.763877 258.374483 
+L 115.277522 256.285855 
+L 118.791168 254.051299 
+L 122.304813 251.70427 
+L 125.818458 249.272291 
+L 129.332104 246.778084 
+L 132.845749 244.240447 
+L 136.359394 241.674959 
+L 139.873039 239.094546 
+L 143.386685 236.50993 
+L 146.90033 233.930001 
+L 150.413975 231.362123 
+L 153.927621 228.812373 
+L 157.441266 226.285757 
+L 160.954911 223.786369 
+L 166.225379 219.807739 
+L 171.495847 215.435671 
+L 176.766315 210.806465 
+L 182.036783 206.025115 
+L 187.307251 201.1723 
+L 192.577719 196.30975 
+L 197.848187 191.484385 
+L 203.118655 186.731528 
+L 208.389122 182.077403 
+L 213.65959 177.541096 
+L 218.930058 173.136089 
+L 224.200526 168.871475 
+L 229.470994 164.752908 
+L 234.741462 160.783364 
+L 240.01193 156.96374 
+L 245.282398 153.293331 
+L 250.552866 149.770208 
+L 255.823334 146.391521 
+L 261.093802 143.153736 
+L 266.36427 140.052828 
+L 271.634738 137.08443 
+L 276.905206 134.243954 
+L 282.175673 131.526681 
+L 287.446141 128.927841 
+L 292.716609 126.442665 
+L 297.987077 124.066432 
+L 303.257545 121.794504 
+L 308.528013 119.622347 
+L 313.798481 117.545554 
+L 319.068949 115.559857 
+L 324.339417 113.661135 
+L 329.609885 111.84542 
+L 334.880353 110.108902 
+L 340.150821 108.447926 
+L 345.421289 106.858993 
+L 350.691757 105.338758 
+L 355.962224 103.884026 
+L 361.232692 102.49175 
+L 366.50316 101.159022 
+L 371.773628 99.883074 
+L 377.044096 98.661269 
+L 382.314564 97.491095 
+L 387.585032 96.370165 
+L 392.8555 95.296206 
+" style="fill: none; stroke: #006b72; stroke-width: 2.2; stroke-linecap: square"></path>
+</g>
+<g data-original-id="patch_4" id="annular-svg-11-patch_4">
+<path d="M 55.545552 276.221635 
+L 55.545552 25.358521 
+" style="fill: none; stroke: #bdcacf; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g data-original-id="patch_5" id="annular-svg-11-patch_5">
+<path d="M 55.545552 276.221635 
+L 392.8555 276.221635 
+" style="fill: none; stroke: #bdcacf; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g data-original-id="text_16" id="annular-svg-11-text_16">
+<text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233e4b" transform="rotate(-0 55.545552 11.358521)" x="55.545552" y="11.358521">Ordinary coefficient</text>
+</g>
+<g data-original-id="line2d_26" id="annular-svg-11-line2d_26">

@@ -1,0 +1,241 @@
+ svg.addEventListener('keydown',event=>{
+  const target=event.target.closest('[data-inspect-progress]');if(!target)return;
+  if(event.key==='Enter'||event.key===' '){event.preventDefault();controller.seek(Number(target.dataset.inspectProgress),{announce:true});}
+ });
+ for(const target of svg.querySelectorAll('[data-inspect-progress]')){
+  target.setAttribute('tabindex','0');target.setAttribute('role','button');
+  if(!target.hasAttribute('aria-label'))target.setAttribute('aria-label',target.querySelector('title')?.textContent||'Inspect this mathematical state');
+ }
+}
+function mount(spec){
+ const record=A.controllers.find(r=>r.figure.id===spec.id);if(!record)throw Error('Missing figure '+spec.id);
+ let narrow=record.liveStage.getBoundingClientRect().width<650,live=svgFrom(spec,narrow?420:960,'live');
+ const still=svgFrom(spec,960,'still');spec.update(still,1,{static:true,printing:true});
+ const render=(p,info={})=>{const state=spec.update(live,p,info)||{};live.setAttribute('data-readout',JSON.stringify(state));};
+ const controller=A.replace(spec.id,{svg:live,render,stages:spec.stages,title:spec.title,duration:spec.duration,staticSvg:still});
+ targets(live,controller);
+ const entry={id:spec.id,controller,spec};entries.push(entry);
+ const resize=()=>{
+  const width=record.liveStage.getBoundingClientRect().width;if(!width)return;
+  const next=width<650;if(next===narrow)return;narrow=next;
+  const fresh=svgFrom(spec,next?420:960,'live');
+  for(const attr of [...live.attributes])if(!fresh.hasAttribute(attr.name)&&!['class','data-readout'].includes(attr.name))live.removeAttribute(attr.name);
+  for(const attr of [...fresh.attributes])live.setAttribute(attr.name,attr.value);
+  live.replaceChildren(...fresh.childNodes);
+  live.setAttribute('role','group');live.setAttribute('aria-roledescription','Interactive scientific figure');
+  for(const target of live.querySelectorAll('[data-inspect-progress]')){target.setAttribute('tabindex','0');target.setAttribute('role','button');if(!target.hasAttribute('aria-label'))target.setAttribute('aria-label',target.querySelector('title')?.textContent||'Inspect this mathematical state');}
+  controller.repaint();
+ };
+ if(global.ResizeObserver){entry.observer=new ResizeObserver(resize);entry.observer.observe(record.liveStage);}
+ else global.addEventListener('resize',resize,{passive:true});
+}
+specs.forEach(mount);
+
+function preserveVisibleParameters(record){
+ if(!record.figureParameters)return;
+ let state={};try{state=JSON.parse(record.svg.getAttribute('data-readout')||'{}');}catch{}
+ const values=record.figure.id==='continuation-weighted-figure'?{alpha:state.logShift}:state.liftCorrections||{};
+ for(const [key,value]of Object.entries(values))if(Number.isFinite(value)&&!Number.isFinite(record.figureParameters[key]))record.figureParameters[key]=value;
+}
+function parameterControls(record,definitions){
+ const parameters={},elements={};record.figureParameters=parameters;
+ const bar=document.createElement('div');bar.className='motion-parameters motion-ui';bar.setAttribute('role','group');bar.setAttribute('aria-label','Inspect the mathematical parameters');
+ const caption=document.createElement('span');caption.className='motion-parameters-title';caption.textContent=definitions.length>1?'Lift corrections':'Logarithmic shift';bar.append(caption);
+ for(const def of definitions){
+  const label=document.createElement('label'),name=document.createElement('span'),input=document.createElement('input'),output=document.createElement('output');
+  name.textContent=def.symbol;input.type='range';input.min=def.min;input.max=def.max;input.step=.01;input.value=def.initial;
+  input.id=record.figure.id+'-parameter-'+def.key;input.setAttribute('aria-label',def.description);label.htmlFor=input.id;output.htmlFor=input.id;output.textContent=Number(def.initial).toFixed(2);
+  label.append(name,input,output);bar.append(label);elements[def.key]={input,output,def};
+  input.addEventListener('input',()=>{preserveVisibleParameters(record);parameters[def.key]=Number(input.value);record.controller.seek(Math.max(record.controller.progress,def.progress),{announce:false});input.setAttribute('aria-valuetext',def.symbol+' = '+Number(input.value).toFixed(2));});
+ }
+ const reset=document.createElement('button');reset.type='button';reset.textContent='Automatic';reset.title='Return the parameters to the guided sequence';reset.addEventListener('click',()=>{for(const k of Object.keys(parameters))delete parameters[k];record.controller.play();});bar.append(reset);
+ record.liveStage.after(bar);
+ const original=record.render;
+ record.render=(p,info={})=>{
+  original(p,{...info,parameters:info.static?{}:parameters});
+  let state={};try{state=JSON.parse(record.svg.getAttribute('data-readout')||'{}');}catch{}
+  for(const [key,{input,output,def}]of Object.entries(elements)){
+   const value=key==='alpha'?state.logShift:state.liftCorrections?.[key];
+   if(Number.isFinite(value)){if(document.activeElement!==input)input.value=value;output.textContent=value.toFixed(2);input.setAttribute('aria-valuetext',def.symbol+' = '+value.toFixed(2));}
+  }
+ };
+ record.controls.replay.addEventListener('click',()=>{for(const k of Object.keys(parameters))delete parameters[k];record.controller.repaint();});
+ record.controller.repaint();
+ return bar;
+}
+const weighted=A.controllers.find(r=>r.figure.id==='continuation-weighted-figure');
+if(weighted)parameterControls(weighted,[{key:'alpha',symbol:'α',description:'Logarithmic shift alpha',min:-.5,max:.5,initial:.35,progress:.65}]);
+const five=A.controllers.find(r=>r.figure.id==='continuation-five-state-figure');
+if(five)parameterControls(five,[{key:'beta',symbol:'β',description:'First lift correction beta',min:-.8,max:.8,initial:.6,progress:.68},{key:'gamma',symbol:'γ',description:'Second lift correction gamma',min:-.8,max:.8,initial:-.4,progress:.68}]);
+
+function installPlotInspection(record){
+ const api=global.AnnularPublicationFigures;if(!api?.inspectionPlots)return;
+ const install=()=>{
+  const svg=record.svg;if(svg.querySelector('.motion-plot-inspector'))return;
+  const plots=api.inspectionPlots(svg,record.figure.id,record.figureParameters||{});if(!plots.length)return;svg.setAttribute('role','group');
+  plots.forEach((plot,index)=>{
+   const hit=document.createElementNS(ns,'rect'),b=plot.box;
+   for(const [key,val]of Object.entries({x:b.x,y:b.y,width:b.w,height:b.h,fill:'transparent',class:'motion-plot-inspector',tabindex:0,role:'slider','aria-label':plot.name+'; select a curve point or use the arrow keys','aria-valuemin':0,'aria-valuemax':100,'aria-valuenow':100}))hit.setAttribute(key,String(val));
+   const choose=event=>{
+    preserveVisibleParameters(record);
+    const point=svg.createSVGPoint();point.x=event.clientX;point.y=event.clientY;const local=point.matrixTransform(svg.getScreenCTM().inverse());
+    const current=api.inspectionPlots(svg,record.figure.id,record.figureParameters||{})[index];
+    let best={distance:Infinity,progress:record.controller.progress};
+    for(const series of current.series)for(let i=0;i<series.length;i++){
+     const pt=series[i],progress=current.offset+current.scale*i/(series.length-1),distance=(pt[0]-local.x)**2+(pt[1]-local.y)**2;
+     if(distance<best.distance-1e-5||(Math.abs(distance-best.distance)<1e-5&&Math.abs(progress-record.controller.progress)<Math.abs(best.progress-record.controller.progress)))best={distance,progress};
+    }
+    record.controller.seek(best.progress,{announce:event.type==='pointerdown'});hit.setAttribute('aria-valuenow',String(Math.round(best.progress*100)));
+   };
+   hit.addEventListener('pointerdown',event=>{if(event.button!==0)return;choose(event);hit.setPointerCapture(event.pointerId);});
+   hit.addEventListener('pointermove',event=>{if(hit.hasPointerCapture(event.pointerId))choose(event);});
+   hit.addEventListener('pointerup',event=>{if(hit.hasPointerCapture(event.pointerId))hit.releasePointerCapture(event.pointerId);});
+   hit.addEventListener('keydown',event=>{const delta=event.key==='ArrowRight'||event.key==='ArrowUp'?.015:event.key==='ArrowLeft'||event.key==='ArrowDown'?-.015:0;
+    if(delta||event.key==='Home'||event.key==='End'){event.preventDefault();preserveVisibleParameters(record);record.controller.seek(event.key==='Home'?plot.offset:event.key==='End'?plot.offset+plot.scale:Math.max(plot.offset,Math.min(plot.offset+plot.scale,record.controller.progress+delta)),{announce:true});hit.setAttribute('aria-valuenow',String(Math.round(record.controller.progress*100)));}
+   });hit.addEventListener('focus',()=>hit.setAttribute('aria-valuenow',String(Math.round(record.controller.progress*100))));svg.append(hit);
+  });
+ };
+ install();const observer=new MutationObserver(install);observer.observe(record.svg,{childList:true});
+ record.figure.classList.add('has-plot-inspection');
+ const hint=document.createElement('span');hint.className='motion-inspection-hint motion-ui';hint.textContent='Select or drag along a curve to inspect its linked values.';record.controls.element.before(hint);
+}
+for(const record of A.controllers)if(record.figure.id.startsWith('continuation-'))installPlotInspection(record);
+global.AnnularFinalVisuals?.installPrintViews();
+global.AnnularRefinedFigures={specs,entries,inspect:()=>entries.map(e=>({id:e.id,progress:e.controller.progress,state:JSON.parse(e.controller.record.svg.getAttribute('data-readout')||'{}')}))};
+})(window);
+</script><script id="publication-navigation-runtime">/* Native section navigation and a reversible, measured print typography pass. */
+(function(global){
+'use strict';
+const selector='figure svg text';
+const saved=new Map();
+const savedLayouts=[];
+const report={prepared:false,raised:0,contrast:0,constrained:[],legendRelocations:[],minimumTarget:14.6};
+const normalize=s=>String(s).replace(/\s+/g,' ').trim();
+function current(){
+ let id=decodeURIComponent(location.hash.slice(1));
+ const target=document.getElementById(id),section=target?.closest('main > section');
+ if(section)id=section.id;
+ document.querySelectorAll('[data-contents-section]').forEach(a=>{
+  if(a.dataset.contentsSection===id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
+ });
+}
+document.addEventListener('click',event=>{
+ const link=event.target.closest('[data-contents-return]');
+ if(link){const part=document.getElementById('contents-'+link.dataset.contentsReturn);if(part)part.open=true;}
+});
+global.addEventListener('hashchange',current);
+function relativeMatrix(el,svg){return svg.getCTM().inverse().multiply(el.getCTM());}
+function rect(el,svg){
+ const b=el.getBBox(),m=relativeMatrix(el,svg);
+ const points=[[b.x,b.y],[b.x+b.width,b.y],[b.x,b.y+b.height],[b.x+b.width,b.y+b.height]].map(([x,y])=>({x:m.a*x+m.c*y+m.e,y:m.b*x+m.d*y+m.f}));
+ const xs=points.map(p=>p.x),ys=points.map(p=>p.y),x=Math.min(...xs),y=Math.min(...ys);
+ return{x,y,w:Math.max(...xs)-x,h:Math.max(...ys)-y};
+}
+function overlap(a,b){return Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x)>1.8&&Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y)>1.8;}
+function setSize(el,size){el.setAttribute('data-publication-print-size','');el.style.setProperty('--publication-print-size',size.toFixed(3)+'px');}
+function prepareLegacyLegend(svg){
+ const fid=svg.closest('figure')?.id;
+ if(!['annular-scientific-figure-5','finite-spectral-figure','all-energy-figure'].includes(fid))return;
+ const legend=svg.querySelector('g[data-original-id="legend_1"]');
+ if(!legend)return;
+ const view=svg.viewBox.baseVal,W=view.width,H=view.height;
+ const rows=[...legend.children].filter(g=>g.querySelector('text')).map(g=>{
+  const text=g.querySelector('text'),leaves=text.querySelectorAll('tspan');
+  const font=Math.max(...[...(leaves.length?leaves:[text])].map(t=>parseFloat(getComputedStyle(t).fontSize)));
+  const handle=g.previousElementSibling,box=g.getBBox(),handleBox=handle?.getBBox();
+  return{textGroup:g,handle,font,originX:handleBox?Math.min(box.x,handleBox.x):box.x,originY:box.y+box.height};
+ });
+ if(!rows.length)return;
+ const NS='http://www.w3.org/2000/svg',make=(name,attrs)=>{const e=document.createElementNS(NS,name);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,v);return e;};
+ const strip=make('g',{'data-publication-print-legend':fid,id:fid+'-publication-print-legend'});
+ const extra=78;
+ strip.append(make('rect',{x:view.x,y:H,width:W,height:extra,fill:'#fffefb'}));
+ strip.append(make('line',{x1:18,y1:H+8,x2:W-18,y2:H+8,stroke:'#d5e0d9','stroke-width':.8}));
+ rows.forEach((r,i)=>{
+  const x=24+(i%2)*(W-48)/2,y=H+34+Math.floor(i/2)*29,scale=14.6/r.font;
+  const row=make('g',{transform:`translate(${x} ${y}) scale(${scale}) translate(${-r.originX} ${-r.originY})`});
+  for(const source of [r.handle,r.textGroup]){
+   if(!source)continue;
+   const clone=source.cloneNode(true),idMap=new Map();
+   for(const e of [clone,...clone.querySelectorAll('[id]')])if(e.id){const old=e.id,fresh=old+'-publication-print-'+i;idMap.set(old,fresh);e.id=fresh;}
+   for(const e of [clone,...clone.querySelectorAll('*')])for(const attr of [...e.attributes]){
+    let value=attr.value;
+    for(const[old,fresh]of idMap)value=value.replaceAll('url(#'+old+')','url(#'+fresh+')').replace(new RegExp('^#'+old+'$'),'#'+fresh);
+    if(value!==attr.value)e.setAttributeNS(attr.namespaceURI,attr.name,value);
+   }
+   row.append(clone);
+  }
+  strip.append(row);
+ });
+ savedLayouts.push({svg,legend,strip,viewBox:svg.getAttribute('viewBox'),height:svg.getAttribute('height'),style:legend.getAttribute('style')});
+ legend.style.display='none';
+ svg.setAttribute('viewBox',`${view.x} ${view.y} ${W} ${H+extra}`);
+ const height=svg.getAttribute('height'),match=height?.match(/^([\d.]+)(.*)$/);
+ svg.setAttribute('height',match?(Number(match[1])*(H+extra)/H)+match[2]:String(H+extra));
+ svg.append(strip);
+ report.legendRelocations.push({figure:fid,entries:rows.length,columns:2,fontSize:14.6,addedHeight:extra});
+}
+function preparePrint(){
+ if(report.prepared)return report;
+ report.prepared=true;report.raised=0;report.contrast=0;report.constrained=[];report.legendRelocations=[];
+ for(const svg of document.querySelectorAll('figure svg')){
+  if(!svg.getBoundingClientRect().width||!svg.getBoundingClientRect().height)continue;
+  prepareLegacyLegend(svg);
+  const view=svg.viewBox.baseVal,W=view.width||960;
+  // A narrow responsive scene is already printed at a larger scale.
+  const floor=W<650?11.2:14.6;
+  const labels=[...svg.querySelectorAll('text')].filter(t=>normalize(t.textContent)&&!savedLayouts.some(old=>old.legend.contains(t))&&t.getBoundingClientRect().width&&getComputedStyle(t).display!=='none'&&+getComputedStyle(t).opacity!==0);
+  const original=new Map(labels.map(t=>[t,rect(t,svg)]));
+  const sizes=new Map(labels.map(t=>[t,parseFloat(getComputedStyle(t).fontSize)]));
+  const targets=new Map(labels.map(t=>{const m=relativeMatrix(t,svg);return[t,floor/Math.hypot(m.a,m.b)];}));
+  for(const t of labels){
+   const size=sizes.get(t),fill=getComputedStyle(t).fill;
+   if(!(size>0))continue;
+   saved.set(t,{style:t.getAttribute('style'),printSize:t.getAttribute('data-publication-print-size'),printInk:t.getAttribute('data-publication-print-ink')});
+   if(size<targets.get(t))setSize(t,targets.get(t));
+   if(/^rgb\((?:100, 124, 130|101, 123, 128|113, 133, 138|100, 122, 128|101, 123, 128)\)$/.test(fill)){
+    t.setAttribute('data-publication-print-ink','');report.contrast++;
+   }
+  }
+  // Never buy font size by introducing a text collision or clipping.  Tight
+  // numerical/matrix labels retain only the increase their geometry supports.
+  const boxes=new Map(labels.map(t=>[t,rect(t,svg)]));
+  for(const t of labels){
+   const old=sizes.get(t),target=targets.get(t);if(!(old<target))continue;
+   const before=original.get(t);
+   const invalid=b=>b.x<Math.min(0,before.x)-.5||b.x+b.w>Math.max(W,before.x+before.w)+.5||labels.some(other=>{
+    if(other===t)return false;
+    return !overlap(before,original.get(other))&&overlap(b,boxes.get(other));
+   });
+   let size=target,b=boxes.get(t);
+   while(size>old+.05&&invalid(b)){size=Math.max(old,size-.2);setSize(t,size);b=rect(t,svg);boxes.set(t,b);}
+   if(size>old+.05)report.raised++;
+   if(size<target-.05&&normalize(t.textContent).length>4&&!/^[-+−\d., /×√]+$/.test(normalize(t.textContent))){
+    report.constrained.push({figure:svg.closest('figure')?.id,text:normalize(t.textContent).slice(0,120),original:old,applied:+size.toFixed(2)});
+   }
+  }
+ }
+ return report;
+}
+function restorePrint(){
+ for(const [t,old] of saved){
+  if(old.style===null)t.removeAttribute('style');else t.setAttribute('style',old.style);
+  for(const [name,value] of [['data-publication-print-size',old.printSize],['data-publication-print-ink',old.printInk]]){
+   if(value===null)t.removeAttribute(name);else t.setAttribute(name,value);
+  }
+ }
+ saved.clear();
+ for(const old of savedLayouts){
+  old.strip.remove();
+  for(const [el,name,value] of [[old.svg,'viewBox',old.viewBox],[old.svg,'height',old.height],[old.legend,'style',old.style]]){
+   if(value===null)el.removeAttribute(name);else el.setAttribute(name,value);
+  }
+ }
+ savedLayouts.length=0;report.prepared=false;
+}
+global.addEventListener('beforeprint',preparePrint);
+global.addEventListener('afterprint',restorePrint);
+global.AnnularPublicationNavigation={preparePrint,restorePrint,printReport:report};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',current,{once:true});else current();
+})(window);
+</script></body></html>

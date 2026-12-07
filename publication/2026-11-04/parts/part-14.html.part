@@ -1,0 +1,1000 @@
+    changedAttribute(r.controls.replay,'aria-label','Replay animation: '+r.title);
+    changedAttribute(r.expandButton,'aria-label','Expand figure: '+r.title);
+  }
+  function upgrade(index,options){
+    const r=records.find(v=>v.index===index);
+    if(!r)throw Error('Missing figure controller '+index);
+    const oldSvg=r.svg,svg=options.svg;
+    if(!svg||typeof options.render!=='function')throw Error('Incomplete advanced figure '+index);
+    if(r.liveStage)return replace(r.figure.id,options);
+    const original=options.source||(index===1?r.figure.querySelector('.static-stage'):oldSvg);
+    const originalBox=html('div',{'class':'sophisticated-original','hidden':'','id':'annular-original-'+index});
+    r.figure.insertBefore(originalBox,original);originalBox.append(original);
+    oldSvg.querySelectorAll('.annular-motion-overlay').forEach(n=>n.remove());
+    if(index===1)r.figure.querySelector('.interactive-stage')?.classList.add('superseded-stage');
+    const liveStage=html('div',{'class':'sophisticated-stage'});
+    svg.classList.add('sophisticated-svg');liveStage.append(svg);r.figure.insertBefore(liveStage,originalBox);
+    const rail=html('div',{'class':'motion-chapters motion-ui','role':'group','aria-label':'Choose an explanatory step'});
+    r.figure.insertBefore(rail,liveStage);
+    const sourceButton=html('button',{type:'button','class':'motion-source-toggle','aria-expanded':'false','aria-controls':originalBox.id},'Static reference');
+    sourceButton.addEventListener('click',()=>{
+      const show=originalBox.hidden;originalBox.hidden=!show;sourceButton.setAttribute('aria-expanded',String(show));
+      sourceButton.textContent=r.figure.dataset.authoredStatic==='true'?(show?'Hide static reference':'Static reference'):(show?'Hide reference':'Static reference');
+    });
+    const expandButton=html('button',{type:'button','class':'motion-expand-toggle','aria-label':'Expand figure: '+(options.title||r.title)},'Expand ↗');
+    expandButton.addEventListener('click',()=>focusFigure(r));
+    r.controls.element.insertBefore(expandButton,r.controls.slider.closest('label'));
+    r.controls.element.insertBefore(sourceButton,r.controls.slider.closest('label'));
+    observer?.unobserve(oldSvg);
+    r.svg=svg;r.liveStage=liveStage;r.originalBox=originalBox;r.stageRail=rail;r.sourceButton=sourceButton;r.expandButton=expandButton;
+    r.title=options.title||r.title;r.duration=options.duration||r.duration;r.stages=options.stages||r.stages;r.render=options.render;
+    r.customProgress=!!options.customProgress;r.storyIndex=-1;
+    r.figure.classList.add('sophisticated-figure');r.figure.dataset.motionEdition='2';
+    rebuildStages(r);updateLabels(r);
+    paint(r);observer?.observe(svg);scheduleViewport();
+    return r.controller;
+  }
+  function staticCopy(svg,index){
+    const copy=svg.cloneNode(true),ids=new Map(),nodes=[copy,...copy.querySelectorAll('*')];
+    for(const node of nodes)if(node.id){const id=node.id;ids.set(id,id+'-authored-still-'+index);node.id=ids.get(id);}
+    for(const node of nodes)for(const attr of [...node.attributes]){
+      let value=attr.value;
+      for(const [before,after] of ids){
+        value=value.split('url(#'+before+')').join('url(#'+after+')');
+        if(value==='#'+before)value='#'+after;
+      }
+      if(attr.name==='aria-labelledby'||attr.name==='aria-describedby')value=value.split(/\s+/).map(id=>ids.get(id)||id).join(' ');
+      if(value!==attr.value)node.setAttribute(attr.name,value);
+    }
+    copy.classList.remove('sophisticated-svg');copy.classList.add('sophisticated-static-svg');return copy;
+  }
+  function replace(id,options){
+    const r=records.find(v=>v.figure.id===id);
+    if(!r)throw Error('Missing figure controller for '+id);
+    if(!r.liveStage)throw Error('Figure must be upgraded before replacement: '+id);
+    if(!options.svg||typeof options.render!=='function')throw Error('Incomplete replacement figure '+id);
+    if(options.svg===r.svg)throw Error('Replacement needs a new live SVG node: '+id);
+    if(focusRecord===r)closeFocus();
+    const oldSvg=r.svg,progress=progressOf(r);
+    observer?.unobserve(oldSvg);clearTimeout(r.dwellTimer);r.dwellTimer=0;
+    r.svg=options.svg;r.svg.classList.add('sophisticated-svg');
+    r.liveStage.replaceChildren(r.svg);
+    r.render=options.render;r.stages=options.stages||r.stages;r.title=options.title||r.title;
+    r.duration=options.duration||r.duration;r.elapsed=r.started?progress*r.duration:0;r.holdElapsed=0;
+    r.customProgress=!!options.customProgress;r.failed=false;r.storyIndex=-1;r.lastAriaAt=0;
+    if(options.staticSvg){
+      r.originalBox.replaceChildren(staticCopy(options.staticSvg,r.index));r.originalBox.hidden=true;
+      r.figure.dataset.authoredStatic='true';r.originalBox.dataset.authoredStatic='true';
+      changedAttribute(r.sourceButton,'aria-expanded','false');if(r.sourceButton)r.sourceButton.textContent='Static reference';
+    }
+    rebuildStages(r);updateLabels(r);paint(r);
+    observer?.observe(r.svg);scheduleViewport();return r.controller;
+  }
+  function restoreFocusView(){
+    if(restoreFocus){const restore=restoreFocus;restoreFocus=null;restore();}
+    focusRecord=null;document.body.classList.remove('motion-focus-open');
+    focusDialog?.replaceChildren();scheduleViewport();wake();
+  }
+  function closeFocus(){
+    if(focusDialog?.open)focusDialog.close();
+    restoreFocusView();
+  }
+  function focusFigure(r){
+    if(focusDialog?.open)closeFocus();
+    if(!focusDialog){
+      focusDialog=html('dialog',{'class':'motion-focus-dialog','aria-label':'Expanded scientific figure'});
+      document.body.append(focusDialog);
+      focusDialog.addEventListener('close',()=>{if(!focusDialog.open)restoreFocusView();});
+      focusDialog.addEventListener('scroll',scheduleViewport,{passive:true});
+    }
+    const previousFocus=document.activeElement;
+    const bar=html('div',{'class':'motion-focus-heading'}),close=html('button',{type:'button','aria-label':'Close expanded figure'},'Close ×');
+    bar.append(html('strong',{},r.title),close);close.addEventListener('click',closeFocus);
+    const stage=html('div',{'class':'motion-focus-stage'});
+    focusDialog.append(bar,stage);
+    const parameters=[...r.figure.querySelectorAll('.motion-parameters')];
+    const hints=[...r.figure.querySelectorAll('.motion-inspection-hint')];
+    const nodes=[r.stageRail,r.liveStage,...parameters,r.story,...hints,r.controls.element].filter(Boolean);
+    const holders=nodes.map(node=>{const holder=html('div',{'class':'motion-placeholder'});holder.style.height=node.getBoundingClientRect().height+'px';node.before(holder);stage.append(node);return {node,holder};});
+    restoreFocus=()=>{for(const {node,holder} of holders)holder.replaceWith(node);if(!printing&&previousFocus?.isConnected)previousFocus.focus({preventScroll:true});};
+    focusRecord=r;document.body.classList.add('motion-focus-open');
+    focusDialog.showModal();focusDialog.scrollTop=0;checkViewport();wake();
+  }
+  function readable(r){
+    if(!r.svg.isConnected||focusRecord&&focusRecord!==r)return false;
+    const b=r.svg.getBoundingClientRect();
+    let top=0,bottom=innerHeight,left=0,right=innerWidth;
+    if(focusRecord===r&&focusDialog?.open){
+      const d=focusDialog.getBoundingClientRect(),heading=focusDialog.querySelector('.motion-focus-heading');
+      top=Math.max(top,d.top+(heading?.getBoundingClientRect().height||0));bottom=Math.min(bottom,d.bottom);
+      left=Math.max(left,d.left);right=Math.min(right,d.right);
+    }
+    const h=Math.max(0,Math.min(b.bottom,bottom)-Math.max(b.top,top));
+    const w=Math.max(0,Math.min(b.right,right)-Math.max(b.left,left));
+    const threshold=Math.min(220,Math.max(80,(bottom-top)*.3),b.height*.55);
+    return b.height>0&&b.width>0&&h>=threshold&&w>=Math.min(100,b.width*.5);
+  }
+  function checkViewport(){
+    viewportFrame=0;
+    for(const r of records){
+      const visible=readable(r);r.visible=visible;
+      if(!visible){
+        clearTimeout(r.dwellTimer);r.dwellTimer=0;if(!r.started)r.viewportReady=false;
+      }else if(r.started)r.viewportReady=true;
+      else if(!r.viewportReady&&!r.dwellTimer){
+        r.dwellTimer=setTimeout(()=>{
+          r.dwellTimer=0;
+          if(readable(r)&&!document.hidden){r.visible=true;r.viewportReady=true;if(active(r))start(r);paint(r);wake();}
+        },START_DWELL);
+      }
+    }
+    wake();
+  }
+  function scheduleViewport(){if(!viewportFrame)viewportFrame=requestAnimationFrame(checkViewport);}
+  const observer=typeof IntersectionObserver==='function'?new IntersectionObserver(scheduleViewport,{threshold:[0,.05,.1,.2,.35,.5,.75,1],rootMargin:'0px'}):null;
+  addEventListener('scroll',scheduleViewport,{passive:true});
+  addEventListener('resize',scheduleViewport,{passive:true});
+  globalButton.addEventListener('click',()=>{
+    if(reducedMotion&&!reducedOverride){reducedOverride=true;globalPaused=false;}
+    else globalPaused=!globalPaused;
+    for(const r of records)r.globalOverride=false;
+    wake();for(const r of records)updateControls(r);
+  });
+  speedSelect.addEventListener('change',()=>{speed=Number(speedSelect.value)||1;});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)wake();else checkViewport();});
+  reduced.addEventListener('change',event=>{
+    reducedMotion=event.matches;reducedOverride=false;
+    for(const r of records){
+      r.reducedOverride=false;
+      if(reducedMotion){r.figure.classList.remove('motion-started');r.started=false;r.elapsed=0;r.holdElapsed=0;r.storyIndex=-1;paint(r,{static:true});}
+    }
+    checkViewport();
+  });
+  addEventListener('beforeprint',()=>{
+    if(printing)return;
+    printing=true;
+    printSnapshot=records.map(r=>({r,elapsed:r.elapsed,holdElapsed:r.holdElapsed,started:r.started,cycles:r.cycles,userPaused:r.userPaused,globalOverride:r.globalOverride,reducedOverride:r.reducedOverride}));
+    if(focusDialog?.open)closeFocus();
+    wake();for(const r of records)paint(r,{static:true});
+  });
+  addEventListener('afterprint',()=>{
+    if(!printing)return;
+    for(const saved of printSnapshot||[]){const {r,...state}=saved;Object.assign(r,state);r.storyIndex=-1;}
+    printSnapshot=null;printing=false;
+    for(const r of records)paint(r);checkViewport();
+  });
+  addEventListener('pageshow',checkViewport);
+  const reading=document.getElementById('reading-progress');
+  function readingProgress(){if(reading){const length=document.documentElement.scrollHeight-innerHeight;reading.style.width=(length>0?100*scrollY/length:0)+'%';}}
+  addEventListener('scroll',readingProgress,{passive:true});addEventListener('resize',readingProgress);readingProgress();
+  window.AnnularMotion={register,upgrade,replace,el,html,find,overlay,pathTrace,phase,controllers:records,
+    inspect(){return {reduced:reducedMotion,globalPaused,speed,hidden:document.hidden,errors:errors.slice(),figures:records.map(r=>({id:r.figure.id,index:r.index,title:r.title,visible:r.visible,started:r.started,active:active(r),userPaused:r.userPaused,progress:progressOf(r),cycle:r.cycles,failed:r.failed}))};}};
+})();
+
+
+(() => {
+  'use strict';
+  const A=window.AnnularMotion;
+  if(!A)return;
+  const data = JSON.parse(document.getElementById('annular-path-data').textContent);
+  const svg = document.querySelector('[data-original-id="live-trajectory"]');
+  const select = document.getElementById('cycle-choice');
+  const slider = document.getElementById('phase-slider');
+  const button = document.getElementById('play-circuit');
+  const readout = document.getElementById('current-shift');
+  const phaseOutput = document.getElementById('phase-output');
+  const description = document.getElementById('cycle-description');
+  const samples = data.samples;
+  const ns = 'http://www.w3.org/2000/svg';
+  const colors = ['#617983', '#00777b', '#b74c2b'];
+  let frame = 1, progress = 1, panels = [];
+  const el = (tag, attrs={}, text) => {
+    const node=document.createElementNS(ns,tag);
+    Object.entries(attrs).forEach(([k,v])=>node.setAttribute(k,String(v)));
+    if(text!==undefined)node.textContent=text;
+    return node;
+  };
+  const fmt=(v,d=3)=>Math.abs(v)<1e-10?'0':Number(v.toPrecision(d)).toString().replace('-','−');
+  const complex=z=>{
+    const re=Math.abs(z[0])<1e-9?0:z[0], im=Math.abs(z[1])<1e-9?0:z[1];
+    if(!re&&!im)return '0';
+    if(!re)return fmt(im,11)+' i';
+    if(!im)return fmt(re,11);
+    return fmt(re,8)+(im<0?' − ':' + ')+fmt(Math.abs(im),8)+' i';
+  };
+  function currentCase(){return data.cases[frame];}
+  function values(index){return samples.map(s=>index===0?s.q:index===1?s.period:s.a[frame]);}
+  function makePanels(){
+    svg.replaceChildren(); panels=[];
+    const narrow=matchMedia('(max-width:760px)').matches;
+    svg.setAttribute('viewBox',narrow?'0 0 360 1140':'0 0 1080 380');
+    const titles=['Plumbing coordinate q','Reference ordinary period','Extra scalar a'];
+    const subs=['One positive circuit','P₁₁(θ) / P₁₁(0)','Selected cycle frame'];
+    for(let p=0;p<3;p++){
+      const group=el('g',{'transform':`translate(${narrow?0:p*360},${narrow?p*380:0})`});svg.append(group);
+      group.append(el('text',{x:38,y:24,'class':'plot-title'},titles[p]));
+      group.append(el('text',{x:38,y:44,'class':'plot-subtitle'},subs[p]));
+      const zs=values(p);
+      const xs=zs.map(z=>z[0]), ys=zs.map(z=>z[1]);
+      let xmin=Math.min(...xs,0),xmax=Math.max(...xs,0),ymin=Math.min(...ys,0),ymax=Math.max(...ys,0);
+      let size=Math.max(xmax-xmin,ymax-ymin,1e-3)*1.20;
+      let cx=(xmin+xmax)/2,cy=(ymin+ymax)/2;
+      xmin=cx-size/2;ymin=cy-size/2;
+      const xy=z=>[45+(z[0]-xmin)/size*270,330-(z[1]-ymin)/size*270];
+      const origin=xy([0,0]);
+      group.append(el('line',{x1:45,y1:origin[1],x2:315,y2:origin[1],stroke:'#dce4e6','stroke-width':1}));
+      group.append(el('line',{x1:origin[0],y1:60,x2:origin[0],y2:330,stroke:'#dce4e6','stroke-width':1}));
+      for(const tick of [0,.5,1]){
+        group.append(el('text',{x:45+270*tick,y:351,'text-anchor':'middle','class':'plot-tick'},fmt(xmin+size*tick)));
+        group.append(el('text',{x:38,y:333-270*tick,'text-anchor':'end','class':'plot-tick'},fmt(ymin+size*tick)));
+      }
+      group.append(el('text',{x:315,y:374,'text-anchor':'end','class':'plot-tick'},'Re'));
+      group.append(el('text',{x:315,y:55,'text-anchor':'end','class':'plot-tick'},'Im'));
+      const coordinates=zs.map(xy);
+      const pathFor=(points)=>points.map((z,i)=>(i?'L':'M')+z[0].toFixed(3)+','+z[1].toFixed(3)).join(' ');
+      group.append(el('path',{d:pathFor(coordinates),fill:'none',stroke:colors[p],'stroke-width':1.5,opacity:.16}));
+      const trail=el('path',{fill:'none',stroke:colors[p],'stroke-width':2.6,'stroke-linecap':'round','stroke-linejoin':'round'});group.append(trail);
+      const start=coordinates[0];
+      group.append(el('circle',{cx:start[0],cy:start[1],r:4.2,fill:'#fff',stroke:colors[p],'stroke-width':1.8}));
+      const dot=el('circle',{r:5.1,fill:colors[p],stroke:'#fff','stroke-width':1.2});group.append(dot);
+      panels.push({trail,dot,coordinates,pathFor});
+    }
+    description.textContent=['(a₁, a₂)','(a₁ + a₂, b₁ − b₂)','(a₁ + 2b₂, a₂ + 2b₁)'][frame];
+  }
+  function draw(){
+    const position=progress*(samples.length-1),i=Math.min(Math.floor(position),samples.length-2),u=position-i;
+    panels.forEach(p=>{
+      const a=p.coordinates[i],b=p.coordinates[i+1],cur=[a[0]+u*(b[0]-a[0]),a[1]+u*(b[1]-a[1])];
+      p.trail.setAttribute('d',p.pathFor(p.coordinates.slice(0,i+1).concat([cur])));
+      p.dot.setAttribute('cx',cur[0]);p.dot.setAttribute('cy',cur[1]);
+    });
+    const a=samples[i].a[frame],b=samples[i+1].a[frame];
+    const z=[a[0]+u*(b[0]-a[0]),a[1]+u*(b[1]-a[1])];
+    slider.value=String(Math.round(progress*1000));
+    phaseOutput.textContent=progress===1?'2π':(progress*2).toFixed(2)+'π';
+    readout.textContent='a(θ) − a(0) = '+complex(z);
+  }
+
+  const figure=document.getElementById('interactive-monodromy');
+  makePanels();draw();
+  document.documentElement.classList.add('has-annular-animation');
+  const control=A.register({figure,svg,title:'One annular circuit',duration:15000,existingHeading:true,customProgress:true,
+    controls:{element:figure.querySelector('.figure-controls'),button,slider,progress:phaseOutput},
+    stages:[
+      {at:0,title:'Begin at the recorded starting point',detail:'The three panels advance together through the 501 integrated samples for the selected cycle frame.'},
+      {at:.28,title:'Follow one positive circuit',detail:'The plumbing coordinate and reference period move with the accumulated extra scalar.'},
+      {at:.64,title:'Approach the return',detail:'The reference period approaches its starting value. The selected cycle frame controls the extra scalar’s endpoint shift.'},
+      {at:.88,title:'Hold the endpoint, then repeat',detail:'Compare the closed period with the extra coordinate’s readout. The next circuit starts again from a = 0.'}
+    ],render(p){progress=A.phase(p,.035,.88);draw();}
+  });
+  const phaseLabel=slider.closest('label');
+  if(phaseLabel?.firstChild?.nodeType===Node.TEXT_NODE)phaseLabel.firstChild.textContent='Progress ';
+  slider.setAttribute('aria-label','Progress through the annular circuit and endpoint hold');
+  select.addEventListener('change',()=>{
+    control.pause();frame=data.cases.findIndex(c=>c.id===select.value);makePanels();control.repaint();
+  });
+  let narrow=matchMedia('(max-width:760px)').matches;
+  addEventListener('resize',()=>{
+    const next=matchMedia('(max-width:760px)').matches;
+    if(next!==narrow){narrow=next;makePanels();control.repaint();}
+  });
+})();
+
+
+/* Presentation overlays for the exact matrices, branch geometry and recorded monodromy.
+   The original scientific SVG elements and all mathematical text remain untouched. */
+(() => {
+  'use strict';
+  const A = window.AnnularMotion;
+  if (!A) return;
+  const figures = window.AnnularLegacyFigureIds.map(id=>document.getElementById(id));
+  const teal = '#006b72', rust = '#bd542e', ink = '#203e48';
+  const find = (svg, id) => A.find(svg, id);
+  const path = (svg, id) => find(svg, id)?.querySelector('path');
+  const attr = (node, values) => { for (const [k, v] of Object.entries(values)) node.setAttribute(k, String(v)); };
+  const visible = (node, on) => { node.style.opacity = on ? '1' : '0'; };
+  const rect = (parent, box, color, fill = 'none') => {
+    const e = A.el('rect', {x:box.x, y:box.y, width:box.width, height:box.height,
+      rx:2, fill, stroke:color, 'stroke-width':2, 'vector-effect':'non-scaling-stroke'});
+    parent.append(e); return e;
+  };
+  const halo = (parent, x, y, color = ink, radius = 6) => {
+    const e = A.el('circle', {cx:x, cy:y, r:radius, fill:'none', stroke:color,
+      'stroke-width':2, 'vector-effect':'non-scaling-stroke'});
+    parent.append(e); return e;
+  };
+  const traced = (svg, id, color, width = 3.1) => A.pathTrace(path(svg, id), {color, width});
+  const showTrace = (trace, fraction, show = true) => {
+    if (show) trace.render(fraction);
+    visible(trace.group, show);
+  };
+
+  function observationMatrices() {
+    const figure = figures[1], svg = figure?.querySelector('svg');
+    if (!svg || !find(svg, 'axes_2')) return;
+    const g = A.overlay(svg);
+    const boxes = [
+      {x:65.055423,y:54.118365,width:257.801395,height:257.801395},
+      {x:454.743183,y:54.118365,width:257.801395,height:257.801395}
+    ];
+    const focus = boxes.map((b,i) => rect(g, {...b,height:b.height/5}, i ? rust : teal, i ? 'rgba(189,84,46,.045)' : 'rgba(0,107,114,.045)'));
+    const beams = boxes.map((b,i) => {
+      const e=A.el('line',{x1:b.x,x2:b.x,y1:b.y+2,y2:b.y+b.height/5-2,
+        stroke:i?rust:teal,'stroke-width':2,'stroke-opacity':.46}); g.append(e); return e;
+    });
+    const totals = ['text_6','text_43'].map((id,i) => {
+      const b=find(svg,id).getBBox();
+      return rect(g,{x:b.x-7,y:b.y-4,width:b.width+14,height:b.height+8},i?rust:teal);
+    });
+    const stages = [
+      {at:0,title:'Read the first row',detail:'y₀ = c₁₃; d₁ = 2c₁₂. The highlighted entries are the exact integer readouts.'},
+      {at:.14,title:'Read the second row',detail:'y₁ = 2c₁₂ + c₁₃; d₂ = −2c₁₄.'},
+      {at:.28,title:'Read the third row',detail:'y₂ = c₁₃ − 2c₁₄; d₃ = 2c₂₃.'},
+      {at:.42,title:'Read the fourth row',detail:'y₃ = c₁₃ + 2c₂₃; d₄ = −2c₃₄.'},
+      {at:.56,title:'Read the fifth row',detail:'y₄ = c₁₃ − 2c₃₄; d₅ = 2c₁₂ + 8c₁₃ − 10c₃₄.'},
+      {at:.72,title:'Both panels recover all five coordinates',detail:'The full exact matrices have determinants −16 and −128, respectively.'}
+    ];
+    A.register({figure,svg,title:'Two exact observation matrices',duration:20000,stages,render(p){
+      const complete=p>=.72, row=Math.min(4,Math.floor(p/.14));
+      for(let i=0;i<2;i++){
+        const b=boxes[i], h=b.height/5;
+        attr(focus[i],{y:b.y+(complete?0:row*h),height:complete?b.height:h});
+        visible(beams[i],!complete);
+        if(!complete){
+          const f=A.phase(p,row*.14,row*.14+.115),x=b.x+f*b.width;
+          attr(beams[i],{x1:x,x2:x,y1:b.y+row*h+2,y2:b.y+(row+1)*h-2});
+        }
+        visible(totals[i],complete);
+      }
+    }});
+  }
+
+  function tangentCone() {
+    const figure=figures[2],svg=figure?.querySelector('svg');
+    if(!svg||!path(svg,'line2d_6'))return;
+    const traces=Array.from({length:6},(_,i)=>traced(svg,'line2d_'+(i+1),i===5?rust:teal,3.7));
+    const g=A.overlay(svg);
+    const boxes=Array.from({length:6},(_,i)=>{
+      const b=find(svg,'patch_'+(17+i)).getBBox();
+      return rect(g,{x:b.x-1.5,y:b.y-2,width:b.width+3,height:b.height+4},i===5?rust:teal);
+    });
+    const origin=halo(g,264.87,266.2432,ink,7);
+    const branch=['0','1','2','3','5','∞'];
+    const stages=branch.map((e,i)=>({at:i*.12,title:'Tangent direction e = '+e,
+      detail:i===5?'The branch at infinity has divisor order −5. Its tangent is the vertical line.':'Trace the labeled tangent line through the common origin; this branch has divisor order +1.'}));
+    stages.push({at:.76,title:'Six distinct directions, one common image',detail:'The divisor orders add to zero: 1 + 1 + 1 + 1 + 1 − 5 = 0.'});
+    A.register({figure,svg,title:'Six branches and the divisor balance',duration:22000,stages,render(p){
+      const complete=p>=.76,j=Math.min(5,Math.floor(p/.12));
+      for(let i=0;i<6;i++){
+        const on=complete||i===j;
+        showTrace(traces[i],complete?1:A.phase(p,i*.12,i*.12+.10),on);
+        visible(boxes[i],on);
+      }
+      visible(origin,complete);
+    }});
+  }
+
+  function splitConic() {
+    const figure=figures[3],svg=figure?.querySelector('svg');
+    if(!svg||!path(svg,'line2d_44'))return;
+    const finite=[traced(svg,'line2d_25',teal),traced(svg,'line2d_26',rust)];
+    const reciprocal=[traced(svg,'line2d_43',teal),traced(svg,'line2d_44',rust)];
+    const finitePath=path(svg,'line2d_25'),infinityPath=path(svg,'line2d_43');
+    const finiteLength=finitePath.getTotalLength(),infinityLength=infinityPath.getTotalLength();
+    const g=A.overlay(svg);
+    const xs=[82.306277,172.842024,263.377771,353.913518,444.449265];
+    const rings=xs.map(x=>halo(g,x,144.480938,ink,6));
+    const sixth=halo(g,664.578281,144.480938,rust,7);
+    A.register({figure,svg,title:'Five finite intersections and the sixth at infinity',duration:20000,
+      stages:[
+        {at:0,title:'Follow both curves in the finite chart',detail:'R₊ and R₋ meet at x = −2, −1, 0, 1, 2. The moving points follow the plotted curve equations.'},
+        {at:.55,title:'Use the reciprocal chart s = 1/x',detail:'The second chart resolves the additional intersection at s = 0, the point at infinity.'},
+        {at:.88,title:'All six intersection labels are retained',detail:'Five finite intersections and the single point at infinity belong to the same two rational curves.'}
+      ],render(p){
+        const f=A.phase(p,0,.50),r=A.phase(p,.55,.85);
+        finite.forEach(t=>showTrace(t,f,true));
+        reciprocal.forEach(t=>showTrace(t,r,p>=.55));
+        const x=finitePath.getPointAtLength(finiteLength*f).x;
+        rings.forEach((ring,i)=>visible(ring,x>=xs[i]));
+        const sx=infinityPath.getPointAtLength(infinityLength*r).x;
+        visible(sixth,p>=.55&&sx>=664.578281);
+      }});
+  }
+
+  function physicalMonodromy() {
+    const figure=figures[5],svg=figure?.querySelector('svg');
+    if(!svg||!path(svg,'physical-monodromy-line2d_9'))return;
+    const trace=traced(svg,'physical-monodromy-line2d_9',teal,3.5);
+    const g=A.overlay(svg),b={x:559.384325,y:72,width:203.4,height:203.4},cell=b.width/5;
+    const column=rect(g,{x:b.x+cell,y:b.y,width:cell,height:b.height},rust,'rgba(189,84,46,.04)');
+    const entry=rect(g,{x:b.x+cell+1,y:b.y+1,width:cell-2,height:cell-2},rust);
+    const whole=rect(g,b,teal);
+    A.register({figure,svg,title:'A closed loop and its cycle readout',duration:21000,
+      stages:[
+        {at:0,title:'Follow the archived continuation loop',detail:'The parameter circles s = 4 at t = −1 and returns to its starting point.'},
+        {at:.62,title:'Read column 2 at the endpoint',detail:'In the recorded cycle frame, column 2 gives γ₂ ↦ γ₂ − γ₁.'},
+        {at:.77,title:'Read column 3 at the endpoint',detail:'Column 3 gives γ₃ ↦ γ₃ + 2γ₁; the other three basis cycles are fixed.'},
+        {at:.92,title:'Read the displayed integer transvection',detail:'The displayed matrix satisfies rank(M − I) = 1 and (M − I)² = 0.'}
+      ],render(p){
+        showTrace(trace,A.phase(p,0,.59),true);
+        const active=p>=.62&&p<.92,col=p<.77?1:2,color=col===1?rust:teal;
+        attr(column,{x:b.x+col*cell,stroke:color});
+        attr(entry,{x:b.x+col*cell+1,stroke:color});
+        visible(column,active);visible(entry,active);visible(whole,p>=.92);
+      }});
+  }
+
+  for (const [name, setup] of [
+    ['observation matrices',observationMatrices],['tangent cone',tangentCone],
+    ['split conic',splitConic],['physical monodromy',physicalMonodromy]
+  ]) {
+    try { setup(); } catch (error) { console.warn('Annular motion: '+name+' remains in its static view.',error); }
+  }
+})();
+
+
+/* Annular report: data-faithful tours of the retained quantitative SVG paths. */
+(() => {
+  'use strict';
+  const M = window.AnnularMotion;
+  if (!M) return;
+  const figures = window.AnnularLegacyFigureIds.map(id=>document.getElementById(id));
+  const clamp = x => Math.max(0, Math.min(1, x));
+  function path(svg, id) {
+    const node = M.find(svg, id);
+    if (!node) throw new Error('Missing plotted group: ' + id);
+    const found = node.tagName.toLowerCase() === 'path' ? node : node.querySelector('path');
+    if (!found) throw new Error('Missing plotted path: ' + id);
+    return found;
+  }
+  function trace(svg, id, color, width = 2.8) {
+    return M.pathTrace(path(svg, id), {color, width, mode:'vertices'});
+  }
+  function registration(index, build) {
+    const figure = figures[index];
+    const svg = figure && figure.querySelector('svg');
+    if (!svg) return;
+    try { build(figure, svg); }
+    catch (error) { console.warn('Annular plot animation unavailable for figure ' + index, error); }
+  }
+  function tour(sets, p, reverse) {
+    const casePhase = Math.min(p * sets.length, sets.length - 1e-9);
+    const active = Math.floor(casePhase);
+    const local = casePhase - active;
+    const f = M.phase(local, .09, .84);
+    sets.forEach((pair, index) => pair.forEach(t => {
+      if (index === active) t.render(reverse ? 1 - f : f);
+      else t.hide();
+    }));
+  }
+  function pointsFromPath(node) {
+    const d = node.getAttribute('d') || '';
+    if (/[ACHQSTVZachqstvz]/.test(d.replace(/[eE][-+]?\d+/g, ''))) {
+      throw new Error('Expected an existing M/L plotting polyline');
+    }
+    const values = (d.match(/[-+]?(?:\d*\.\d+|\d+)(?:[eE][-+]?\d+)?/g) || []).map(Number);
+    const points = [];
+    for (let i = 0; i + 1 < values.length; i += 2) points.push({x:values[i], y:values[i+1]});
+    return points;
+  }
+  function vertexFractionAtX(points, x) {
+    if (x <= points[0].x) return 0;
+    if (x >= points[points.length-1].x) return 1;
+    let lo = 0, hi = points.length-1;
+    while (hi - lo > 1) {
+      const mid = (hi + lo) >> 1;
+      if (points[mid].x < x) lo = mid;
+      else hi = mid;
+    }
+    const span = points[hi].x - points[lo].x;
+    return (lo + (span ? (x-points[lo].x)/span : 0)) / (points.length-1);
+  }
+  function energyAxis(svg, tickIds) {
+    // Read the rendered physical axis, independently of the plotted data range.
+    // Exact threshold/checkpoint values use the exact SVG tick coordinates.
+    const anchors = tickIds.map(id => {
+      const tick = M.find(svg, id);
+      const marker = tick && tick.querySelector('use[x]');
+      const label = tick && tick.querySelector('text');
+      const value = label ? Number(label.textContent.trim().replace('−','-')) : NaN;
+      const x = marker ? Number(marker.getAttribute('x')) : NaN;
+      if (!Number.isFinite(value) || !Number.isFinite(x)) throw new Error('Missing physical energy tick: ' + id);
+      return {value, x};
+    }).sort((a,b) => a.value-b.value);
+    return energy => {
+      const exact = anchors.find(a => a.value === energy);
+      if (exact) return exact.x;
+      let index = 0;
+      while (index < anchors.length-2 && energy > anchors[index+1].value) index++;
+      const a = anchors[index], b = anchors[index+1];
+      return a.x + (b.x-a.x)*(energy-a.value)/(b.value-a.value);
+    };
+  }
+
+  registration(4, (figure, svg) => {
+    const colors = ['#006b72', '#bd542e', '#627e9b'];
+    const sets = [['line2d_68','line2d_143'], ['line2d_69','line2d_144'], ['line2d_70','line2d_145']]
+      .map((ids, i) => ids.map(id => trace(svg, id, colors[i])));
+    M.register({figure, svg, title:'Quadratic convergence', duration:24000,
+      stages:[
+        {at:0, title:'k = 2, L = 3 · decreasing q', detail:'Follow the six recorded sample pairs toward the degeneration. The even and odd projections remain synchronized.'},
+        {at:1/3, title:'k = 1.7, L = 2.4 · the same test', detail:'The highlighted pair follows the second recorded component choice. The dashed q² reference stays fixed.'},
+        {at:2/3, title:'k = 3, L = 5 · the third component pair', detail:'Both errors descend along their archived quadratic trends. These quadrature comparisons are numerical checks, as described below.'}
+      ],
+      render(p) { tour(sets, clamp(p), true); }
+    });
+  });
+
+  registration(6, (figure, svg) => {
+    const colors = ['#006b72', '#bd542e', '#253b47'];
+    const sets = [['physical-threshold-line2d_15','physical-threshold-line2d_32'],
+      ['physical-threshold-line2d_16','physical-threshold-line2d_33'],
+      ['physical-threshold-line2d_17','physical-threshold-line2d_34']]
+      .map((ids, i) => ids.map(id => trace(svg, id, colors[i])));
+    M.register({figure, svg, title:'Approaching the physical threshold', duration:24000,
+      stages:[
+        {at:0, title:'t = −1/2 · toward the threshold', detail:'The markers follow paired archived samples toward smaller β. The left axis uses β; the right uses β².'},
+        {at:1/3, title:'t = −1 · compare the rescaled residual', detail:'The absolute coefficient approaches B₀ while the residual divided by β² stays finite. The nearly coincident curves retain their actual positions.'},
+        {at:2/3, title:'t = −3/2 · the third angle', detail:'The tour repeats the same five sample pairs for the third angle. Motion follows the existing plotting segments.'}
+      ],
+      render(p) { tour(sets, clamp(p), true); }
+    });
+  });
+
+  registration(7, (figure, svg) => {
+    const colors = ['#8c9da6', '#006b72', '#bb6538'];
+    const sets = [['line2d_17','line2d_43'], ['line2d_18','line2d_44'], ['line2d_19','line2d_45']]
+      .map((ids, i) => ids.map(id => trace(svg, id, colors[i])));
+    M.register({figure, svg, title:'Finite-energy spectral coefficients', duration:27000,
+      stages:[
+        {at:0, title:'cos χ = 0 · increasing energy', detail:'The two markers scan the same retained energy samples: the ordinary coefficient and the coefficient with its known threshold logarithm removed.'},
+        {at:1/3, title:'cos χ = 1/3 · compare both coefficients', detail:'The highlighted pair follows the middle scattering angle. All plotted curves and interior markers remain visible.'},
+        {at:2/3, title:'cos χ = 2/3 · the third angle', detail:'The curves are numerical evaluations. The separate marked interior values carry the independent rational enclosures described in the caption.'}
+      ],
+      render(p) { tour(sets, clamp(p), false); }
+    });
+  });
+
+  registration(8, (figure, svg) => {
+    // The authored diagnostic is already a complete initial static view.
+    // Register its shared controller here; the quantitative upgrade below
+    // supplies the live stage before the final diagnostic module replaces it.
+    if(svg.dataset.finalVisual==='diagnostic'){
+      M.register({figure,svg,title:'Full period return and quadratic consistency',duration:43000,render(){}});
+      return;
+    }
+    const ids = ['line2d_9', 'line2d_19', 'line2d_30'];
+    const colors = ['#57727f', '#006b72', '#bd542e'];
+    const counts = ids.map(id => pointsFromPath(path(svg, id)).length);
+    if (!counts.every(n => n === counts[0])) throw new Error('Continuation paths no longer have corresponding retained vertices');
+    const traces = ids.map((id, i) => trace(svg, id, colors[i], 3));
+    M.register({figure, svg, title:'One circuit, three responses', duration:17000,
+      stages:[
+        {at:0, title:'Start the recorded circuit', detail:'The three cursors move through corresponding vertices of the retained continuation paths.'},
+        {at:.25, title:'Plumbing, period, and extra coordinate', detail:'The panels stay synchronized by continuation sample order. Their axis scales are different.'},
+        {at:.88, title:'The ordinary period returns; the extra scalar shifts', detail:'At the recorded endpoint the first two paths close, while the extra coordinate ends at −12πi. The replay then begins again.'}
+      ],
+      render(p) {
+        const f = M.phase(clamp(p), .04, .88);
+        traces.forEach(t => t.render(f));
+      }
+    });
+  });
+
+  registration(9, (figure, svg) => {
+    const ids = ['line2d_23','line2d_24','line2d_25','line2d_55','line2d_56','line2d_57'];
+    const colors = ['#8c9da6','#bb6538','#006b72','#8c9da6','#bb6538','#006b72'];
+    const physicalX = [energyAxis(svg, ['xtick_1','xtick_2','xtick_3','xtick_4','xtick_5','xtick_6']),
+      energyAxis(svg, ['xtick_7','xtick_8','xtick_9','xtick_10','xtick_11','xtick_12'])];
+    const curves = ids.map((id, i) => ({
+      points:pointsFromPath(path(svg, id)),
+      trace:trace(svg, id, colors[i], i % 3 === 2 ? 3.3 : 2.5)
+    }));
+    function energyAt(p) {
+      if (p < .05) return 4;
+      if (p < .30) return 4 + 5*M.phase(p,.05,.30);
+      if (p < .40) return 9;
+      if (p < .57) return 9 + 3*M.phase(p,.40,.57);
+      if (p < .67) return 12;
+      if (p < .94) return 12 + 8*M.phase(p,.67,.94);
+      return 20;
+    }
+    M.register({figure, svg, title:'How the additional channels change the observable', duration:25000,
+      stages:[
+        {at:0, title:'From s = 4M · the two-particle region', detail:'Both panels scan the same energy. The grey two-particle curve and teal total coincide before the new channels open.'},
+        {at:.30, title:'s = 9M · the three-particle threshold', detail:'The tour pauses at the threshold where the rust contribution begins. The shaded region marks the energies above it.'},
+        {at:.40, title:'Beyond the new threshold', detail:'The rust contribution separates the complete teal result from the grey two-particle contribution.'},
+        {at:.57, title:'s = 12M · the independent transport check', detail:'The tour pauses at the energy of the open markers, which record the independent full-system transport.'},
+        {at:.67, title:'All channels through s = 20M', detail:'Grey, rust, and teal retain their original numerical values. The moving cursors follow the published plotting segments.'},
+        {at:.94, title:'The complete finite-energy picture', detail:'The entire plotted interval remains in view. These numerical curves retain the accuracy qualifications in the caption.'}
+      ],
+      render(p) {
+        const energy = energyAt(clamp(p));
+        curves.forEach((curve, index) => {
+          const pts = curve.points;
+          const x = physicalX[Math.floor(index/3)](energy);
+          curve.trace.render(vertexFractionAtX(pts,x));
+        });
+      }
+    });
+  });
+})();
+
+
+/* Coupled continuation: the same archived sample drives every part of the plate. */
+(() => {
+  'use strict';
+  const A=window.AnnularMotion;if(!A)return;
+  const data=JSON.parse(document.getElementById('annular-path-data').textContent);
+  const samples=data.samples, e=A.el;
+  const ink='#18323e',teal='#006f75',rust='#bd542e',gold='#aa8046',slate='#718b95',muted='#627a80';
+  const colors=[slate,teal,rust];
+  const svg=e('svg',{viewBox:'0 0 1080 594',role:'img','aria-label':'Linked numerical continuation: inspect the plumbing angle, ordinary-period closure, and three cycle-dependent additive shifts at the same archived sample.'});
+  svg.append(e('title',{},'The same circuit, three kinds of memory'));
+  const text=(x,y,value,size=12,color=ink,extra={})=>{const n=e('text',{x,y,'font-size':size,fill:color,...extra},value);svg.append(n);return n;};
+  const line=(x1,y1,x2,y2,color='#d8e3dd',width=1,extra={})=>{const n=e('line',{x1,y1,x2,y2,stroke:color,'stroke-width':width,...extra});svg.append(n);return n;};
+  const circle=(x,y,r,color,fill='none',width=1)=>{const n=e('circle',{cx:x,cy:y,r,stroke:color,fill,'stroke-width':width});svg.append(n);return n;};
+  const path=(d,color,width=2,opacity=1)=>{const n=e('path',{d,stroke:color,fill:'none','stroke-width':width,'stroke-linecap':'round','stroke-linejoin':'round',opacity});svg.append(n);return n;};
+  const fmt=(v,d=4)=>Math.abs(v)<1e-11?'0':Number(v.toPrecision(d)).toString().replace('-','−');
+  const complex=z=>{
+    if(Math.abs(z[1])<1e-11)return fmt(z[0],6);
+    if(Math.abs(z[0])<1e-11)return fmt(z[1],6)+'i';
+    return fmt(z[0],6)+(z[1]<0?' − ':' + ')+fmt(Math.abs(z[1]),6)+'i';
+  };
+  const scientific=v=>{
+    if(v===0)return '0';if(v>=.001&&v<1000)return fmt(v,4);
+    const [m,p]=v.toExponential(2).split('e'),sup={'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹','-':'⁻','+':''};
+    return m+' × 10'+p.split('').map(c=>sup[c]||c).join('');
+  };
+  const poly=pts=>pts.map((v,i)=>(i?'L':'M')+v[0].toFixed(4)+','+v[1].toFixed(4)).join(' ');
+  const interpolate=(xs,p)=>{const n=p*(xs.length-1),i=Math.min(xs.length-2,Math.floor(n)),u=n-i;return {i,u,value:xs[i].map((v,j)=>v+u*(xs[i+1][j]-v))};};
+  const dots=[],trails=[],full=[],coordinates=[];
+  text(30,29,'01   PARAMETER',11,teal,{'font-weight':700,'letter-spacing':1.3});
+  text(357,29,'02   ORDINARY PERIOD',11,teal,{'font-weight':700,'letter-spacing':1.3});
+  text(690,29,'03   ADDITIVE COORDINATE',11,teal,{'font-weight':700,'letter-spacing':1.3});
+  text(30,51,'One positive circuit',17,ink,{'font-weight':600});
+  text(357,51,'A return in the period plane',17,ink,{'font-weight':600});
+  text(690,51,'Three cycle frames, one clock',17,ink,{'font-weight':600});
+  line(328,22,328,353);line(659,22,659,353);
+  const qcenter=[169,202],qr=104;
+  circle(...qcenter,qr,'#c5d8ce','#f3f7ef',1);circle(...qcenter,67,'#d5e1d6','#fffefb',1);
+  const radial=line(...qcenter,qcenter[0]+qr,qcenter[1],gold,1.4,{'stroke-dasharray':'3 4'});
+  for(let k=0;k<32;k++){
+    const a=2*Math.PI*k/32,r1=qr+5,r2=qr+(k%8===0?13:9);
+    line(qcenter[0]+r1*Math.cos(a),qcenter[1]-r1*Math.sin(a),qcenter[0]+r2*Math.cos(a),qcenter[1]-r2*Math.sin(a),'#b6c9c1',k%8===0?1.4:.7);
+  }
+  text(293,207,'0',11,muted);text(169,76,'π/2',11,muted,{'text-anchor':'middle'});text(41,207,'π',11,muted);text(169,338,'3π/2',11,muted,{'text-anchor':'middle'});
+  text(169,187,'θ / 2π',12,muted,{'text-anchor':'middle'});
+  const turn=text(169,217,'1.000',28,teal,{'text-anchor':'middle','font-variant-numeric':'tabular-nums'});
+  text(169,238,'turn',11,muted,{'text-anchor':'middle'});
+  const periodMap=z=>[491+108*z[0],202-108*z[1]];
+  for(const v of [-1,0,1]){
+    line(376,202-108*v,606,202-108*v,v===0?'#c2d3c9':'#e7ede6');
+    line(491+108*v,87,491+108*v,317,v===0?'#c2d3c9':'#e7ede6');
+    if(v)text(491+108*v,334,String(v),10,muted,{'text-anchor':'middle'});
+  }
+  text(606,350,'Re P/P₀',11,muted,{'text-anchor':'end'});text(377,78,'Im P/P₀',11,muted);
+  const projectionX=line(491,202,491,202,teal,1,{'stroke-dasharray':'3 4',opacity:.5});
+  const projectionY=line(491,202,491,202,teal,1,{'stroke-dasharray':'3 4',opacity:.5});
+  const gapLine=line(599,202,599,202,gold,1.6,{'stroke-dasharray':'5 4'});
+  circle(599,202,6,gold,'#fffefb',1.5);text(607,189,'P₀',11,gold);
+  const vals=samples.flatMap(s=>s.a.map(z=>z.map(v=>v/(2*Math.PI))));
+  const xmin=Math.floor(Math.min(0,...vals.map(z=>z[0])))-1,xmax=Math.ceil(Math.max(0,...vals.map(z=>z[0])))+1;
+  const ymin=Math.floor(Math.min(...vals.map(z=>z[1])))-1,ymax=Math.ceil(Math.max(...vals.map(z=>z[1])))+1;
+  const am=z=>[705+(z[0]/(2*Math.PI)-xmin)/(xmax-xmin)*337,323-(z[1]/(2*Math.PI)-ymin)/(ymax-ymin)*239];
+  const origin=am([0,0]);
+  for(let k=0;k<=4;k++){
+    const y=84+k*239/4;line(705,y,1042,y,'#e7ede6');text(697,y+4,fmt(ymax-k*(ymax-ymin)/4,3),10,muted,{'text-anchor':'end'});
+  }
+  line(origin[0],84,origin[0],323,'#bdcfc6',1);line(705,origin[1],1042,origin[1],'#bdcfc6',1);
+  text(704,78,'Im a / 2π',11,muted);text(1042,350,'Re a / 2π',11,muted,{'text-anchor':'end'});
+  for(let k=0;k<=2;k++){const x=705+k*337/2; text(x,338,fmt(xmin+k*(xmax-xmin)/2,3),10,muted,{'text-anchor':'middle'});}
+  const maps=[z=>[qcenter[0]+qr*z[0]/.1,qcenter[1]-qr*z[1]/.1],periodMap,am,am,am];
+  const arrays=[samples.map(s=>s.q),samples.map(s=>s.period),...data.cases.map((c,j)=>samples.map(s=>s.a[j]))];
+  const traceColors=[teal,teal,...colors];
+  arrays.forEach((zs,i)=>{
+    const pts=zs.map(maps[i]);coordinates.push(pts);
+    full.push(path(poly(pts),traceColors[i],1.4,.2));
+    trails.push(path(poly(pts),traceColors[i],i<2?2.7:2.2,.85));
+    dots.push(circle(...pts[0],i<2?5:4.5,'#fffefb',traceColors[i],1.5));
+  });
+  for(const [h,label] of [[0,'0'],[1,'−6i'],[2,'−12i']]){
+    const xy=am([0,-12*Math.PI*h]);circle(...xy,5.7,colors[h],'#fffefb',1.2);
+    text(xy[0]+10,xy[1]+4,label,11,colors[h]);
+  }
+  const clickTarget=circle(...qcenter,qr+17,'transparent','transparent',0);clickTarget.style.cursor='crosshair';
+  line(28,366,1050,366,'#cadacf');
+  text(30,389,'PLUMBING PARAMETER',10,muted,{'letter-spacing':1.1});
+  const qRead=text(30,415,'q = 0.1 + 0i',17,ink,{'font-variant-numeric':'tabular-nums'});
+  text(357,389,'DISTANCE TO ORDINARY RETURN',10,muted,{'letter-spacing':1.05});
+  const gapRead=text(357,415,'|P/P₀ − 1| = 0',17,ink,{'font-variant-numeric':'tabular-nums'});
+  text(690,389,'SELECTED ADDITIVE COORDINATE',10,muted,{'letter-spacing':1.05});
+  const aRead=text(690,415,'a = 0',17,ink,{'font-variant-numeric':'tabular-nums'});
+  line(28,436,1050,436,'#cadacf');
+  text(30,463,'Cycle frame',11,muted);text(362,463,'h(C)',11,muted);text(463,463,'Predicted endpoint',11,muted);text(758,463,'Recorded endpoint error',11,muted);
+  const names=['Adapted','Mixed','Level-two shear'],select=document.getElementById('cycle-choice');
+  let selected=data.cases.findIndex(c=>c.id===select.value);if(selected<0)selected=1;
+  const selection=e('rect',{x:25,y:480+selected*28,width:1025,height:28,rx:3,fill:'#edf4e9'});svg.append(selection);
+  const errorLabels=[];
+  names.forEach((name,i)=>{
+    const y=484+i*28;
+    const g=e('g',{'role':'button','tabindex':'0','aria-label':'Inspect '+name+' cycle frame'});g.style.cursor='pointer';
+    g.append(e('rect',{x:28,y:y-15,width:310,height:27,fill:'transparent'}));
+    g.append(e('circle',{cx:38,cy:y-3,r:3.5,fill:colors[i]}),e('text',{x:51,y,'font-size':13,fill:colors[i],'font-weight':600},name));
+    svg.append(g);
+    const choose=()=>{select.value=data.cases[i].id;select.dispatchEvent(new Event('change',{bubbles:true}));};
+    g.addEventListener('click',choose);g.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();choose();}});
+    text(374,y,String(data.cases[i].h),13,ink,{'text-anchor':'middle'});
+    text(463,y,i===0?'0':i===1?'−12πi':'−24πi',14,colors[i]);
+    const endpoint=samples.at(-1).a[i],error=Math.hypot(endpoint[0],endpoint[1]+12*Math.PI*data.cases[i].h);
+    errorLabels.push(text(758,y,scientific(error),12,muted,{'font-variant-numeric':'tabular-nums'}));
+  });
+  text(30,577,'501 integrated samples • a is reinitialized at each replay • click the ring to inspect θ',11,muted);
+  text(1045,577,'Δa = −12πi h(C)',14,ink,{'text-anchor':'end','font-family':'Georgia,serif'});
+  let control;
+  function render(p){
+    const f=A.phase(p,.04,.86),s=interpolate(arrays[0],f);turn.textContent=f.toFixed(3);
+    arrays.forEach((zs,i)=>{
+      const item=interpolate(zs,f),cur=maps[i](item.value);
+      const pts=coordinates[i].slice(0,item.i+1).concat([cur]);trails[i].setAttribute('d',poly(pts));
+      dots[i].setAttribute('cx',cur[0]);dots[i].setAttribute('cy',cur[1]);
+      if(i>=2){const picked=i-2===selected;trails[i].setAttribute('stroke-width',picked?3:1.7);trails[i].setAttribute('opacity',picked?1:.5);dots[i].setAttribute('r',picked?5.7:3.7);}
+      if(i===0){radial.setAttribute('x2',cur[0]);radial.setAttribute('y2',cur[1]);}
+      if(i===1){
+        projectionX.setAttribute('x1',cur[0]);projectionX.setAttribute('x2',cur[0]);projectionX.setAttribute('y1',202);projectionX.setAttribute('y2',cur[1]);
+        projectionY.setAttribute('x1',491);projectionY.setAttribute('x2',cur[0]);projectionY.setAttribute('y1',cur[1]);projectionY.setAttribute('y2',cur[1]);
+        gapLine.setAttribute('x2',cur[0]);gapLine.setAttribute('y2',cur[1]);
+        gapRead.textContent='|P/P₀ − 1| = '+scientific(Math.hypot(item.value[0]-1,item.value[1]));
+      }
+    });
+    qRead.textContent='q = '+complex(s.value);
+    aRead.textContent='a ≈ '+complex(interpolate(arrays[2+selected],f).value);
+    aRead.setAttribute('fill',colors[selected]);selection.setAttribute('y',465+selected*28);
+    errorLabels.forEach((n,i)=>n.setAttribute('fill',i===selected?colors[i]:muted));
+  }
+  control=A.upgrade(window.AnnularFigureIndex("interactive-monodromy"),{svg,title:'The same circuit, three kinds of memory',duration:22000,
+    stages:[
+      {at:0,label:'Initialize',title:'Initialize the same recorded circuit',detail:'One sample index drives q, the reference period, and all three cycle frames. Each replay starts at a = 0.'},
+      {at:.25,label:'Link the planes',title:'The same parameter links every plane',detail:'The crosshairs and return vector expose the ordinary period’s position while all three additive trajectories advance.'},
+      {at:.52,label:'Compare frames',title:'Changing cycles changes the additive response',detail:'Select a cycle frame to emphasize its path and exact predicted endpoint. The other two remain available for comparison.'},
+      {at:.86,label:'Read the return',title:'Hold the return and compare the shifts',detail:'The ordinary period closes numerically. The additive endpoints agree with 0, −12πi and −24πi to the recorded numerical errors.'}
+    ],render});
+  select.addEventListener('change',()=>{selected=data.cases.findIndex(c=>c.id===select.value);control.repaint();});
+  clickTarget.addEventListener('click',event=>{
+    const point=new DOMPoint(event.clientX,event.clientY).matrixTransform(svg.getScreenCTM().inverse());
+    let angle=Math.atan2(qcenter[1]-point.y,point.x-qcenter[0]);if(angle<0)angle+=2*Math.PI;
+    control.seek(.04+.82*angle/(2*Math.PI));
+  });
+})();
+
+
+/* Exact readout and endpoint-action theaters. Mathematical values come from the
+   retained report; interpolated arrows explain the displayed linear maps. */
+(() => {
+  'use strict';
+  const A=window.AnnularMotion;
+  if(!A||!A.upgrade)return;
+  const C={paper:'#fffefb',ink:'#18323e',muted:'#657b81',rule:'#d9e4df',teal:'#006f75',rust:'#bd542e',gold:'#b18b4f',blue:'#527e9b',pale:'#edf4ef'};
+  const colors=[C.teal,C.gold,C.rust,C.blue,C.ink];
+  const sub=['₀','₁','₂','₃','₄','₅'];
+  const E=(tag,a={},s)=>A.el(tag,a,s);
+  const attr=(n,a)=>{for(const[k,v]of Object.entries(a))n.setAttribute(k,String(v));};
+  const T=(g,x,y,s,size=14,color=C.ink,weight=400,anchor='start')=>{const n=E('text',{x,y,fill:color,'font-size':size,'font-weight':weight,'text-anchor':anchor},s);g.append(n);return n;};
+  const L=(g,x1,y1,x2,y2,color=C.rule,width=1,dash)=>{const n=E('line',{x1,y1,x2,y2,stroke:color,'stroke-width':width});if(dash)n.setAttribute('stroke-dasharray',dash);g.append(n);return n;};
+  const rect=(g,x,y,width,height,fill,stroke='none',radius=0)=>{const n=E('rect',{x,y,width,height,fill,stroke,rx:radius});g.append(n);return n;};
+  const group=(g,a={})=>{const n=E('g',a);g.append(n);return n;};
+  const smooth=t=>t*t*(3-2*t);
+  function plate(id,label,height){
+    const svg=E('svg',{viewBox:`0 0 1040 ${height}`,role:'img','aria-label':label,'class':'matrix-theater-svg','font-family':'system-ui,-apple-system,Segoe UI,sans-serif'});
+    svg.append(E('title',{},label));rect(svg,0,0,1040,height,C.paper);
+    const defs=E('defs');svg.append(defs);
+    const grad=E('linearGradient',{id:id+'-wash',x1:'0',y1:'0',x2:'1',y2:'1'});
+    grad.append(E('stop',{offset:'0','stop-color':'#f3f8f3'}),E('stop',{offset:'1','stop-color':'#fffefb'}));defs.append(grad);
+    rect(svg,0,0,1040,61,`url(#${id}-wash)`);L(svg,38,61,1002,61);
+    return svg;
+  }
+  function bracket(g,x,y,w,h,color=C.ink){
+    const d=`M${x+7},${y} H${x} V${y+h} H${x+7} M${x+w-7},${y} H${x+w} V${y+h} H${x+w-7}`;
+    const n=E('path',{d,fill:'none',stroke:color,'stroke-width':1.6});g.append(n);return n;
+  }
+  function matrix(g,data,x,y,cell,rowLabels,columnLabels){
+    const w=cell*5,rows=[],entries=[];
+    rect(g,x-4,y-5,w+8,w+10,C.paper);
+    const focus=rect(g,x-2,y-2,w+4,cell+4,C.pale,'none',3);
+    for(let j=0;j<5;j++)T(g,x+(j+.5)*cell,y-16,columnLabels[j],13,C.muted,500,'middle');
+    for(let i=0;i<5;i++){
+      rows.push(T(g,x-21,y+(i+.5)*cell+5,rowLabels[i],13,C.muted,500,'end'));
+      entries[i]=[];
+      for(let j=0;j<5;j++){
+        const b=rect(g,x+j*cell+5,y+i*cell+5,cell-10,cell-10,'none','none',3);
+        const n=T(g,x+(j+.5)*cell,y+(i+.5)*cell+6,String(data[i][j]).replace('-','−'),18,data[i][j]?C.ink:'#aebcb9',data[i][j]?550:400,'middle');
+        entries[i][j]={text:n,back:b};
+      }
+    }
+    bracket(g,x-8,y-5,w+16,w+10);
+    return {x,y,cell,focus,rows,entries};
+  }
+  function setMatrix(m,data,active=-1,focusColor=C.teal){
+    attr(m.focus,{y:m.y+Math.max(active,0)*m.cell-2,fill:active>=0?C.pale:'none'});
+    m.rows.forEach((n,i)=>attr(n,{fill:i===active?focusColor:C.muted,'font-weight':i===active?700:400}));
+    for(let i=0;i<5;i++)for(let j=0;j<5;j++){
+      const v=data[i][j],a=i===active&&v!==0;
+      m.entries[i][j].text.textContent=String(v).replace('-','−');
+      attr(m.entries[i][j].text,{fill:a?colors[j]:v?C.ink:'#afbfba','font-weight':a?750:v?550:400});
+      attr(m.entries[i][j].back,{fill:a?colors[j]:'none','fill-opacity':.09});
+    }
+  }
+  const R=[[0,1,0,0,0],[2,1,0,0,0],[0,1,-2,0,0],[0,1,0,2,0],[0,1,0,0,-2]];
+  const Z=[[2,0,0,0,0],[0,0,-2,0,0],[0,0,0,2,0],[0,0,0,0,-2],[2,8,0,0,-10]];
+  const M=[[1,-1,2,0,0],[0,1,0,0,0],[0,0,1,0,0],[0,0,0,1,0],[0,0,0,0,1]];
+  const coordinates=['c₁₂','c₁₃','c₁₄','c₂₃','c₃₄'];
+  function term(value,name,first){
+    const sign=value<0?(first?'−':' − '):(first?'':' + ');
+    return sign+(Math.abs(value)===1?'':Math.abs(value))+name;
+  }
+  function terms(row,limit=5){let s='',count=0;row.forEach((v,j)=>{if(v&&count++<limit)s+=term(v,coordinates[j],!s);});return s;}
+  function showDotProduct(node,lhs,row,count){
+    const key=lhs+':'+row.join(',');
+    if(node.dataset.equation!==key){
+      node.replaceChildren(E('tspan',{},lhs+' = '));
+      let first=true;
+      row.forEach((value,j)=>{if(value){node.append(E('tspan',{'data-term':'true',fill:colors[j]},term(value,coordinates[j],first)));first=false;}});
+      node.dataset.equation=key;
+    }
+    [...node.querySelectorAll('[data-term]')].forEach((n,j)=>n.setAttribute('opacity',j<count?'1':'.30'));
+  }
+  function curvePoint(a,b,c,d,t){const u=1-t;return [u*u*u*a[0]+3*u*u*t*b[0]+3*u*t*t*c[0]+t*t*t*d[0],u*u*u*a[1]+3*u*u*t*b[1]+3*u*t*t*c[1]+t*t*t*d[1]];}
+  function observation(){
+    const svg=plate('readout-theater','Exact coefficient readout, row elimination, and coordinate reconstruction',648);
+    T(svg,38,37,'One coefficient vector. Two routes to complete recovery.',22,C.ink,650);
+    T(svg,1002,36,'EXACT INTEGER ARITHMETIC',10.5,C.teal,650,'end');
+    const flow=group(svg),matrixLayer=group(svg);
+    const headingL=T(svg,100,91,'R · separating-loop measurements',14,C.teal,650);
+    const headingR=T(svg,650,91,'Z · zero-winding measurements',14,C.rust,650);
+    const left=matrix(matrixLayer,R,100,134,42,['y₀','y₁','y₂','y₃','y₄'],coordinates);
+    const right=matrix(matrixLayer,Z,650,134,42,['d₁','d₂','d₃','d₄','d₅'],coordinates);
+    const central=group(svg);
+    T(central,493,100,'SAME UNKNOWN VECTOR',10,C.muted,600,'middle');
+    const nodes=coordinates.map((name,j)=>{
+      const y=145+j*43;
+      const ring=E('circle',{cx:493,cy:y,r:17,fill:C.paper,stroke:colors[j],'stroke-width':1.1});central.append(ring);
+      const text=T(central,493,y+4.5,name,12,colors[j],600,'middle');return{ring,text,y};
+    });
+    const streams=[R,Z].map((data,k)=>coordinates.map((_,j)=>{
+      const path=E('path',{fill:'none',stroke:colors[j],'stroke-width':1.2,'stroke-opacity':.18});
+      const dot=E('circle',{r:4,fill:colors[j],stroke:C.paper,'stroke-width':1.4});flow.append(path,dot);return{path,dot};
+    }));
+    L(svg,38,373,1002,373);
+    const readTitleL=T(svg,62,399,'EXTRACT THE ACTIVE ROW',10,C.muted,650);
+    const readTitleR=T(svg,596,399,'EXTRACT THE ACTIVE ROW',10,C.muted,650);
+    const readL=T(svg,62,430,'y₀ = c₁₃',22,C.teal,550),readR=T(svg,596,430,'d₁ = 2c₁₂',22,C.rust,550);
+    const ruleL=T(svg,62,452,'',12,C.muted),ruleR=T(svg,596,452,'',12,C.muted);
+    L(svg,38,467,1002,467);
+    T(svg,62,491,'RECOVER THE COEFFICIENTS',10,C.muted,650);
+    const recoverR=['c₁₃ = y₀','c₁₂ = (y₁ − y₀)/2','c₁₄ = (y₀ − y₂)/2','c₂₃ = (y₃ − y₀)/2','c₃₄ = (y₀ − y₄)/2'];
+    const recoverZ=['c₁₂ = d₁/2','c₁₄ = −d₂/2','c₂₃ = d₃/2','c₃₄ = −d₄/2','c₁₃ = (d₅ − d₁ − 5d₄)/8'];
+    const recoveryPositions=[[[62,516],[270,516],[62,543],[270,543],[62,570]],[[596,516],[802,516],[596,543],[802,543],[596,570]]];
+    const recovery=[recoverR,recoverZ].map((list,k)=>list.map((s,j)=>{
+      const [x,y]=recoveryPositions[k][j];
+      const num=T(svg,x-17,y,String(j+1),10,C.muted,500,'end');
+      const text=T(svg,x,y,s,13.5,k?C.rust:C.teal,500);return{text,num};
+    }));
+    L(svg,38,597,1002,597);
+    T(svg,62,624,'Original R: det = −16  ·  ‖R⁻¹‖∞ = 1',14,C.teal,550);
+    T(svg,596,624,'Original Z: det = −128  ·  ‖Z⁻¹‖∞ = 7/8',14,C.rust,550);
+    const lastR=R.map(row=>row.slice()),lastZ=Z.map(row=>row.slice());
+    for(let i=1;i<5;i++)lastR[i][1]=0;lastZ[4][0]=0;lastZ[4][4]=0;
+    const stageTitles=['Anchor the first coordinates','Build the second readout','Resolve the next coefficient','Read the fourth independent direction','Complete the fifth measurement','Cancel the shared terms exactly','Recover the entire coefficient vector'];
+    A.upgrade(window.AnnularFigureIndex("annular-scientific-figure-2"),{svg,title:'How five readouts recover five coordinates',duration:32000,
+      stages:[
+        {at:0,title:stageTitles[0],detail:'The same five unknown coefficients feed both exact matrices. Colored connections identify the nonzero terms of each selected row.'},
+        {at:.13,title:stageTitles[1],detail:'Each measured output is the displayed row dotted with c. The formulas below show how already-read outputs recover the next coefficient.'},
+        {at:.26,title:stageTitles[2],detail:'Signs and integer weights are retained exactly; the flow traces which coefficients each row can see.'},
+        {at:.39,title:stageTitles[3],detail:'The next readout exposes another coefficient while reusing the established reference output.'},
+        {at:.52,title:stageTitles[4],detail:'The final zero-winding row mixes three coefficients. Its shared terms can be removed using d₁ and d₄.'},
+        {at:.65,title:stageTitles[5],detail:'Subtract y₀ from the other R outputs; replace d₅ by d₅ − d₁ − 5d₄. The displayed matrices change only at these exact row operations.'},
+        {at:.84,title:stageTitles[6],detail:'Every coefficient now has an explicit recovery formula. The two original observation matrices have nonzero determinants −16 and −128.'}
+      ],render(p){
+        const elimination=p>=.65,complete=p>=.84;
+        const row=elimination?4:Math.min(4,Math.floor(p/.13));
+        const local=elimination?1:(p-row*.13)/.13;
+        const erased=Math.floor(A.phase(p,.65,.82)*4);
+        const rd=R.map(r=>r.slice());for(let i=1;i<=erased;i++)rd[i][1]=0;
+        const zd=elimination&&p>=.76?lastZ:Z;
+        setMatrix(left,complete?lastR:rd,complete?-1:elimination?Math.min(4,Math.max(1,erased+1)):row,C.teal);setMatrix(right,zd,complete?-1:row,C.rust);
+        left.rows.forEach((n,i)=>{n.textContent='y'+sub[i]+(i>0&&i<=erased?' − y₀':'');});
+        right.rows.forEach((n,i)=>{n.textContent=i===4&&p>=.76?'d₅−d₁−5d₄':'d'+sub[i+1];});
+        headingL.textContent=elimination?'R after exact row differences':'R · separating-loop measurements';
+        headingR.textContent=elimination?'Z after exact row differences':'Z · zero-winding measurements';
+        for(let k=0;k<2;k++){
+          const data=k?Z:R,nonzero=data[row].map((v,j)=>v?j:-1).filter(j=>j>=0);
+          for(let j=0;j<5;j++){
+            const stream=streams[k][j],on=!elimination&&data[row][j]!==0;
+            stream.path.style.opacity=on?'1':'0';stream.dot.style.opacity=on?'1':'0';
+            if(!on)continue;
+            const order=nonzero.indexOf(j),f=smooth(A.phase(local,.08+order*.15,.49+order*.15));
+            const sx=k?511:475,ex=k?638:322,ey=134+(row+.5)*42+(order-(nonzero.length-1)/2)*6;
+            const a=[sx,nodes[j].y],b=[k?565:425,nodes[j].y],c=[k?595:380,ey],d=[ex,ey];
+            attr(stream.path,{d:`M${a} C${b} ${c} ${d}`,'stroke-opacity':f>=1?.16:.42});
+            const point=curvePoint(a,b,c,d,f);attr(stream.dot,{cx:point[0],cy:point[1]});
+            if(f>=1)stream.dot.style.opacity='0';
+          }
+          const count=Math.max(1,Math.ceil(A.phase(local,.06,.81)*nonzero.length));
+          const read=k?readR:readL;
+          if(!elimination)showDotProduct(read,k?'d'+sub[row+1]:'y'+sub[row],data[row],count);
+          recovery[k].forEach((rec,j)=>{const seen=elimination||j<row||(j===row&&local>.68);attr(rec.text,{opacity:seen?1:.18,'font-weight':j===row&&!elimination?700:500});attr(rec.num,{opacity:seen?1:.25});});
+        }
+        nodes.forEach((node,j)=>{const active=complete||(!elimination&&(R[row][j]||Z[row][j]));attr(node.ring,{fill:active?colors[j]:C.paper,'fill-opacity':active?.09:1,'stroke-width':active?2:1});});
+        if(elimination){readTitleL.textContent='EXACT ROW DIFFERENCES';readTitleR.textContent='EXACT ROW DIFFERENCE';readL.textContent='yᵢ − y₀ = Rᵢc − R₀c';readR.textContent='d₅ − d₁ − 5d₄ = 8c₁₃';delete readL.dataset.equation;delete readR.dataset.equation;ruleL.textContent='i = 1, 2, 3, 4 · shared c₁₃ term cancels';ruleR.textContent='The c₁₂ and c₃₄ contributions cancel.';}
+        else{readTitleL.textContent='EXTRACT THE ACTIVE ROW';readTitleR.textContent='EXTRACT THE ACTIVE ROW';ruleL.textContent='c = (c₁₂, c₁₃, c₁₄, c₂₃, c₃₄)ᵀ';ruleR.textContent='Conjugate-loop pairing cancels modular winding.';}
+      }});
+  }
+  function vectorArrow(g,color,width=2.6,dash){
+    const line=E('line',{stroke:color,'stroke-width':width,'stroke-linecap':'round'}),head=E('path',{fill:color});
+    if(dash)line.setAttribute('stroke-dasharray',dash);g.append(line,head);
+    return {line,head,set(x1,y1,x2,y2){attr(line,{x1,y1,x2,y2});const dx=x2-x1,dy=y2-y1,len=Math.hypot(dx,dy)||1,ux=dx/len,uy=dy/len;head.setAttribute('d',`M${x2},${y2} L${x2-9*ux+3.5*uy},${y2-9*uy-3.5*ux} L${x2-9*ux-3.5*uy},${y2-9*uy+3.5*ux} Z`);}};
+  }
+  function shearPlane(svg,cx,cy,unit,k,color,label){
+    const g=group(svg),project=(x,y)=>[cx+unit*x,cy-unit*y];
+    const xmin=-1.6,xmax=3;
+    for(let x=-1;x<=2;x++)L(g,...project(x,-.1),...project(x,1.65),'#e9eeea',1);
+    for(let y=0;y<=1;y++)L(g,...project(xmin,y),...project(xmax,y),'#e9eeea',1);
+    L(g,...project(xmin,0),...project(xmax,0),'#a8bbb7',1.1);L(g,...project(0,-.18),...project(0,1.65),'#a8bbb7',1.1);
+    const ghost=E('polygon',{points:[project(0,0),project(1,0),project(1,1),project(0,1)].map(v=>v.join(',')).join(' '),fill:'#e7eeeb','fill-opacity':.33,stroke:'#9aafab','stroke-width':1,'stroke-dasharray':'4 4'});g.append(ghost);
+    const area=E('polygon',{fill:color,'fill-opacity':.10,stroke:color,'stroke-opacity':.25,'stroke-width':1});g.append(area);
+    const e1=vectorArrow(g,C.gold,2.2);e1.set(...project(0,0),...project(1,0));
+    const before=vectorArrow(g,'#b4c2be',1.8,'4 4');before.set(...project(0,0),...project(0,1));
+    const after=vectorArrow(g,color,3),displacement=vectorArrow(g,C.gold,2.3);
+    T(g,cx+unit+9,cy+17,'γ₁',13,C.gold,650);T(g,cx+9,cy-unit-12,label,13,C.muted,500);
+    T(g,cx+unit*k+(k<0?-6:8),cy-unit-12,k<0?'γ₂ − γ₁':'γ₃ + 2γ₁',13,color,650,k<0?'end':'start');
+    const amount=T(g,cx+unit*k*.5,cy-unit-29,k<0?'−γ₁':'+2γ₁',12,C.gold,650,'middle');
+    const origin=E('circle',{cx,cy,r:2.7,fill:C.ink});g.append(origin);
+    return {render(f){const s=k*f;area.setAttribute('points',[project(0,0),project(1,0),project(1+s,1),project(s,1)].map(v=>v.join(',')).join(' '));after.set(...project(0,0),...project(s,1));displacement.set(...project(0,1),...project(s,1));const show=f>.025;displacement.line.style.opacity=displacement.head.style.opacity=show?'1':'0';amount.style.opacity=f>.9?'1':'.18';}};
+  }
+  function monodromy(){
+    const svg=plate('monodromy-theater','Physical parameter loop, its integer cycle matrix, and the two shared-direction cycle shears',682);
+    T(svg,38,37,'The parameter returns. Its transported cycle frame changes.',22,C.ink,650);
+    T(svg,1002,36,'LOOP → MATRIX → CYCLE ACTION',10,C.teal,650,'end');
+    T(svg,44,91,'1  Continue around the node',14,C.teal,650);
+    T(svg,415,91,'2  Compare the endpoint frame',14,C.teal,650);
+    T(svg,750,91,'3  Read the integer action',14,C.teal,650);
+    const cx=188,cy=228,r=89;
+    L(svg,70,cy,307,cy,'#cbd7d2');L(svg,cx,112,cx,344,'#cbd7d2');
+    [-1,0,1].forEach(k=>{T(svg,cx+k*r,cy+112,(4+.2*k).toFixed(1),11,C.muted,400,'middle');L(svg,cx+k*r,cy-3,cx+k*r,cy+3,C.muted);if(k)T(svg,91,cy-k*r+4,(.2*k).toFixed(1),11,C.muted,400,'end');});
+    T(svg,311,cy-8,'Re s',10,C.muted);T(svg,cx+9,118,'Im s',10,C.muted);
+    svg.append(E('circle',{cx,cy,r,fill:'none',stroke:'#d7e5df','stroke-width':2.2}));
+    const trace=E('path',{fill:'none',stroke:C.teal,'stroke-width':3.2,'stroke-linecap':'round'});svg.append(trace);
+    const dot=E('circle',{r:6,fill:C.teal,stroke:C.paper,'stroke-width':2});svg.append(dot);
+    svg.append(E('circle',{cx:cx-r,cy,r:4,fill:C.paper,stroke:C.teal,'stroke-width':1.5}));
+    svg.append(E('circle',{cx,cy,r:5,fill:C.rust}));T(svg,cx+10,cy-12,'s = 4',12,C.rust,650);
+    T(svg,94,cy-17,'start = end',10.5,C.muted,500,'end');
+    const angle=T(svg,188,367,'θ = 0.00π',13,C.teal,600,'middle');
+    const param=T(svg,188,388,'s = 3.800 + 0.000i',12,C.muted,400,'middle');
+    T(svg,415,144,'Return in parameter',11,C.muted,650);
+    T(svg,415,172,'s(2π) = s(0) = 3.8',20,C.ink,500);
+    T(svg,415,218,'Change in the cycle frame',11,C.muted,650);
+    const endpoint=T(svg,415,247,'',23,C.ink,500);
+    endpoint.append(E('tspan',{},'Π'),E('tspan',{'baseline-shift':'sub','font-size':13},'end'),E('tspan',{'baseline-shift':'baseline','font-size':23},' = Π'),E('tspan',{'baseline-shift':'sub','font-size':13},'start'),E('tspan',{'baseline-shift':'baseline','font-size':23},' M'));
+    const marker=E('path',{d:'M329,225 C353,225 366,225 390,225',fill:'none',stroke:C.gold,'stroke-width':1.5,'stroke-dasharray':'4 5'});svg.append(marker);
+    const transfer=E('circle',{r:3.6,fill:C.gold});svg.append(transfer);
+    T(svg,415,294,'Recorded numerical agreement',11,C.muted,550);
+    T(svg,415,316,'max discrepancy  3.94 × 10⁻¹³',13,C.teal,600);
+    T(svg,415,343,'t = −1  ·  five archived finite-edge cycles',10.8,C.muted);
+    const grid=matrix(svg,M,756,149,36,['γ₁','γ₂','γ₃','γ₄','γ₅'],['γ₁','γ₂','γ₃','γ₄','γ₅']);
+    grid.focus.setAttribute('fill','none');
+    const column=rect(svg,756+36,144,36,190,C.rust,'none',2);column.setAttribute('fill-opacity','.06');
+    // Put the focus behind the values, while retaining the source's column convention.
+    svg.insertBefore(column,grid.focus);
+    T(svg,846,363,'after transport = column',10.5,C.muted,500,'middle');
+    T(svg,846,383,'basis coefficient = row',10.5,C.muted,500,'middle');
+    L(svg,38,409,1002,409);
+    T(svg,44,434,'THE ENDPOINT MATRIX ACTS IN TWO CYCLE PLANES',10.8,C.muted,650);
+    T(svg,125,461,'γ₂ ↦ γ₂ − γ₁',20,C.rust,550);
+    T(svg,592,461,'γ₃ ↦ γ₃ + 2γ₁',20,C.teal,550);
+    const left=shearPlane(svg,244,583,60,-1,C.rust,'γ₂');
+    const right=shearPlane(svg,713,583,52,2,C.teal,'γ₃');
+    L(svg,519,444,519,602,'#e0e8e2');
+    L(svg,38,620,1002,620);
+    const rank=T(svg,520,648,'E = M − I = e₁ (0, −1, 2, 0, 0)   ·   rank E = 1   ·   E² = 0',17,C.ink,550,'middle');
+    T(svg,520,670,'The lower panels interpolate the displayed endpoint action in cycle coordinates. All displacements lie along γ₁.',10.5,C.muted,400,'middle');
+    A.upgrade(window.AnnularFigureIndex("physical-monodromy-figure"),{svg,title:'A closed physical loop and a rank-one cycle action',duration:30000,

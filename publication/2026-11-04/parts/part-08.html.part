@@ -1,0 +1,1000 @@
+<path clip-path="url(#annular-svg-8-physical-threshold-p0ea2288246)" d="M 496.011054 79.38 
+L 499.482678 81.38191 
+L 513.369174 89.389899 
+L 568.915157 121.427216 
+L 791.099088 249.647426 
+" style="fill: none; stroke: #006b72; stroke-width: 1.65; stroke-linecap: square"></path>
+<g clip-path="url(#annular-svg-8-physical-threshold-p0ea2288246)">
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.2" x="496.011054" xlink:href="#annular-svg-8-physical-threshold-m732d646d9b" y="79.38"></use>
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.2" x="499.482678" xlink:href="#annular-svg-8-physical-threshold-m732d646d9b" y="81.38191"></use>
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.2" x="513.369174" xlink:href="#annular-svg-8-physical-threshold-m732d646d9b" y="89.389899"></use>
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.2" x="568.915157" xlink:href="#annular-svg-8-physical-threshold-m732d646d9b" y="121.427216"></use>
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.2" x="791.099088" xlink:href="#annular-svg-8-physical-threshold-m732d646d9b" y="249.647426"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_26" id="annular-svg-8-physical-threshold-text_26">
+<text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b47" transform="rotate(-0 494.853846 55.56)" x="494.853846" y="55.56">B  Quadratic approach to the limit</text>
+</g>
+<g data-original-id="physical-threshold-line2d_33" id="annular-svg-8-physical-threshold-line2d_33">
+<path clip-path="url(#annular-svg-8-physical-threshold-p0ea2288246)" d="M 496.011054 79.39464 
+L 499.482678 81.440478 
+L 513.369174 89.624311 
+L 568.915157 122.367109 
+L 791.099088 253.442025 
+" style="fill: none; stroke-dasharray: 6.6,3.3; stroke-dashoffset: 0; stroke: #bd542e; stroke-width: 1.65"></path>
+<g clip-path="url(#annular-svg-8-physical-threshold-p0ea2288246)">
+<use style="fill: #ffffff; stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter" x="496.011054" xlink:href="#annular-svg-8-physical-threshold-mea9f5c853c" y="79.39464"></use>
+<use style="fill: #ffffff; stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter" x="499.482678" xlink:href="#annular-svg-8-physical-threshold-mea9f5c853c" y="81.440478"></use>
+<use style="fill: #ffffff; stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter" x="513.369174" xlink:href="#annular-svg-8-physical-threshold-mea9f5c853c" y="89.624311"></use>
+<use style="fill: #ffffff; stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter" x="568.915157" xlink:href="#annular-svg-8-physical-threshold-mea9f5c853c" y="122.367109"></use>
+<use style="fill: #ffffff; stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter" x="791.099088" xlink:href="#annular-svg-8-physical-threshold-mea9f5c853c" y="253.442025"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-line2d_34" id="annular-svg-8-physical-threshold-line2d_34">
+<path clip-path="url(#annular-svg-8-physical-threshold-p0ea2288246)" d="M 496.011054 79.403425 
+L 499.482678 81.475633 
+L 513.369174 89.765199 
+L 568.915157 122.934879 
+L 791.099088 255.78 
+" style="fill: none; stroke-dasharray: 1.65,3.3; stroke-dashoffset: 0; stroke: #253b47; stroke-width: 1.65"></path>
+<g clip-path="url(#annular-svg-8-physical-threshold-p0ea2288246)">
+<use style="fill: #ffffff; stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter" x="496.011054" xlink:href="#annular-svg-8-physical-threshold-m9a63b46a91" y="79.403425"></use>
+<use style="fill: #ffffff; stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter" x="499.482678" xlink:href="#annular-svg-8-physical-threshold-m9a63b46a91" y="81.475633"></use>
+<use style="fill: #ffffff; stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter" x="513.369174" xlink:href="#annular-svg-8-physical-threshold-m9a63b46a91" y="89.765199"></use>
+<use style="fill: #ffffff; stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter" x="568.915157" xlink:href="#annular-svg-8-physical-threshold-m9a63b46a91" y="122.934879"></use>
+<use style="fill: #ffffff; stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter" x="791.099088" xlink:href="#annular-svg-8-physical-threshold-m9a63b46a91" y="255.78"></use>
+</g>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_27" id="annular-svg-8-physical-threshold-text_27">
+<text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b47" transform="rotate(-0 76.176 23.745656)" x="76.176" y="23.745656">The first physical two-particle threshold</text>
+</g>
+<g data-original-id="physical-threshold-text_28" id="annular-svg-8-physical-threshold-text_28">
+<!-- $m^2=1$, $D=4$;  $\beta=\sqrt{1-4/s}$ -->
+<g style="fill: #526571" transform="translate(76.176 34.5744)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="0" y="-0.24375">m</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="39.927493" y="-0.24375">D</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="75.991947" y="-0.24375">β</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="130.742435" y="-0.078125">s</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #526571" x="10.205326" y="-4.071875">2</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="16.880618" y="-0.24375">=</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="27.207767" y="-0.24375">1</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="33.570072" y="-0.24375">,</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="36.748783" y="-0.24375"> </tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="49.575931" y="-0.24375">=</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="59.903079" y="-0.24375">4</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="66.265384" y="-0.24375">;</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="69.634525" y="-0.24375"> </tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="72.813236" y="-0.24375"> </tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="84.322025" y="-0.24375">=</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="102.373294" y="-0.078125">1</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="110.683841" y="-0.078125">−</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="121.01099" y="-0.078125">4</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="127.373294" y="-0.078125">/</tspan>
+<tspan style="font-size: 6.142132px; font-family: 'STIXSizeOneSym'; fill: #526571" x="94.649173" y="-1.0875">√</tspan>
+</text>
+<rect height="0.625" width="36.079102" x="101.123294" y="-10.75"></rect>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_29" id="annular-svg-8-physical-threshold-text_29">
+<text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 414 335.8656)" x="414" y="335.8656">The three curves nearly overlap; marker shapes identify the angles. No offsets are applied.</text>
+</g>
+<g data-original-id="physical-threshold-legend_1" id="annular-svg-8-physical-threshold-legend_1">
+<g data-original-id="physical-threshold-line2d_35" id="annular-svg-8-physical-threshold-line2d_35">
+<path d="M 302.12 302.940313 
+L 317.12 302.940313 
+L 332.12 302.940313 
+" style="fill: none; stroke: #006b72; stroke-width: 1.65; stroke-linecap: square"></path>
+<g>
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.2" x="317.12" xlink:href="#annular-svg-8-physical-threshold-m732d646d9b" y="302.940313"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_30" id="annular-svg-8-physical-threshold-text_30">
+<!-- $t=-0.5$ -->
+<g style="fill: #253b47" transform="translate(340.12 306.440313)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="0" y="-0.578125">t</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="5.869141" y="-0.578125">=</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="16.196289" y="-0.578125">−</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="24.575195" y="-0.578125">0</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="30.9375" y="-0.578125">.</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="34.116211" y="-0.578125">5</tspan>
+</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-line2d_36" id="annular-svg-8-physical-threshold-line2d_36">
+<path d="M 412.62 302.940313 
+L 427.62 302.940313 
+L 442.62 302.940313 
+" style="fill: none; stroke-dasharray: 6.6,3.3; stroke-dashoffset: 0; stroke: #bd542e; stroke-width: 1.65"></path>
+<g>
+<use style="fill: #ffffff; stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter" x="427.62" xlink:href="#annular-svg-8-physical-threshold-mea9f5c853c" y="302.940313"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_31" id="annular-svg-8-physical-threshold-text_31">
+<!-- $t=-1$ -->
+<g style="fill: #253b47" transform="translate(450.62 306.440313)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="0" y="-0.703125">t</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="5.869141" y="-0.703125">=</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="16.196289" y="-0.703125">−</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="24.575195" y="-0.703125">1</tspan>
+</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-line2d_37" id="annular-svg-8-physical-threshold-line2d_37">
+<path d="M 513.62 302.940313 
+L 528.62 302.940313 
+L 543.62 302.940313 
+" style="fill: none; stroke-dasharray: 1.65,3.3; stroke-dashoffset: 0; stroke: #253b47; stroke-width: 1.65"></path>
+<g>
+<use style="fill: #ffffff; stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter" x="528.62" xlink:href="#annular-svg-8-physical-threshold-m9a63b46a91" y="302.940313"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_32" id="annular-svg-8-physical-threshold-text_32">
+<!-- $t=-1.5$ -->
+<g style="fill: #253b47" transform="translate(551.62 306.440313)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="0" y="-0.703125">t</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="5.869141" y="-0.703125">=</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="16.196289" y="-0.703125">−</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="24.575195" y="-0.703125">1</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="30.9375" y="-0.703125">.</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="34.116211" y="-0.703125">5</tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clippath data-original-id="physical-threshold-peec3fa85d8" id="annular-svg-8-physical-threshold-peec3fa85d8">
+<rect height="194.04" width="312.446154" x="76.176" y="70.56"></rect>
+</clippath>
+<clippath data-original-id="physical-threshold-p0ea2288246" id="annular-svg-8-physical-threshold-p0ea2288246">
+<rect height="194.04" width="312.446154" x="494.853846" y="70.56"></rect>
+</clippath>
+</defs>
+</svg>
+<figcaption><strong class="publication-figure-number">Figure 10. </strong><strong>Independent integration of the physical cut.</strong> Direct angular and one-loop-box quadrature approaches the closed threshold constant at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>t</mi><mo>=</mo><mo>−</mo><mn>1</mn><mo>/</mo><mn>2</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>,</mo><mo>−</mo><mn>3</mn><mo>/</mo><mn>2</mn></mrow></math>. The curves are nearly coincident at this scale. The second panel divides the residual by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>β</mi><mn>2</mn></msup></mrow></math>, testing the predicted correction order. The 20- and 32-node tensor rules differ by at most <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6.11</mn><mi>×</mi><msup><mn>10</mn><mrow><mo>−</mo><mn>16</mn></mrow></msup></mrow></math> for these points. The exact positivity proof and series bounds are independent of this numerical comparison.</figcaption></figure>
+<p>The contrast with the maximal-cut vanishing period is informative: that compact period tends to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi></mrow></math> in its stated orientation, while the full physical discontinuity begins at order <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>β</mi></mrow></math>. The remaining phase space and uncut propagators are essential to the physical discontinuity.</p>
+<nav aria-label="Section 32 navigation" class="section-navigation"><a href="#part-physical">Part III</a><a data-contents-return="part-physical" href="#publication-contents">Contents</a></nav></section><section id="physical-observable"><h2>33. What the scalar actually observes</h2>
+<p>The physically normalized cut includes the factor <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="script">N</mi></mrow></math> from §24. In the symplectic/residue frame, its ordinary and first-regulator connections are</p>
+<div class="equation" id="eq-231"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>D</mi><mn>0</mn></msub><mo>=</mo><msub><mi>C</mi><mn>0</mn></msub><mo>−</mo><mfrac><mrow><mi>d</mi><mi>s</mi></mrow><mrow><mi>s</mi></mrow></mfrac><msub><mi>I</mi><mn>5</mn></msub><mo>,</mo><mspace width="2em"></mspace><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><msub><mi>C</mi><mn>1</mn></msub><mo>+</mo><mi>d</mi><mi>log</mi><mo stretchy="false">[</mo><mi>t</mi><mo stretchy="false">(</mo><mi>s</mi><mo>+</mo><mi>t</mi><mo stretchy="false">)</mo><mo stretchy="false">]</mo><msub><mi>I</mi><mn>5</mn></msub><mo>.</mo></mrow></math></div><a aria-label="Equation 33.1" class="eq-number" href="#eq-231">(33.1)</a></div>
+<p>The constants <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>log</mi><msup><mi>μ</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>log</mi><mn>2</mn></mrow></math> in the first prefactor derivative are retained in the initial data. With actual regulator derivatives, the raw first jet is</p>
+<div class="equation" id="eq-232"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>d</mi><mo maxsize="2.047em" minsize="2.047em">(</mo><mfrac linethickness="0"><mrow><msub><mi>I</mi><mn>0</mn></msub></mrow><mrow><msub><mi>I</mi><mn>1</mn></msub></mrow></mfrac><mo maxsize="2.047em" minsize="2.047em">)</mo><mo>=</mo><mo>(</mo><mtable><mtr><mtd><msub><mi>D</mi><mn>0</mn></msub></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><msub><mi>D</mi><mn>1</mn></msub></mtd><mtd><msub><mi>D</mi><mn>0</mn></msub></mtd></mtr></mtable><mo>)</mo><mo maxsize="2.047em" minsize="2.047em">(</mo><mfrac linethickness="0"><mrow><msub><mi>I</mi><mn>0</mn></msub></mrow><mrow><msub><mi>I</mi><mn>1</mn></msub></mrow></mfrac><mo maxsize="2.047em" minsize="2.047em">)</mo><mo>.</mo></mrow></math></div><a aria-label="Equation 33.2" class="eq-number" href="#eq-232">(33.2)</a></div>
+<p>The ordinary compact block is closed, but the first regulator output sees the ordinary third-kind coordinate. Precisely one line is invisible to the scalar output and all its derivatives: the last first-jet residue coordinate, whose connection is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mi>d</mi><mi>s</mi><mo>/</mo><mi>s</mi></mrow></math>. Removing that line gives a rank-nine quotient. The exported reduction map <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>S</mi></mrow></math> takes the original monomial raw jet, with connection <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>A</mi><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub></mrow></math>, to this quotient and satisfies</p>
+<div class="equation" id="eq-233"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>d</mi><mi>S</mi><mo>+</mo><mi>S</mi><msub><mi>A</mi><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo>=</mo><msub><mi>A</mi><mn>9</mn></msub><mi>S</mi><mo>.</mo></mrow></math></div><a aria-label="Equation 33.3" class="eq-number" href="#eq-233">(33.3)</a></div>
+<p>In the symplectic/residue frame displayed above, the corresponding projection simply deletes the last coordinate. The exported algebraic section is not asserted to be horizontal.</p>
+<div class="theorem" data-statement-kind="proposition" data-statement-number="33.1" data-statement-title="Scalar observation ranks" id="scalar-observation-ranks-proposition"><p class="label"><a aria-label="Permalink to Proposition 33.1" class="statement-reference" href="#scalar-observation-ranks-proposition">Proposition 33.1</a> · Scalar observation ranks</p>
+<table><thead><tr><th>Scalar system</th><th>Exact rank</th><th>Certificate</th></tr></thead><tbody>
+<tr><td>Ordinary normalized cut</td><td>4</td><td>Closed compact block and nonzero four-row observability minor</td></tr>
+<tr><td>Generic regulated cut</td><td>5</td><td>Five-row minor nonzero at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>ϵ</mi><mo>=</mo><mn>1</mn><mo>/</mo><mn>7</mn></mrow></math></td></tr>
+<tr><td>First regulator derivative</td><td>9</td><td>Horizontal invisible line and nonzero nine-row minor</td></tr>
+</tbody></table></div>
+<p>The minors are computed by exact rational Taylor recurrence at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>3</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></math> and certified by nonzero reductions modulo 1000003, with all denominators invertible. Their values are 572283, 407504 and 417974 respectively. These are ranks of scalar output modules with arbitrary initial data. A particular causal boundary solution requires its own comparison; output rank alone is not a proof of transcendence or of a minimal differential equation for that solution.</p>
+<nav aria-label="Section 33 navigation" class="section-navigation"><a href="#part-physical">Part III</a><a data-contents-return="part-physical" href="#publication-contents">Contents</a></nav></section><section id="physical-braid-proof"><h2>34. A regulator obstruction on the physical family</h2>
+<p>Four explicit physical parameter loops prove the monodromy statement after restriction to the two-parameter family. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>5</mn><mo>,</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></math>, the six real branch points have certified order</p>
+<div class="equation" id="eq-234"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>C</mi><mo>−</mo></msub><mo>&lt;</mo><msub><mi>B</mi><mo>−</mo></msub><mo>&lt;</mo><msub><mi>C</mi><mo>+</mo></msub><mo>&lt;</mo><msub><mi>A</mi><mo>−</mo></msub><mo>&lt;</mo><msub><mi>A</mi><mo>+</mo></msub><mo>&lt;</mo><msub><mi>B</mi><mo>+</mo></msub><mo>.</mo></mrow></math></div><a aria-label="Equation 34.1" class="eq-number" href="#eq-234">(34.1)</a></div>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>e</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>e</mi><mn>5</mn></msub></mrow></math> be the consecutive chain cycles, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>J</mi><mrow><mi>i</mi><mo>,</mo><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mn>1</mn></mrow></math>. The residue radical is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>r</mi><mo>∞</mo></msub><mo>=</mo><msub><mi>e</mi><mn>1</mn></msub><mo>+</mo><msub><mi>e</mi><mn>3</mn></msub><mo>+</mo><msub><mi>e</mi><mn>5</mn></msub></mrow></math>, and the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>Q</mi><mi>A</mi></msub></mrow></math> cut is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>e</mi><mn>4</mn></msub></mrow></math>. Positive meridians and explicitly chosen connectors give</p>
+<table><thead><tr><th>Parameter degeneration</th><th>Exact braid</th><th>Required local datum</th></tr></thead><tbody>
+<tr><td>Near <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>B</mi><mo>−</mo></msub><msub><mi>C</mi><mo>−</mo></msub></mrow></math> collision at fixed <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>=</mo><mn>5</mn></mrow></math></td><td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup></mrow></math></td><td>Simple transverse collision</td></tr>
+<tr><td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi></mrow></math>-pair collision at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow></math></td><td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>σ</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>2</mn></msub><msubsup><mi>σ</mi><mn>1</mn><mrow><mo>−</mo><mn>1</mn></mrow></msubsup></mrow></math></td><td>Connector passes below the preceding collision</td></tr>
+<tr><td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>A</mi><mo>−</mo></msub><msub><mi>C</mi><mo>+</mo></msub></mrow></math> contact</td><td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msubsup><mi>σ</mi><mn>3</mn><mn>4</mn></msubsup></mrow></math></td><td>Exact contact order two</td></tr>
+<tr><td>Threshold <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>=</mo><mn>4</mn></mrow></math> at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow></math></td><td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>σ</mi><mn>4</mn></msub></mrow></math></td><td>Simple square-root collision</td></tr>
+</tbody></table>
+<p>The six-character Fox calculation uses weights <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mo>−</mo><mn>1</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></math>. It retains the affine-infinity character <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>exp</mi><mo stretchy="false">(</mo><mn>4</mn><mi>q</mi><mo stretchy="false">)</mo></mrow></math>, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>q</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>i</mi><mi>ϵ</mi></mrow></math>, and the scalar prefactor winding. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>G</mi><mi>i</mi></msub></mrow></math> is an ordinary transport and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>D</mi><mi>i</mi></msub></mrow></math> its <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>q</mi></mrow></math>-derivative, the full jet is</p>
+<div class="equation" id="eq-235"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="script">T</mi><mi>i</mi></msub><mo>=</mo><mo>(</mo><mtable><mtr><mtd><msub><mi>G</mi><mi>i</mi></msub></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><msub><mi>D</mi><mi>i</mi></msub><mo>+</mo><msub><mi>w</mi><mi>i</mi></msub><msub><mi>G</mi><mi>i</mi></msub></mtd><mtd><msub><mi>G</mi><mi>i</mi></msub></mtd></mtr></mtable><mo>)</mo><mo>,</mo><mspace width="2em"></mspace><mo stretchy="false">(</mo><msub><mi>w</mi><mi>B</mi></msub><mo>,</mo><msub><mi>w</mi><mi>C</mi></msub><mo>,</mo><msub><mi>w</mi><mrow><mi>A</mi><mi>C</mi></mrow></msub><mo>,</mo><msub><mi>w</mi><mi>A</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="false">)</mo><mo>.</mo></mrow></math></div><a aria-label="Equation 34.2" class="eq-number" href="#eq-235">(34.2)</a></div>
+<p>For their finite unipotent logarithms, an exact double commutator gives</p>
+<div class="equation" id="eq-236"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>4</mn></mfrac><mo stretchy="false">[</mo><mo stretchy="false">[</mo><msub><mi>L</mi><mi>C</mi></msub><mo>,</mo><mn>2</mn><msub><mi>L</mi><mi>B</mi></msub><mo>−</mo><msub><mi>L</mi><mrow><mi>A</mi><mi>C</mi></mrow></msub><mo stretchy="false">]</mo><mo>,</mo><msub><mi>L</mi><mi>C</mi></msub><mo stretchy="false">]</mo><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mi>U</mi></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo><mo>,</mo></mrow></math></div><a aria-label="Equation 34.3" class="eq-number" href="#eq-236">(34.3)</a></div>
+<div class="equation" id="eq-237"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>U</mi><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mo>−</mo><mn>1</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>1</mn></mtd><mtd><mo>−</mo><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mo>−</mo><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mo>−</mo><mn>1</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo><mo>.</mo></mrow></math></div><a aria-label="Equation 34.4" class="eq-number" href="#eq-237">(34.4)</a></div>
+<p>This matrix has zero ordinary projection and zero projection to the known logarithm. It has trace zero, is self-adjoint for the skew pairing, kills the residue radical, and satisfies <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>U</mi><msub><mi>e</mi><mn>4</mn></msub><mo>=</mo><mo>−</mo><msub><mi>e</mi><mn>1</mn></msub><mo>−</mo><msub><mi>e</mi><mn>2</mn></msub></mrow></math>, nonzero modulo that radical. Integer powers of each unipotent meridian place its logarithm in the Lie algebra of the algebraic monodromy closure. Exponentiating the displayed square-zero kernel therefore gives an additive subgroup that fixes the ordinary period field but changes the first regulator coefficient.</p>
+<div class="theorem" data-statement-kind="theorem" data-statement-number="34.1" data-statement-title="Physical maximal-cut obstruction" id="physical-maximal-cut-theorem"><p class="label"><a aria-label="Permalink to Theorem 34.1" class="statement-reference" href="#physical-maximal-cut-theorem">Theorem 34.1</a> · Physical maximal-cut obstruction</p>
+<p>Over <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="double-struck">C</mi><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></math>, or its finite cover retaining all ordered branches, the first regulator coefficient of the physically normalized <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>Q</mi><mi>A</mi></msub></mrow></math> maximal cut is transcendental over the field generated by the full ordinary rank-five punctured-period matrix and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>log</mi><mo stretchy="false">[</mo><mi>t</mi><mo stretchy="false">(</mo><mi>s</mi><mo>+</mo><mi>t</mi><mo stretchy="false">)</mo><mo stretchy="false">]</mo></mrow></math>. The same statement holds for every locally flat cycle with nonzero compact projection.</p></div>
+<p>The four ordinary logarithms generate <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mrow><mi mathvariant="fraktur">s</mi><mi mathvariant="fraktur">p</mi></mrow><mn>4</mn></msub></mrow></math>. Conjugating <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>U</mi></mrow></math> spans the five-dimensional primitive regulator representation; its common kernel is precisely the residue radical. The full displayed jet Lie algebra has dimension 17, its ordinary-plus-log projection has dimension 11, and its kernel has dimension six. These are exact subgroup statements, not a claim to have determined the complete integral monodromy image. Finite lists of logarithms of algebraic parameter functions are also annihilated by the double commutator. The stronger exclusion of arbitrary logarithms of period-field functions is not inferred here.</p>
+<p>The branch-only rank-six obstruction is checked independently by a coboundary system of rank five whose augmentation has rank six. The six-character argument above is essential for the actual physical regulator because it retains the puncture contribution. The particular uncut causal boundary needs the additional identification and activation supplied in §§44 and 48.</p>
+<nav aria-label="Section 34 navigation" class="section-navigation"><a href="#part-physical">Part III</a><a data-contents-return="part-physical" href="#publication-contents">Contents</a></nav></section><section id="full-master-system"><h2>35. The cut inside the uncut master system</h2>
+<p>An actual Kira 3.1 reduction, retaining all lower sectors, gives a closed system of 65 masters on the fixed-angle ray <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>M</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>3</mn><mi>z</mi><mo>,</mo><mo>−</mo><mi>z</mi><mo>,</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></math>. Its 60 lower-sector masters form a closed subsystem; the final five are the seven-denominator top sector. The full rational matrix, original reduction export, target list and job inputs are retained. This is a certified closed basis, without an additional claim that no smaller basis could exist. The reduction engine and its method are documented in <a class="cite" href="#r39">[39]</a>.</p>
+<p>Scaling all mass dimensions gives a direct derivative identity for every index vector <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>ν</mi></mrow></math>, including negative numerator indices:</p>
+<div class="equation" id="eq-248"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>z</mi><mfrac><mrow><mi>d</mi><msub><mi>J</mi><mi>ν</mi></msub></mrow><mrow><mi>d</mi><mi>z</mi></mrow></mfrac><mo>=</mo><mo stretchy="false">(</mo><mi>D</mi><mo>−</mo><mstyle displaystyle="false" scriptlevel="0"><munder><mo>∑</mo><mi>j</mi></munder><msub><mi>ν</mi><mi>j</mi></msub><mo stretchy="false">)</mo><msub><mi>J</mi><mi>ν</mi></msub><mo>−</mo><munder><mo>∑</mo><mi>j</mi></munder><msub><mi>ν</mi><mi>j</mi></msub><msub><mi>J</mi><mrow><mi>ν</mi><mo>+</mo><msub><mi>e</mi><mi>j</mi></msub></mrow></msub><mo>.</mo></mstyle></mrow></math></div><a aria-label="Equation 35.1" class="eq-number" href="#eq-248">(35.1)</a></div>
+<p>Reducing every required raised target yields</p>
+<div class="equation" id="eq-249"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mi>d</mi></mrow><mrow><mi>d</mi><mi>z</mi></mrow></mfrac><mo maxsize="2.047em" minsize="2.047em">(</mo><mfrac linethickness="0"><mrow><msub><mi>J</mi><mi>L</mi></msub></mrow><mrow><msub><mi>J</mi><mi>T</mi></msub></mrow></mfrac><mo maxsize="2.047em" minsize="2.047em">)</mo><mo>=</mo><mo>(</mo><mtable><mtr><mtd><msub><mi>A</mi><mi>L</mi></msub></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mi>R</mi></mtd><mtd><msub><mi>A</mi><mi>T</mi></msub></mtd></mtr></mtable><mo>)</mo><mo maxsize="2.047em" minsize="2.047em">(</mo><mfrac linethickness="0"><mrow><msub><mi>J</mi><mi>L</mi></msub></mrow><mrow><msub><mi>J</mi><mi>T</mi></msub></mrow></mfrac><mo maxsize="2.047em" minsize="2.047em">)</mo><mo>,</mo><mspace width="2em"></mspace><mo stretchy="false">(</mo><mi>dim</mi><msub><mi>J</mi><mi>L</mi></msub><mo>,</mo><mi>dim</mi><msub><mi>J</mi><mi>T</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>60</mn><mo>,</mo><mn>5</mn><mo stretchy="false">)</mo><mo>.</mo></mrow></math></div><a aria-label="Equation 35.2" class="eq-number" href="#eq-249">(35.2)</a></div>
+<p>The five top masters are the scalar, the two numerator insertions <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>D</mi><mn>8</mn></msub><mo>,</mo><msubsup><mi>D</mi><mn>8</mn><mn>2</mn></msubsup></mrow></math>, the insertion <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msubsup><mi>D</mi><mn>9</mn><mn>2</mn></msubsup></mrow></math>, and the integral with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>D</mi><mn>7</mn></msub></mrow></math> squared. On the cut, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>D</mi><mn>8</mn></msub><mo>=</mo><mn>2</mn><mi>x</mi></mrow></math>; the angular mean of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>D</mi><mn>9</mn></msub></mrow></math> is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>z</mi></mrow></math>, and its second moment has the exact twisted de Rham reduction recorded in the certificate. An explicit invertible rational matrix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>H</mi></mrow></math> satisfies</p>
+<div class="equation" id="eq-250"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>J</mi><mrow><mi>T</mi><mo>,</mo><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">t</mi></mrow></mrow></msub><mo>=</mo><mi>H</mi><mspace width="0.167em"></mspace><mi>P</mi><mo>,</mo><mspace width="2em"></mspace><mfrac><mrow><mi>d</mi><mi>H</mi></mrow><mrow><mi>d</mi><mi>z</mi></mrow></mfrac><mo>+</mo><mi>H</mi><mi>C</mi><mo>=</mo><msub><mi>A</mi><mi>T</mi></msub><mi>H</mi><mo>.</mo></mrow></math></div><a aria-label="Equation 35.3" class="eq-number" href="#eq-250">(35.3)</a></div>
+<p>All 25 entries of this identity vanish exactly after rational cancellation. Thus the physical genus-two system is identified with the actual top block of the uncut integral, with its prefactor included. The lower-sector system and complete boundary data below select the particular physical solution.</p>
+<p>The connection has no inverse powers of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>ϵ</mi></mrow></math> at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi><mo>=</mo><mn>4</mn><mo>−</mo><mn>2</mn><mi>ϵ</mi></mrow></math>. Lower sectors can have double poles. Consequently a calculation through <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>ϵ</mi><mn>1</mn></msup></mrow></math> needs boundary coefficients from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>ϵ</mi><mrow><mo>−</mo><mn>2</mn></mrow></msup></mrow></math> through <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>ϵ</mi><mn>1</mn></msup></mrow></math>, and connection coefficients through <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>ϵ</mi><mn>3</mn></msup></mrow></math>. A cut-only boundary vector would miss these terms.</p>
+<h3>The complete boundary reduces to two vacuum functions</h3>
+<p>At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>z</mi><mo>=</mo><mn>0</mn></mrow></math>, the nine indexed propagators collapse to three massive vacuum forms. For any index vector, including numerator indices, the powers become</p>
+<div class="equation" id="eq-251"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><msub><mi>ν</mi><mn>1</mn></msub><mo>+</mo><msub><mi>ν</mi><mn>2</mn></msub><mo>+</mo><msub><mi>ν</mi><mn>3</mn></msub><mo>+</mo><msub><mi>ν</mi><mn>8</mn></msub><mo>,</mo><mspace width="1em"></mspace><mi>b</mi><mo>=</mo><msub><mi>ν</mi><mn>4</mn></msub><mo>+</mo><msub><mi>ν</mi><mn>5</mn></msub><mo>+</mo><msub><mi>ν</mi><mn>9</mn></msub><mo>,</mo><mspace width="1em"></mspace><mi>c</mi><mo>=</mo><msub><mi>ν</mi><mn>6</mn></msub><mo>+</mo><msub><mi>ν</mi><mn>7</mn></msub><mo>.</mo></mrow></math></div><a aria-label="Equation 35.4" class="eq-number" href="#eq-251">(35.4)</a></div>
+<p>All 27 distinct collapsed indices of the retained 65 masters reduce exactly to the tadpole product <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>T</mi><mn>2</mn></msup></mrow></math> and the equal-mass vacuum sunset <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>V</mi><mrow><mn>111</mn></mrow></msub></mrow></math>. The exported rational matrix is therefore</p>
+<div class="equation" id="eq-252"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>J</mi><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><mi>D</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>R</mi><mrow><mn>65</mn><mi>×</mi><mn>2</mn></mrow></msub><mo stretchy="false">(</mo><mi>D</mi><mo stretchy="false">)</mo><mo maxsize="2.047em" minsize="2.047em">(</mo><mfrac linethickness="0"><mrow><msup><mi>T</mi><mn>2</mn></msup><mo stretchy="false">(</mo><mi>D</mi><mo stretchy="false">)</mo></mrow><mrow><msub><mi>V</mi><mrow><mn>111</mn></mrow></msub><mo stretchy="false">(</mo><mi>D</mi><mo stretchy="false">)</mo></mrow></mfrac><mo maxsize="2.047em" minsize="2.047em">)</mo><mo>.</mo></mrow></math></div><a aria-label="Equation 35.5" class="eq-number" href="#eq-252">(35.5)</a></div>
+<p>Every entry of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>R</mi></mrow></math> is regular at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi><mo>=</mo><mn>4</mn></mrow></math>. Its expansion through third regulator order supplies every boundary coefficient from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>ϵ</mi><mrow><mo>−</mo><mn>2</mn></mrow></msup></mrow></math> through <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>ϵ</mi><mn>1</mn></msup></mrow></math>. The <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msubsup><mi>D</mi><mn>9</mn><mn>2</mn></msubsup></mrow></math> top master has a subloop pole with residue <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>1</mn><mo>/</mo><mn>2</mn></mrow></math>; the scalar and the other three top masters have zero pole coefficients. This off-cut divergence is retained.</p>
+<p>The vacuum functions are evaluated independently. For the sunset, define</p>
+<div class="equation" id="eq-253"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>H</mi><mo stretchy="false">(</mo><mi>ρ</mi><mo>,</mo><mi>ϵ</mi><mo stretchy="false">)</mo><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mfrac><mrow><mo stretchy="false">[</mo><mn>1</mn><mo>+</mo><mi>ρ</mi><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>t</mi><mo stretchy="false">)</mo><msup><mo stretchy="false">]</mo><mrow><mn>1</mn><mo>−</mo><mn>2</mn><mi>ϵ</mi></mrow></msup></mrow><mrow><mo stretchy="false">[</mo><mn>1</mn><mo>+</mo><mi>t</mi><mo>+</mo><mi>ρ</mi><mi>t</mi><msup><mo stretchy="false">]</mo><mrow><mn>2</mn><mo>−</mo><mi>ϵ</mi></mrow></msup></mrow></mfrac><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>,</mo><mspace width="2em"></mspace><mi>H</mi><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><mi>ϵ</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><msup><mn>2</mn><mrow><mi>ϵ</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn></mrow><mrow><mi>ϵ</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>.</mo></mrow></math></div><a aria-label="Equation 35.6" class="eq-number" href="#eq-253">(35.6)</a></div>
+<p>With <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>M</mi><mo>=</mo><msup><mi>μ</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow></math>, its exact subtracted expression is</p>
+<div class="equation" id="eq-254"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>V</mi><mrow><mn>111</mn></mrow></msub><mo>=</mo><mo>−</mo><mn>6</mn><msup><mi>e</mi><mrow><mn>2</mn><msub><mi>γ</mi><mi>E</mi></msub><mi>ϵ</mi></mrow></msup><mi>Γ</mi><mo stretchy="false">(</mo><mo>−</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>ϵ</mi><mo stretchy="false">)</mo><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mfrac><mrow><mi>H</mi><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><mi>ϵ</mi><mo stretchy="false">)</mo></mrow><mrow><mi>ϵ</mi></mrow></mfrac><mo>+</mo><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><msup><mi>ρ</mi><mrow><mi>ϵ</mi><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy="false">[</mo><mi>H</mi><mo stretchy="false">(</mo><mi>ρ</mi><mo>,</mo><mi>ϵ</mi><mo stretchy="false">)</mo><mo>−</mo><mi>H</mi><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><mi>ϵ</mi><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>ρ</mi><mo fence="true" form="postfix" stretchy="true">]</mo></mrow><mo>.</mo></mrow></math></div><a aria-label="Equation 35.7" class="eq-number" href="#eq-254">(35.7)</a></div>
+<p>The remaining integral is absolutely convergent near <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>ϵ</mi><mo>=</mo><mn>0</mn></mrow></math>. Its expansion gives</p>
+<div class="equation" id="eq-255"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>V</mi><mrow><mn>111</mn></mrow></msub><mo>=</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>2</mn><msup><mi>ϵ</mi><mn>2</mn></msup></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>9</mn></mrow><mrow><mn>2</mn><mi>ϵ</mi></mrow></mfrac><mo>+</mo><mn>9.45154024223815131880627931666</mn></mrow></math></div><a aria-label="Equation 35.8" class="eq-number" href="#eq-255">(35.8)</a></div>
+<div class="equation" id="eq-256"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mspace width="1.5em"></mspace><mo>+</mo><mn>24.20892802120359267872133821957</mn><mspace width="0.167em"></mspace><mi>ϵ</mi><mo>+</mo><mi>O</mi><mo stretchy="false">(</mo><msup><mi>ϵ</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mo>.</mo></mrow></math></div><a aria-label="Equation 35.9" class="eq-number" href="#eq-256">(35.9)</a></div>
+<p>The tadpole product is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>e</mi><mrow><mn>2</mn><msub><mi>γ</mi><mi>E</mi></msub><mi>ϵ</mi></mrow></msup><mi>Γ</mi><mo stretchy="false">(</mo><mi>ϵ</mi><mo>−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></math>. The sunset finite coefficients agree between 30- and 55-digit subtracted quadrature and an independent auxiliary-mass-flow calculation to at least 23 digits. The auxiliary method is credited in <a class="cite" href="#r42">[42]</a>; its printed internal ball radii are not used as rigorous bounds on the entire computation.</p>
+<h3>Why no hidden analytic boundary constants remain</h3>
+<p>The full connection has apparent poles through order four at zero. Treating it as one Fuchsian system would be incorrect. Its 27 sector blocks form an acyclic dependency graph. All homogeneous diagonal blocks are Fuchsian after the single holomorphic shear <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>Y</mi><mrow><mn>64</mn></mrow></msub><mo>=</mo><mi>z</mi><msub><mi>J</mi><mrow><mn>64</mn></mrow></msub></mrow></math>; the other coordinates are unchanged. Their exact indicial determinant product is</p>
+<div class="equation" id="eq-257"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><munder><mo>∏</mo><mi>b</mi></munder><mo movablelimits="true">det</mo><mo stretchy="false">(</mo><mi>n</mi><mi>I</mi><mo>−</mo><msub><mi>R</mi><mi>b</mi></msub><mo stretchy="false">)</mo><mo>=</mo><msup><mi>n</mi><mrow><mn>12</mn></mrow></msup><mo stretchy="false">(</mo><mi>n</mi><mo>+</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><msup><mo stretchy="false">)</mo><mrow><mn>10</mn></mrow></msup><mo stretchy="false">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mrow><mn>21</mn></mrow></msup></mrow></math></div><a aria-label="Equation 35.10" class="eq-number" href="#eq-257">(35.10)</a></div>
+<div class="equation" id="eq-258"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mspace width="3em"></mspace><mi>·</mi><mo stretchy="false">(</mo><mi>n</mi><mo>+</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><msup><mo stretchy="false">)</mo><mn>6</mn></msup><mo stretchy="false">(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>n</mi><mo>+</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mi>D</mi><mn>2</mn></mfrac></mstyle><mo>−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mrow><mn>15</mn></mrow></msup><mo>.</mo></mrow></math></div><a aria-label="Equation 35.11" class="eq-number" href="#eq-258">(35.11)</a></div>
+<p>It is nonzero for every positive integer <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi></mrow></math> and generic <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi></mrow></math> near four. Two analytic solutions with the same zero-momentum vector therefore coincide: proceed through the sector order, subtract the solutions, and apply <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mi>n</mi><mi>I</mi><mo>−</mo><msub><mi>R</mi><mi>b</mi></msub><mo stretchy="false">)</mo><msub><mi>y</mi><mi>n</mi></msub><mo>=</mo><mn>0</mn></mrow></math> to the first nonzero coefficient of each homogeneous difference. Higher poles in source blocks vanish once the earlier sectors coincide.</p>
+<div class="theorem" data-statement-kind="proposition" data-statement-number="35.1" data-statement-title="Boundary uniqueness on the fixed-angle ray" id="ray-boundary-uniqueness-proposition"><p class="label"><a aria-label="Permalink to Proposition 35.1" class="statement-reference" href="#ray-boundary-uniqueness-proposition">Proposition 35.1</a> · Boundary uniqueness on the fixed-angle ray</p>
+<p>The 65-component vacuum vector above determines the unique analytic massive solution near <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>z</mi><mo>=</mo><mn>0</mn></mrow></math>. No additional independent Taylor constants remain. Its analytic continuation along the retained causal path specifies the uncut master vector, and hence the original scalar, on this ray.</p></div>
+<p>The boundary vector is constrained; an arbitrary vector in dimension 65 need not admit an analytic solution. The physical one exists by massive small-momentum analyticity and the explicit subtracted vacuum construction. For computation, the coefficient recurrence is</p>
+<div class="equation" id="eq-259"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>y</mi><mrow><mi>b</mi><mo>,</mo><mi>n</mi></mrow></msub><mo>=</mo><mo stretchy="false">(</mo><mi>n</mi><mi>I</mi><mo>−</mo><msub><mi>R</mi><mi>b</mi></msub><msup><mo stretchy="false">)</mo><mrow><mo>−</mo><mn>1</mn></mrow></msup><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><msubsup><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msubsup><msub><mi>B</mi><mrow><mi>b</mi><mo>,</mo><mi>k</mi></mrow></msub><msub><mi>y</mi><mrow><mi>b</mi><mo>,</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>−</mo><mi>k</mi></mrow></msub><mo>+</mo><msub><mi>h</mi><mrow><mi>b</mi><mo>,</mo><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo fence="true" form="postfix" stretchy="true">]</mo></mrow><mo>,</mo></mrow></math></div><a aria-label="Equation 35.12" class="eq-number" href="#eq-259">(35.12)</a></div>
+<p>where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>h</mi><mi>b</mi></msub></mrow></math> comes from already determined lower sectors. Apparent source poles require a finite look-ahead in their computed coefficients; these coefficients are not new constants. The scalar begins with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>I</mi><mn>0</mn></msub><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><mn>0.03821191540993987673</mn><mi>…</mi></mrow></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>I</mi><mn>1</mn></msub><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><mn>0.06186115667728080671</mn><mi>…</mi></mrow></math>. The report distinguishes this analytic closure from any separately recorded finite-precision transport test.</p>
+<h3>Actual transport and a causal scalar value</h3>
+<p>The full vector is also transported numerically. The exact change <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>η</mi><mo>=</mo><mn>1</mn><mo>/</mo><mi>z</mi><mo>−</mo><mn>1</mn><mo>/</mo><msub><mi>z</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">g</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">t</mi></mrow></msub></mrow></math> sends the vacuum point to infinity and the target to zero, with connection <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><msup><mi>z</mi><mn>2</mn></msup><mi>A</mi></mrow></math>. Continuation through the lower <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>η</mi></mrow></math> half-plane gives the upper causal <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>z</mi></mrow></math> boundary. The external rational ODE engine receives our retained matrix and complete boundary vector; it performs no additional integral-family reduction.</p>
+<p>At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>ϵ</mi><mo>=</mo><mn>1</mn><mo>/</mo><mn>50</mn></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>z</mi><mo>=</mo><mn>1</mn><mo>/</mo><mn>32</mn></mrow></math>, all 65 transported components agree with an independently implemented sectorwise Taylor initializer to a maximum normalized difference of approximately <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2.01</mn><mi>×</mi><msup><mn>10</mn><mrow><mo>−</mo><mn>29</mn></mrow></msup></mrow></math>. The negative-power compatibility conditions and restoration of the sheared row are checked independently. At the interior physical point, four samples <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>ϵ</mi><mo>=</mo><mi>±</mi><msup><mn>10</mn><mrow><mo>−</mo><mn>5</mn></mrow></msup><mo>,</mo><mtext> </mtext><mi>±</mi><mn>5</mn><mi>×</mi><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></mrow></math> and centered Richardson extrapolation give</p>
+<div class="equation" id="eq-260"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>I</mi><mn>0</mn></msub><mo stretchy="false">(</mo><mn>5</mn><mo>,</mo><mo>−</mo><mn>5</mn><mo>/</mo><mn>3</mn><mo stretchy="false">)</mo><mo>≈</mo><mo>−</mo><mn>0.0787504265076313</mn><mo>−</mo><mn>0.0939005995266768</mn><mspace width="0.167em"></mspace><mi>i</mi><mo>,</mo></mrow></math></div><a aria-label="Equation 35.13" class="eq-number" href="#eq-260">(35.13)</a></div>
+<div class="equation" id="eq-261"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>I</mi><mn>1</mn></msub><mo stretchy="false">(</mo><mn>5</mn><mo>,</mo><mo>−</mo><mn>5</mn><mo>/</mo><mn>3</mn><mo stretchy="false">)</mo><mo>≈</mo><mo>−</mo><mn>0.0737907982554661</mn><mo>−</mo><mn>0.284329519432177</mn><mspace width="0.167em"></mspace><mi>i</mi><mo>.</mo></mrow></math></div><a aria-label="Equation 35.14" class="eq-number" href="#eq-261">(35.14)</a></div>
+<p>Both imaginary coefficients lie within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5.83</mn><mi>×</mi><msup><mn>10</mn><mrow><mo>−</mo><mn>22</mn></mrow></msup></mrow></math> of their independently certified spectral intervals. The real coefficients agree with the independent full-integral numerical estimates within 0.54 reported uncertainty units. Increasing the ODE order and tightening the chopping tolerance changes the sampled scalar by less than <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>10</mn><mrow><mo>−</mo><mn>14</mn></mrow></msup></mrow></math>. These are numerical comparisons; the engine's printed Arb radii do not bound all truncation, chopping and finite-regulator extrapolation errors.</p>
+<p>All 65 finite-regulator vectors are retained. Only the scalar is extrapolated through <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>ϵ</mi><mn>1</mn></msup></mrow></math> in this numerical calculation. The other masters retain their exact meromorphic connection and complete boundary specification; a numerical Laurent table for every master is not claimed.</p>
+<h3>An independent calculation of the causal scalar</h3>
+<p>A separately generated pySecDec integral uses the full seven-denominator parameter representation and contour deformation. Its imaginary part can therefore test the spectral result without reusing the cut formula. The implementation follows the independently maintained sector-decomposition framework <a class="cite" href="#r40">[40]</a>. Numerical uncertainty estimates remain distinct from the exact rational spectral intervals.</p>
+<table><thead><tr><th>Full-integral run</th><th>Imaginary coefficient ± reported error</th><th>Certified prediction, rounded</th><th>Difference / reported error</th></tr></thead><tbody><tr><td>Pilot, ε<sup>0</sup></td><td>-0.0939269951 ± 6.65e-05</td><td>-0.093900599526677</td><td>-0.397</td></tr><tr><td>Pilot, ε<sup>1</sup></td><td>-0.2851730567 ± 0.000413</td><td>-0.284329519432177</td><td>-2.044</td></tr><tr><td>Refined, ε<sup>0</sup></td><td>-0.0938996482 ± 1.54e-06</td><td>-0.093900599526677</td><td>0.618</td></tr><tr><td>Refined, ε<sup>1</sup></td><td>-0.2843345236 ± 1.27e-05</td><td>-0.284329519432177</td><td>-0.395</td></tr></tbody></table><p>Both runs use (s,t,M,μ²)=(5,−5/3,1,1), with distinct random scrambles. The acceptance gate is agreement within three reported uncertainty units, coefficient by coefficient, together with the subthreshold check and independent normalization audit. This is an operational numerical check, not a theorem about error coverage.</p><p>The specialized spectral evaluator took a median of 4.73 ms for both imaginary coefficients in seven repeated evaluations with quadrature nodes prepared. The refined full complex scalar run took about 808 seconds. Their outputs and accuracy requests differ, so these times demonstrate a useful specialized calculation without asserting a universal speed factor. A thirty-point energy-and-angle table accompanies the result.</p>
+<nav aria-label="Section 35 navigation" class="section-navigation"><a href="#part-physical">Part III</a><a data-contents-return="part-physical" href="#publication-contents">Contents</a></nav></section><section id="two-parameter-uncut"><h2>36. The full two-invariant system and its physical boundary</h2>
+<p>The fixed-angle system of §35 extends to two independent invariants. In the same ordered 65-component basis, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>M</mi><mo>=</mo><mn>1</mn></mrow></math>, the retained rational matrices give</p>
+<div class="equation" id="eq-273"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mo>∂</mo><mi>s</mi></msub><mi>J</mi><mo>=</mo><msub><mi>A</mi><mi>s</mi></msub><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>D</mi><mo stretchy="false">)</mo><mi>J</mi><mo>,</mo><mspace width="2em"></mspace><msub><mo>∂</mo><mi>t</mi></msub><mi>J</mi><mo>=</mo><msub><mi>A</mi><mi>t</mi></msub><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>D</mi><mo stretchy="false">)</mo><mi>J</mi><mo>,</mo><mspace width="2em"></mspace><mi>D</mi><mo>=</mo><mn>4</mn><mo>−</mo><mn>2</mn><mi>ϵ</mi><mo>.</mo></mrow></math></div><a aria-label="Equation 36.1" class="eq-number" href="#eq-273">(36.1)</a></div>
+<p>General mass is restored component by component. For the retained propagator/numerator index vector <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="bold">n</mi></mrow></math>, the common two-loop measure gives</p>
+<div class="equation" id="eq-274"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>J</mi><mrow><mi mathvariant="bold">n</mi></mrow></msub><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>M</mi><mo>,</mo><mi>ϵ</mi><mi>;</mi><msup><mi>μ</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mo>=</mo><msup><mi>M</mi><mrow><mspace width="0.167em"></mspace><mn>4</mn><mo>−</mo><msub><mo>∑</mo><mi>j</mi></msub><msub><mi>n</mi><mi>j</mi></msub></mrow></msup><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mrow><msup><mi>μ</mi><mn>2</mn></msup></mrow><mrow><mi>M</mi></mrow></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mn>2</mn><mi>ϵ</mi></mrow></msup><msub><mi>J</mi><mrow><mi mathvariant="bold">n</mi></mrow></msub><mo stretchy="false">(</mo><mi>s</mi><mo>/</mo><mi>M</mi><mo>,</mo><mi>t</mi><mo>/</mo><mi>M</mi><mo>,</mo><mn>1</mn><mo>,</mo><mi>ϵ</mi><mi>;</mi><mn>1</mn><mo stretchy="false">)</mo><mo>.</mo></mrow></math></div><a aria-label="Equation 36.2" class="eq-number" href="#eq-274">(36.2)</a></div>
+<p>Negative indices are included in the sum. This follows by scaling both loop momenta and all external momenta by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mi>M</mi></msqrt></mrow></math>.</p>
+<p>Both matrices are obtained from a genuine symbolic reduction in independent <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>D</mi></mrow></math>. Their construction does not infer an angular derivative from values on a single ray. The basis, complete derivative targets, compressed reduction export, exact matrices and replay scripts are included under <code>physics/uncut_two_parameter/</code>. Kira 3.1 supplies the reduction; independent rational arithmetic performs the subsequent identities. <a class="cite" href="#r39">[39]</a></p>
+<h3>Two invariant derivatives with a common master basis</h3>
+<p>With all external momenta incoming, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>=</mo><mn>2</mn><msub><mi>p</mi><mn>1</mn></msub><mi>·</mi><msub><mi>p</mi><mn>2</mn></msub></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>t</mi><mo>=</mo><mn>2</mn><msub><mi>p</mi><mn>1</mn></msub><mi>·</mi><msub><mi>p</mi><mn>3</mn></msub></mrow></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>u</mi><mo>=</mo><mo>−</mo><mi>s</mi><mo>−</mo><mi>t</mi></mrow></math>, a variation that changes only <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi></mrow></math> is obtained by fixing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>,</mo><msub><mi>p</mi><mn>3</mn></msub></mrow></math> and applying</p>
+<div class="equation" id="eq-275"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>V</mi><mi>s</mi></msub><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow><mrow><mn>2</mn><mi>s</mi></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>2</mn><mi>s</mi><mo>+</mo><mi>t</mi></mrow><mrow><mn>2</mn><mi>s</mi><mo stretchy="false">(</mo><mi>s</mi><mo>+</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mfrac><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mrow><msub><mi>p</mi><mn>3</mn></msub></mrow><mrow><mn>2</mn><mo stretchy="false">(</mo><mi>s</mi><mo>+</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mfrac><mo>.</mo></mrow></math></div><a aria-label="Equation 36.3" class="eq-number" href="#eq-275">(36.3)</a></div>
+<p>Its scalar products with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>,</mo><msub><mi>p</mi><mn>2</mn></msub><mo>,</mo><msub><mi>p</mi><mn>3</mn></msub></mrow></math> are <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>/</mo><mn>2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>/</mo><mn>2</mn></mrow></math>. Similarly, fixing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>,</mo><msub><mi>p</mi><mn>2</mn></msub></mrow></math> and varying <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>p</mi><mn>3</mn></msub></mrow></math> gives</p>
+<div class="equation" id="eq-276"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>V</mi><mi>t</mi></msub><msub><mi>p</mi><mn>3</mn></msub><mo>=</mo><mfrac><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow><mrow><mn>2</mn><mi>t</mi></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow><mrow><mn>2</mn><mo stretchy="false">(</mo><mi>s</mi><mo>+</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>s</mi><mo>+</mo><mn>2</mn><mi>t</mi></mrow><mrow><mn>2</mn><mi>t</mi><mo stretchy="false">(</mo><mi>s</mi><mo>+</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mfrac><msub><mi>p</mi><mn>3</mn></msub><mo>.</mo></mrow></math></div><a aria-label="Equation 36.4" class="eq-number" href="#eq-276">(36.4)</a></div>
+<p>These induce the commuting coordinate derivatives on invariant scalar integrals. The two derivative lists have 479 and 607 distinct integrals; their union with the retained basis has 764 targets. The same seed bounds as the radial IBP calculation suffice. Closure and the finite IBP census are distinguished from an abstract proof of minimality among every possible basis.</p>
+<p>The complete curvature is checked as an identity of rational functions, including all lower-sector couplings:</p>
+<div class="equation" id="eq-277"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mo>∂</mo><mi>s</mi></msub><msub><mi>A</mi><mi>t</mi></msub><mo>−</mo><msub><mo>∂</mo><mi>t</mi></msub><msub><mi>A</mi><mi>s</mi></msub><mo>+</mo><msub><mi>A</mi><mi>t</mi></msub><msub><mi>A</mi><mi>s</mi></msub><mo>−</mo><msub><mi>A</mi><mi>s</mi></msub><msub><mi>A</mi><mi>t</mi></msub><mo>=</mo><mn>0</mn><mo>.</mo></mrow></math></div><a aria-label="Equation 36.5" class="eq-number" href="#eq-277">(36.5)</a></div>
+<p>The direct cut gauge <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>H</mi></mrow></math> is derived from the seven residues, including the double residue for the dotted master, before consulting these matrices. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>C</mi><mi>s</mi></msub><mo>,</mo><msub><mi>C</mi><mi>t</mi></msub></mrow></math> are the geometric five-period connections, all fifty entries of</p>
+<div class="equation" id="eq-278"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mo>∂</mo><mi>a</mi></msub><mi>H</mi><mo>+</mo><mi>H</mi><msub><mi>C</mi><mi>a</mi></msub><mo>=</mo><msub><mi>A</mi><mrow><mi>a</mi><mo>,</mo><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">p</mi></mrow></mrow></msub><mi>H</mi><mo>,</mo><mspace width="2em"></mspace><mi>a</mi><mo>∈</mo><mo stretchy="false">{</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">}</mo><mo>,</mo></mrow></math></div><a aria-label="Equation 36.6" class="eq-number" href="#eq-278">(36.6)</a></div>
+<p>are then compared independently. The exact chain-rule pullback <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><msub><mi>A</mi><mi>s</mi></msub><mo>−</mo><msub><mi>A</mi><mi>t</mi></msub></mrow></math> at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>3</mn><mi>z</mi><mo>,</mo><mo>−</mo><mi>z</mi><mo stretchy="false">)</mo></mrow></math> reproduces the full radial connection matrix, not only its top block.</p>
+<table><thead><tr><th>Evidence</th><th>Executed result</th></tr></thead><tbody><tr><td>Independent invariants</td><td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>D</mi></mrow></math>, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>M</mi><mo>=</mo><mn>1</mn></mrow></math></td></tr><tr><td>Retained closed basis</td><td>65 masters: 60 lower-sector and 5 top-sector entries</td></tr><tr><td>Nonzero rational coefficients</td><td>1040 in the s direction; 947 in the t direction</td></tr><tr><td>Full curvature</td><td>All 4,225 entries vanish exactly</td></tr><tr><td>Independent top-sector comparison</td><td>All 50 gauge identities hold; all five lifts are independently derived</td></tr><tr><td>Complete original-ray restriction</td><td>All 4,225 entries match the previous 65-master connection</td></tr><tr><td>Independent lower-sector snapshot</td><td>Both complete 60-by-60 blocks match the independently reduced snapshot</td></tr><tr><td>Regular-point denominator certificate</td><td>Every reduced denominator is nonzero at the declared rational anchor</td></tr><tr><td>Reconstruction from the bundled archive</td><td>All 8,450 matrix positions and basis metadata reproduce exactly, without Kira or Fermat</td></tr></tbody></table>
+<h3>The two vacuum functions determine the two-variable solution</h3>
+<div class="theorem" data-statement-kind="proposition" data-statement-number="36.1" data-statement-title="Two-invariant boundary uniqueness" id="two-invariant-boundary-proposition"><p class="label"><a aria-label="Permalink to Proposition 36.1" class="statement-reference" href="#two-invariant-boundary-proposition">Proposition 36.1</a> · Two-invariant boundary uniqueness</p><p>Among solutions analytic in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></math> near zero and meromorphic in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi></mrow></math> near four, the retained 65-by-2 vacuum vector determines the full two-invariant physical germ. No new angular boundary constant is required.</p></div>
+<div class="equation" id="eq-279"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>J</mi><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mi>D</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>R</mi><mrow><mrow><mi mathvariant="normal">v</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">c</mi></mrow></mrow></msub><mo stretchy="false">(</mo><mi>D</mi><mo stretchy="false">)</mo><mo>(</mo><mtable><mtr><mtd><mi>T</mi><mo stretchy="false">(</mo><mi>D</mi><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mtd></mtr><mtr><mtd><msub><mi>V</mi><mrow><mn>111</mn></mrow></msub><mo stretchy="false">(</mo><mi>D</mi><mo stretchy="false">)</mo></mtd></mtr></mtable><mo>)</mo><mo>.</mo></mrow></math></div><a aria-label="Equation 36.7" class="eq-number" href="#eq-279">(36.7)</a></div>
+<p>Restrict two candidate germs to the original ray. The 27-sector indicial theorem of §35 makes their entire vectors equal there. An exact common-denominator test at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>D</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>3</mn><mo>/</mo><mn>32</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>/</mo><mn>32</mn><mo>,</mo><mn>99</mn><mo>/</mo><mn>25</mn><mo stretchy="false">)</mo></mrow></math> shows that this ray is not contained in the singular divisor. Arbitrarily small generic points on it are therefore ordinary points for generic nearby <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi></mrow></math>. Equality of the full vector at one such point implies local equality of horizontal sections. The identity theorem in two variables, followed by meromorphic continuation in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi></mrow></math>, gives equality at the origin. This argument uses the differential system after obtaining equality on the ray; equality on a curve alone would not determine arbitrary two-variable analytic functions.</p>
+<p>The massive parameter integral supplies existence of the physical germ. Its chosen causal continuation determines a sheet of the multivalued solution. Flatness permits consistent continuation along homotopic nonsingular paths while retaining global monodromy. The detailed theorem and independent audit are bundled.</p>
+<h3>Actual transport away from the original ray</h3>
+<p>An exact affine-path interface exports <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>=</mo><mi>a</mi><mi>z</mi><mo>+</mo><mi>b</mi><mo>,</mo><mtext> </mtext><mi>t</mi><mo>=</mo><mi>c</mi><mi>z</mi><mo>+</mo><mi>e</mi></mrow></math> with connection <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><msub><mi>A</mi><mi>s</mi></msub><mo>+</mo><mi>c</mi><msub><mi>A</mi><mi>t</mi></msub></mrow></math>. The vacuum-initialized numerical adapter uses paths through the origin; it explicitly rejects shifted paths with that initializer. The full 65-vector is transported at four retained regulator values, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>ϵ</mi><mo>=</mo><mi>±</mi><msup><mn>10</mn><mrow><mo>−</mo><mn>5</mn></mrow></msup><mo>,</mo><mi>±</mi><mn>5</mn><mi>·</mi><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></mrow></math>. Centered even and odd quotients, with Richardson cancellation, give the scalar coefficients through first order. The stored vectors retain all other masters at these finite regulator values.</p>
+<table class="global-benchmark"><thead><tr><th>(s,t)</th><th>Order</th><th>Re I, numerical</th><th>Im I, numerical</th><th>Absolute cut difference</th></tr></thead><tbody><tr><td>(12, -4)</td><td>ε<sup>0</sup></td><td>0.032110211709904</td><td>-0.049950334988358</td><td>9.6e-17</td></tr><tr><td>(12, -4)</td><td>ε<sup>1</sup></td><td>0.113180500048258</td><td>-0.021730686368816</td><td>1.2e-16</td></tr><tr><td>(5, -2)</td><td>ε<sup>0</sup></td><td>-0.078726376953861</td><td>-0.093897022402576</td><td>1.2e-16</td></tr><tr><td>(5, -2)</td><td>ε<sup>1</sup></td><td>-0.073714078799529</td><td>-0.284312137173796</td><td>4.3e-16</td></tr><tr><td>(12, -3)</td><td>ε<sup>0</sup></td><td>0.032083461412118</td><td>-0.050142494329715</td><td>1e-16</td></tr><tr><td>(12, -3)</td><td>ε<sup>1</sup></td><td>0.113261114455458</td><td>-0.022257882778909</td><td>1.1e-16</td></tr></tbody></table><p>All entries use M=μ²=1. At (5,−2), the largest discrepancy among the four real/imaginary comparisons with independent pySecDec is 0.966 reported uncertainty units. More digits are retained in the receipts for reproducibility; the table is a numerical readout, not a certified decimal enclosure.</p>
+<p>A separately generated pySecDec calculation at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>5</mn><mo>,</mo><mo>−</mo><mn>2</mn><mo stretchy="false">)</mo></mrow></math> uses the unrestricted two-invariant Symanzik polynomial. Both real and imaginary scalar coefficients are compared with the transported values. Above the new three-particle threshold, the complete cut sum in §38 independently checks the imaginary coefficients. These are numerical agreements at the recorded precision; neither QMC uncertainty estimates nor internal ODE ball radii bound total numerical error. <a class="cite" href="#r40">[40]</a> <a class="cite" href="#r42">[42]</a></p>
+<nav aria-label="Section 36 navigation" class="section-navigation"><a href="#part-physical">Part III</a><a data-contents-return="part-physical" href="#publication-contents">Contents</a></nav></section><section id="finite-energy-spectral"><h2>37. The complete discontinuity at finite energy</h2>
+<p>The threshold expansion extends to a useful finite region:</p>
+<div class="equation" id="eq-238"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>M</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo><mspace width="2em"></mspace><mn>4</mn><mi>M</mi><mo>&lt;</mo><mi>s</mi><mo>&lt;</mo><mn>9</mn><mi>M</mi><mo>,</mo><mspace width="2em"></mspace><mo>−</mo><mi>s</mi><mo>&lt;</mo><mi>t</mi><mo>&lt;</mo><mn>0</mn><mo>.</mo></mrow></math></div><a aria-label="Equation 37.1" class="eq-number" href="#eq-238">(37.1)</a></div>
+<p>There are exactly four <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi></mrow></math>-channel vertex partitions. Their cut sets are <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">{</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo stretchy="false">}</mo></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">{</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>7</mn><mo stretchy="false">}</mo></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">{</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>6</mn><mo stretchy="false">}</mo></mrow></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">{</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>7</mn><mo stretchy="false">}</mo></mrow></math>. The three-particle cuts require <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>≥</mo><mn>9</mn><mi>M</mi></mrow></math>. The last partition has no positive-energy support at its massless outgoing vertices. Thus only the two-particle cut survives in this band. Its remaining tree denominator is bounded away from zero, and its box polynomial satisfies <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>F</mi><mi>◻</mi></msub><mo>≥</mo><mn>3</mn><mi>M</mi><mo>/</mo><mn>4</mn></mrow></math> on the normalized simplex. These bounds exclude an extra pinch in the surviving integration domain.</p>
+<p>Put <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>β</mi><mo>=</mo><msqrt><mrow><mn>1</mn><mo>−</mo><mn>4</mn><mi>M</mi><mo>/</mo><mi>s</mi></mrow></msqrt></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>S</mi><mo>=</mo><mi>s</mi><mo>/</mo><mi>M</mi></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>t</mi><mo>/</mo><mi>s</mi></mrow></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>κ</mi><mo>=</mo><msup><mi>μ</mi><mn>2</mn></msup><mo>/</mo><mi>M</mi></mrow></math>. The normalization is</p>
+<div class="equation" id="eq-239"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><menclose notation="box"><mrow><msub><mo>Disc</mo><mi>s</mi></msub><mi>I</mi><mo>=</mo><mo>−</mo><mi>i</mi><mi>π</mi><msup><mi>M</mi><mrow><mo>−</mo><mn>3</mn></mrow></msup><mi>β</mi><mo maxsize="1.2em" minsize="1.2em">[</mo><msub><mi>S</mi><mn>0</mn></msub><mo stretchy="false">(</mo><mi>β</mi><mo>,</mo><mi>c</mi><mo stretchy="false">)</mo><mo>+</mo><mi>ϵ</mi><msub><mi>S</mi><mn>1</mn></msub><mo stretchy="false">(</mo><mi>β</mi><mo>,</mo><mi>c</mi><mi>;</mi><mi>κ</mi><mo stretchy="false">)</mo><mo>+</mo><mi>O</mi><mo stretchy="false">(</mo><msup><mi>ϵ</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mo maxsize="1.2em" minsize="1.2em">]</mo><mo>.</mo></mrow></menclose></mrow></math></div><a aria-label="Equation 37.2" class="eq-number" href="#eq-239">(37.2)</a></div>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>b</mi><mn>0</mn></msub><mo stretchy="false">(</mo><mi>v</mi><mo stretchy="false">)</mo></mrow></math> be the dimensionless positive box integral and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>b</mi><mn>1</mn></msub><mo stretchy="false">(</mo><mi>v</mi><mo stretchy="false">)</mo></mrow></math> its first regulator derivative before the Gamma prefactor. Define</p>
+<div class="equation" id="eq-240"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>1</mn><mo>−</mo><mi>β</mi><mi>v</mi><mi>c</mi><mo>,</mo><mspace width="2em"></mspace><mi>d</mi><mo>=</mo><msqrt><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>β</mi><mn>2</mn></msup><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msup><mi>c</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow></msqrt><mo>,</mo></mrow></math></div><a aria-label="Equation 37.3" class="eq-number" href="#eq-240">(37.3)</a></div>
+<div class="equation" id="eq-241"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mn>2</mn><mi>log</mi><mfrac><mrow><mi>a</mi><mo>+</mo><mi>d</mi></mrow><mrow><mn>2</mn><mi>d</mi></mrow></mfrac><mo>,</mo><mspace width="2em"></mspace><mi>p</mi><mo>=</mo><mn>1</mn><mo>+</mo><mi>log</mi><mn>4</mn><mo>+</mo><mn>2</mn><mi>log</mi><mi>κ</mi><mo>−</mo><mi>log</mi><mi>S</mi><mo>−</mo><mn>2</mn><mi>log</mi><mi>β</mi><mo>.</mo></mrow></math></div><a aria-label="Equation 37.4" class="eq-number" href="#eq-241">(37.4)</a></div>
+<p>Then both coefficients are explicit real quadratures:</p>
+<div class="equation" id="eq-242"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mfrac><mn>2</mn><mi>S</mi></mfrac><msubsup><mo>∫</mo><mrow><mo>−</mo><mn>1</mn></mrow><mn>1</mn></msubsup><mfrac><mrow><msub><mi>b</mi><mn>0</mn></msub><mo stretchy="false">(</mo><mi>v</mi><mo stretchy="false">)</mo></mrow><mrow><mi>d</mi></mrow></mfrac><mspace width="0.167em"></mspace><mi>d</mi><mi>v</mi><mo>,</mo></mrow></math></div><a aria-label="Equation 37.5" class="eq-number" href="#eq-242">(37.5)</a></div>
+<div class="equation" id="eq-243"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>=</mo><mfrac><mn>2</mn><mi>S</mi></mfrac><msubsup><mo>∫</mo><mrow><mo>−</mo><mn>1</mn></mrow><mn>1</mn></msubsup><mfrac><mrow><msub><mi>b</mi><mn>1</mn></msub><mo stretchy="false">(</mo><mi>v</mi><mo stretchy="false">)</mo><mo>+</mo><msub><mi>b</mi><mn>0</mn></msub><mo stretchy="false">(</mo><mi>v</mi><mo stretchy="false">)</mo><mo stretchy="false">[</mo><mi>h</mi><mo>−</mo><mi>log</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mo>+</mo><mi>p</mi><mo stretchy="false">]</mo></mrow><mrow><mi>d</mi></mrow></mfrac><mspace width="0.167em"></mspace><mi>d</mi><mi>v</mi><mo>.</mo></mrow></math></div><a aria-label="Equation 37.6" class="eq-number" href="#eq-243">(37.6)</a></div>
+<p>One box parameter and the cut azimuth have already been integrated analytically. A separate finite-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>ϵ</mi></mrow></math> implementation uses the actual hypergeometric angular function and supplies an independent derivative check. Near threshold, the evaluator returns <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>+</mo><mn>2</mn><mi>log</mi><mi>β</mi><mspace width="0.167em"></mspace><msub><mi>S</mi><mn>0</mn></msub></mrow></math> directly, avoiding subtraction of divergent terms.</p>
+<figure data-publication-number="11" id="finite-spectral-figure"><svg aria-label="Finite-energy spectral density and regularized regulator coefficient, with certified interior points." height="302.4pt" role="img" version="1.1" viewbox="0 0 792 302.4" width="792pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<metadata>
+<rdf:rdf xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<cc:work>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
+<dc:format>image/svg+xml</dc:format>
+<dc:creator>
+<cc:agent>
+<dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+</cc:agent>
+</dc:creator>
+</cc:work>
+</rdf:rdf>
+</metadata>
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g data-original-id="figure_1" id="annular-svg-9-figure_1">
+<g data-original-id="patch_1" id="annular-svg-9-patch_1">
+<path d="M 0 302.4 
+L 792 302.4 
+L 792 0 
+L 0 0 
+z
+" style="fill: #ffffff"></path>
+</g>
+<g data-original-id="axes_1" id="annular-svg-9-axes_1">
+<g data-original-id="patch_2" id="annular-svg-9-patch_2">
+<path d="M 45.94399 269.021635 
+L 388.797812 269.021635 
+L 388.797812 25.358521 
+L 45.94399 25.358521 
+z
+" style="fill: #ffffff"></path>
+</g>
+<g data-original-id="matplotlib.axis_1" id="annular-svg-9-matplotlib.axis_1">
+<g data-original-id="xtick_1" id="annular-svg-9-xtick_1">
+<g data-original-id="line2d_1" id="annular-svg-9-line2d_1">
+<defs>
+<path d="M 0 0 
+L 0 3.5 
+" data-original-id="m6bbff59098" id="annular-svg-9-m6bbff59098" style="stroke: #536b75; stroke-width: 0.8"></path>
+</defs>
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="45.94399" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_1" id="annular-svg-9-text_1">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 45.94399 283.620073)" x="45.94399" y="283.620073">4</text>
+</g>
+</g>
+<g data-original-id="xtick_2" id="annular-svg-9-xtick_2">
+<g data-original-id="line2d_2" id="annular-svg-9-line2d_2">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="114.514754" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_2" id="annular-svg-9-text_2">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 114.514754 283.620073)" x="114.514754" y="283.620073">5</text>
+</g>
+</g>
+<g data-original-id="xtick_3" id="annular-svg-9-xtick_3">
+<g data-original-id="line2d_3" id="annular-svg-9-line2d_3">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="183.085519" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_3" id="annular-svg-9-text_3">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 183.085519 283.620073)" x="183.085519" y="283.620073">6</text>
+</g>
+</g>
+<g data-original-id="xtick_4" id="annular-svg-9-xtick_4">
+<g data-original-id="line2d_4" id="annular-svg-9-line2d_4">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="251.656283" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_4" id="annular-svg-9-text_4">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 251.656283 283.620073)" x="251.656283" y="283.620073">7</text>
+</g>
+</g>
+<g data-original-id="xtick_5" id="annular-svg-9-xtick_5">
+<g data-original-id="line2d_5" id="annular-svg-9-line2d_5">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="320.227048" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_5" id="annular-svg-9-text_5">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 320.227048 283.620073)" x="320.227048" y="283.620073">8</text>
+</g>
+</g>
+<g data-original-id="xtick_6" id="annular-svg-9-xtick_6">
+<g data-original-id="line2d_6" id="annular-svg-9-line2d_6">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="388.797812" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_6" id="annular-svg-9-text_6">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 388.797812 283.620073)" x="388.797812" y="283.620073">9</text>
+</g>
+</g>
+<g data-original-id="text_7" id="annular-svg-9-text_7">
+<!-- Energy variable $s/M$ -->
+<g style="fill: #233e4b" transform="translate(167.820901 297.29976)">
+<text>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="0" y="-0.40625">E</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="6.318359" y="-0.40625">n</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="12.65625" y="-0.40625">e</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="18.808594" y="-0.40625">r</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="22.919922" y="-0.40625">g</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="29.267578" y="-0.40625">y</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="35.185547" y="-0.40625"> </tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="38.364258" y="-0.40625">v</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="44.282227" y="-0.40625">a</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="50.410156" y="-0.40625">r</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="54.521484" y="-0.40625">i</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="57.299805" y="-0.40625">a</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="63.427734" y="-0.40625">b</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="69.775391" y="-0.40625">l</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="72.553711" y="-0.40625">e</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="78.706055" y="-0.40625"> </tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="87.094727" y="-0.40625">/</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="81.884766" y="-0.40625">s</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="90.463867" y="-0.40625">M</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="matplotlib.axis_2" id="annular-svg-9-matplotlib.axis_2">
+<g data-original-id="ytick_1" id="annular-svg-9-ytick_1">
+<g data-original-id="line2d_7" id="annular-svg-9-line2d_7">
+<path clip-path="url(#annular-svg-9-pf3f05f5cc0)" d="M 45.94399 229.099598 
+L 388.797812 229.099598 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_8" id="annular-svg-9-line2d_8">
+<defs>
+<path d="M 0 0 
+L -3.5 0 
+" data-original-id="m115920491b" id="annular-svg-9-m115920491b" style="stroke: #536b75; stroke-width: 0.8"></path>
+</defs>
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="45.94399" xlink:href="#annular-svg-9-m115920491b" y="229.099598"></use>
+</g>
+</g>
+<g data-original-id="text_8" id="annular-svg-9-text_8">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 38.94399 232.898817)" x="38.94399" y="232.898817">0.08</text>
+</g>
+</g>
+<g data-original-id="ytick_2" id="annular-svg-9-ytick_2">
+<g data-original-id="line2d_9" id="annular-svg-9-line2d_9">
+<path clip-path="url(#annular-svg-9-pf3f05f5cc0)" d="M 45.94399 185.861481 
+L 388.797812 185.861481 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_10" id="annular-svg-9-line2d_10">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="45.94399" xlink:href="#annular-svg-9-m115920491b" y="185.861481"></use>
+</g>
+</g>
+<g data-original-id="text_9" id="annular-svg-9-text_9">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 38.94399 189.6607)" x="38.94399" y="189.6607">0.10</text>
+</g>
+</g>
+<g data-original-id="ytick_3" id="annular-svg-9-ytick_3">
+<g data-original-id="line2d_11" id="annular-svg-9-line2d_11">
+<path clip-path="url(#annular-svg-9-pf3f05f5cc0)" d="M 45.94399 142.623364 
+L 388.797812 142.623364 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_12" id="annular-svg-9-line2d_12">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="45.94399" xlink:href="#annular-svg-9-m115920491b" y="142.623364"></use>
+</g>
+</g>
+<g data-original-id="text_10" id="annular-svg-9-text_10">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 38.94399 146.422583)" x="38.94399" y="146.422583">0.12</text>
+</g>
+</g>
+<g data-original-id="ytick_4" id="annular-svg-9-ytick_4">
+<g data-original-id="line2d_13" id="annular-svg-9-line2d_13">
+<path clip-path="url(#annular-svg-9-pf3f05f5cc0)" d="M 45.94399 99.385247 
+L 388.797812 99.385247 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_14" id="annular-svg-9-line2d_14">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="45.94399" xlink:href="#annular-svg-9-m115920491b" y="99.385247"></use>
+</g>
+</g>
+<g data-original-id="text_11" id="annular-svg-9-text_11">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 38.94399 103.184466)" x="38.94399" y="103.184466">0.14</text>
+</g>
+</g>
+<g data-original-id="ytick_5" id="annular-svg-9-ytick_5">
+<g data-original-id="line2d_15" id="annular-svg-9-line2d_15">
+<path clip-path="url(#annular-svg-9-pf3f05f5cc0)" d="M 45.94399 56.14713 
+L 388.797812 56.14713 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_16" id="annular-svg-9-line2d_16">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="45.94399" xlink:href="#annular-svg-9-m115920491b" y="56.14713"></use>
+</g>
+</g>
+<g data-original-id="text_12" id="annular-svg-9-text_12">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 38.94399 59.946349)" x="38.94399" y="59.946349">0.16</text>
+</g>
+</g>
+<g data-original-id="text_13" id="annular-svg-9-text_13">
+<!-- $S_0$ -->
+<g style="fill: #233e4b" transform="translate(10.598677 152.740078) rotate(-90)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="0" y="-0.578125">S</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #233e4b" x="6.347656" y="1.0625">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="line2d_17" id="annular-svg-9-line2d_17">
+<path clip-path="url(#annular-svg-9-pf3f05f5cc0)" d="M 45.950847 36.434117 
+L 49.378631 41.053313 
+L 52.806415 45.573937 
+L 56.234199 49.999086 
+L 59.661983 54.331728 
+L 63.089767 58.574706 
+L 66.517551 62.730745 
+L 69.945335 66.80246 
+L 73.373119 70.79236 
+L 76.800903 74.702854 
+L 80.228687 78.536257 
+L 83.65647 82.294792 
+L 87.084254 85.980598 
+L 90.512038 89.595729 
+L 93.939822 93.142166 
+L 97.367606 96.621812 
+L 100.79539 100.036501 
+L 104.223174 103.387999 
+L 107.650958 106.678009 
+L 111.078742 109.908172 
+L 114.506526 113.080071 
+L 117.93431 116.195232 
+L 121.362094 119.255128 
+L 124.789878 122.261182 
+L 128.217662 125.214767 
+L 131.645446 128.117211 
+L 135.07323 130.969795 
+L 138.501014 133.773758 
+L 141.928798 136.530299 
+L 145.356582 139.240576 
+L 148.784365 141.905712 
+L 152.212149 144.52679 
+L 155.639933 147.104862 
+L 159.067717 149.640944 
+L 162.495501 152.136022 
+L 165.923285 154.59105 
+L 169.351069 157.006953 
+L 172.778853 159.384627 
+L 176.206637 161.724943 
+L 179.634421 164.028742 
+L 183.062205 166.296842 
+L 186.489989 168.530038 
+L 189.917773 170.729099 
+L 193.345557 172.894773 
+L 196.773341 175.027786 
+L 200.201125 177.128843 
+L 203.628909 179.198629 
+L 207.056693 181.237809 
+L 210.484477 183.247029 
+L 213.91226 185.22692 
+L 217.340044 187.178091 
+L 220.767828 189.101137 
+L 224.195612 190.996636 
+L 227.623396 192.865151 
+L 231.05118 194.707228 
+L 234.478964 196.523401 
+L 237.906748 198.314187 
+L 241.334532 200.080092 
+L 244.762316 201.821607 
+L 248.1901 203.53921 
+L 251.617884 205.233369 
+L 255.045668 206.904536 
+L 258.473452 208.553155 
+L 261.901236 210.179658 
+L 265.32902 211.784464 
+L 268.756804 213.367985 
+L 272.184588 214.930619 
+L 275.612371 216.472757 
+L 279.040155 217.994779 
+L 282.467939 219.497057 
+L 285.895723 220.979952 
+L 289.323507 222.443818 
+L 292.751291 223.888999 
+L 296.179075 225.315833 
+L 299.606859 226.724648 
+L 303.034643 228.115765 
+L 306.462427 229.489497 
+L 309.890211 230.846152 
+L 313.317995 232.186027 
+L 316.745779 233.509415 
+L 320.173563 234.816602 
+L 323.601347 236.107867 
+L 327.029131 237.383483 
+L 330.456915 238.643716 
+L 333.884699 239.888826 
+L 337.312483 241.11907 
+L 340.740266 242.334696 
+L 344.16805 243.535948 
+L 347.595834 244.723064 
+L 351.023618 245.896279 
+L 354.451402 247.055819 
+L 357.879186 248.201909 
+L 361.30697 249.334767 
+L 364.734754 250.454607 
+L 368.162538 251.561638 
+L 371.590322 252.656067 
+L 375.018106 253.738092 
+L 378.44589 254.807912 
+L 381.873674 255.865718 
+L 385.301458 256.911698 
+L 388.729242 257.946039 
+" style="fill: none; stroke: #8c9da6; stroke-width: 1.9; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_18" id="annular-svg-9-line2d_18">
+<path clip-path="url(#annular-svg-9-pf3f05f5cc0)" d="M 45.950847 36.434117 
+L 49.378631 41.053257 
+L 52.806415 45.573718 
+L 56.234199 49.998602 
+L 59.661983 54.33088 
+L 63.089767 58.573398 
+L 66.517551 62.728887 
+L 69.945335 66.799964 
+L 73.373119 70.789143 
+L 76.800903 74.698837 
+L 80.228687 78.531363 
+L 83.65647 82.288948 
+L 87.084254 85.973733 
+L 90.512038 89.587778 
+L 93.939822 93.133064 
+L 97.367606 96.611498 
+L 100.79539 100.024916 
+L 104.223174 103.375089 
+L 107.650958 106.66372 
+L 111.078742 109.892453 
+L 114.506526 113.062874 
+L 117.93431 116.176511 
+L 121.362094 119.23484 
+L 124.789878 122.239285 
+L 128.217662 125.191222 
+L 131.645446 128.09198 
+L 135.07323 130.942842 
+L 138.501014 133.745051 
+L 141.928798 136.499805 
+L 145.356582 139.208266 
+L 148.784365 141.871556 
+L 152.212149 144.490762 
+L 155.639933 147.066937 
+L 159.067717 149.601098 
+L 162.495501 152.094233 
+L 165.923285 154.547296 
+L 169.351069 156.961216 
+L 172.778853 159.336888 
+L 176.206637 161.675185 
+L 179.634421 163.976949 
+L 183.062205 166.243001 
+L 186.489989 168.474134 
+L 189.917773 170.671121 
+L 193.345557 172.834709 
+L 196.773341 174.965626 
+L 200.201125 177.064577 
+L 203.628909 179.132249 
+L 207.056693 181.169307 
+L 210.484477 183.1764 
+L 213.91226 185.154157 
+L 217.340044 187.103189 
+L 220.767828 189.024093 
+L 224.195612 190.917446 
+L 227.623396 192.783812 
+L 231.05118 194.623739 
+L 234.478964 196.43776 
+L 237.906748 198.226394 
+L 241.334532 199.990147 
+L 244.762316 201.72951 
+L 248.1901 203.444963 
+L 251.617884 205.136972 
+L 255.045668 206.805993 
+L 258.473452 208.452469 
+L 261.901236 210.076831 
+L 265.32902 211.679501 
+L 268.756804 213.260889 
+L 272.184588 214.821396 
+L 275.612371 216.361411 
+L 279.040155 217.881316 
+L 282.467939 219.381482 
+L 285.895723 220.862272 
+L 289.323507 222.324039 
+L 292.751291 223.767129 
+L 296.179075 225.191879 
+L 299.606859 226.598617 
+L 303.034643 227.987666 
+L 306.462427 229.359338 
+L 309.890211 230.71394 
+L 313.317995 232.051772 
+L 316.745779 233.373126 
+L 320.173563 234.678288 
+L 323.601347 235.967537 
+L 327.029131 237.241146 
+L 330.456915 238.499383 
+L 333.884699 239.742507 
+L 337.312483 240.970775 
+L 340.740266 242.184435 
+L 344.16805 243.383732 
+L 347.595834 244.568904 
+L 351.023618 245.740185 
+L 354.451402 246.897803 
+L 357.879186 248.041982 
+L 361.30697 249.172941 
+L 364.734754 250.290892 
+L 368.162538 251.396047 
+L 371.590322 252.488611 
+L 375.018106 253.568783 
+L 378.44589 254.636761 
+L 381.873674 255.692737 
+L 385.301458 256.736901 
+L 388.729242 257.769436 
+" style="fill: none; stroke: #006b72; stroke-width: 1.9; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_19" id="annular-svg-9-line2d_19">
+<path clip-path="url(#annular-svg-9-pf3f05f5cc0)" d="M 45.950847 36.434117 
+L 49.378631 41.053091 
+L 52.806415 45.573063 
+L 56.234199 49.99715 
+L 59.661983 54.328333 
+L 63.089767 58.569473 
+L 66.517551 62.723311 
+L 69.945335 66.792476 
+L 73.373119 70.779493 
+L 76.800903 74.686785 
+L 80.228687 78.516679 
+L 83.65647 82.271413 
+L 87.084254 85.953137 
+L 90.512038 89.56392 
+L 93.939822 93.105751 
+L 97.367606 96.580547 
+L 100.79539 99.990153 
+L 104.223174 103.336344 
+L 107.650958 106.620835 
+L 111.078742 109.845276 
+L 114.506526 113.011259 
+L 117.93431 116.12032 
+L 121.362094 119.173941 
+L 124.789878 122.173553 
+L 128.217662 125.120538 
+L 131.645446 128.016231 
+L 135.07323 130.861921 
+L 138.501014 133.658855 
+L 141.928798 136.408238 
+L 145.356582 139.111237 
+L 148.784365 141.768979 
+L 152.212149 144.382556 
+L 155.639933 146.953025 
+L 159.067717 149.481407 
+L 162.495501 151.968696 
+L 165.923285 154.415849 
+L 169.351069 156.823798 
+L 172.778853 159.193445 
+L 176.206637 161.525664 
+L 179.634421 163.821302 
+L 183.062205 166.081182 
+L 186.489989 168.306102 
+L 189.917773 170.496837 
+L 193.345557 172.654139 
+L 196.773341 174.778736 
+L 200.201125 176.871339 
+L 203.628909 178.932636 
+L 207.056693 180.963295 
+L 210.484477 182.963968 
+L 213.91226 184.935285 
+L 217.340044 186.877863 
+L 220.767828 188.792297 
+L 224.195612 190.679168 
+L 227.623396 192.539044 
+L 231.05118 194.372472 
+L 234.478964 196.179989 
+L 237.906748 197.962116 
+L 241.334532 199.719359 
+L 244.762316 201.452212 
+L 248.1901 203.161158 
+L 251.617884 204.846663 
+L 255.045668 206.509184 
+L 258.473452 208.149167 
+L 261.901236 209.767044 
+L 265.32902 211.363238 
+L 268.756804 212.938162 
+L 272.184588 214.492215 
+L 275.612371 216.025791 
+L 279.040155 217.539271 
+L 282.467939 219.033028 
+L 285.895723 220.507425 
+L 289.323507 221.962818 
+L 292.751291 223.399552 
+L 296.179075 224.817965 
+L 299.606859 226.218388 
+L 303.034643 227.601143 
+L 306.462427 228.966544 
+L 309.890211 230.314898 
+L 313.317995 231.646506 
+L 316.745779 232.961661 
+L 320.173563 234.26065 
+L 323.601347 235.543752 
+L 327.029131 236.811242 
+L 330.456915 238.063386 
+L 333.884699 239.300446 
+L 337.312483 240.522679 
+L 340.740266 241.730333 
+L 344.16805 242.923654 
+L 347.595834 244.10288 
+L 351.023618 245.268245 
+L 354.451402 246.41998 
+L 357.879186 247.558306 
+L 361.30697 248.683444 
+L 364.734754 249.795608 
+L 368.162538 250.895007 
+L 371.590322 251.981848 
+L 375.018106 253.056332 
+L 378.44589 254.118655 
+L 381.873674 255.16901 
+L 385.301458 256.207587 
+L 388.729242 257.23457 
+" style="fill: none; stroke: #bb6538; stroke-width: 1.9; stroke-linecap: square"></path>
+</g>
+<g data-original-id="patch_3" id="annular-svg-9-patch_3">
+<path d="M 45.94399 269.021635 
+L 45.94399 25.358521 
+" style="fill: none; stroke: #bdcacf; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g data-original-id="patch_4" id="annular-svg-9-patch_4">
+<path d="M 45.94399 269.021635 
+L 388.797812 269.021635 
+" style="fill: none; stroke: #bdcacf; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g data-original-id="text_14" id="annular-svg-9-text_14">
+<text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b47" transform="rotate(-0 45.94399 11.358521)" x="45.94399" y="11.358521">Ordinary spectral coefficient</text>
+</g>
+<g data-original-id="line2d_20" id="annular-svg-9-line2d_20">
+<defs>
+<path d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" data-original-id="mb4e2fcf1de" id="annular-svg-9-mb4e2fcf1de" style="stroke: #006b72; stroke-width: 1.4"></path>
+</defs>
+<g clip-path="url(#annular-svg-9-pf3f05f5cc0)">
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.4" x="80.229372" xlink:href="#annular-svg-9-mb4e2fcf1de" y="78.532122"></use>
+</g>
+</g>
+<g data-original-id="line2d_21" id="annular-svg-9-line2d_21">
+<g clip-path="url(#annular-svg-9-pf3f05f5cc0)">
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.4" x="200.22821" xlink:href="#annular-svg-9-mb4e2fcf1de" y="177.081037"></use>
+</g>
+</g>
+<g data-original-id="line2d_22" id="annular-svg-9-line2d_22">
+<g clip-path="url(#annular-svg-9-pf3f05f5cc0)">
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.4" x="353.910932" xlink:href="#annular-svg-9-mb4e2fcf1de" y="246.716176"></use>
+</g>
+</g>
+<g data-original-id="line2d_23" id="annular-svg-9-line2d_23">
+<g clip-path="url(#annular-svg-9-pf3f05f5cc0)">
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.4" x="114.514754" xlink:href="#annular-svg-9-mb4e2fcf1de" y="113.070416"></use>
+</g>
+</g>
+<g data-original-id="legend_1" id="annular-svg-9-legend_1">
+<g data-original-id="line2d_24" id="annular-svg-9-line2d_24">
+<path d="M 304.547969 37.147115 
+L 313.547969 37.147115 
+L 322.547969 37.147115 
+" style="fill: none; stroke: #8c9da6; stroke-width: 1.9; stroke-linecap: square"></path>
+</g>
+<g data-original-id="text_15" id="annular-svg-9-text_15">
+<text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233e4b" transform="rotate(-0 329.747969 40.297115)" x="329.747969" y="40.297115">cos χ = 0</text>
+</g>
+<g data-original-id="line2d_25" id="annular-svg-9-line2d_25">
+<path d="M 304.547969 50.361646 
+L 313.547969 50.361646 
+L 322.547969 50.361646 
+" style="fill: none; stroke: #006b72; stroke-width: 1.9; stroke-linecap: square"></path>
+</g>
+<g data-original-id="text_16" id="annular-svg-9-text_16">
+<text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233e4b" transform="rotate(-0 329.747969 53.511646)" x="329.747969" y="53.511646">cos χ = 1/3</text>
+</g>
+<g data-original-id="line2d_26" id="annular-svg-9-line2d_26">
+<path d="M 304.547969 63.576178 
+L 313.547969 63.576178 
+L 322.547969 63.576178 
+" style="fill: none; stroke: #bb6538; stroke-width: 1.9; stroke-linecap: square"></path>
+</g>
+<g data-original-id="text_17" id="annular-svg-9-text_17">
+<text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233e4b" transform="rotate(-0 329.747969 66.726178)" x="329.747969" y="66.726178">cos χ = 2/3</text>
+</g>
+</g>
+</g>
+<g data-original-id="axes_2" id="annular-svg-9-axes_2">
+<g data-original-id="patch_5" id="annular-svg-9-patch_5">
+<path d="M 442.964687 269.021635 
+L 785.81851 269.021635 
+L 785.81851 25.358521 
+L 442.964687 25.358521 
+z
+" style="fill: #ffffff"></path>
+</g>
+<g data-original-id="matplotlib.axis_3" id="annular-svg-9-matplotlib.axis_3">
+<g data-original-id="xtick_7" id="annular-svg-9-xtick_7">
+<g data-original-id="line2d_27" id="annular-svg-9-line2d_27">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="442.964687" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_18" id="annular-svg-9-text_18">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 442.964687 283.620073)" x="442.964687" y="283.620073">4</text>
+</g>
+</g>
+<g data-original-id="xtick_8" id="annular-svg-9-xtick_8">
+<g data-original-id="line2d_28" id="annular-svg-9-line2d_28">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="511.535452" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_19" id="annular-svg-9-text_19">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 511.535452 283.620073)" x="511.535452" y="283.620073">5</text>
+</g>
+</g>
+<g data-original-id="xtick_9" id="annular-svg-9-xtick_9">
+<g data-original-id="line2d_29" id="annular-svg-9-line2d_29">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="580.106216" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_20" id="annular-svg-9-text_20">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 580.106216 283.620073)" x="580.106216" y="283.620073">6</text>
+</g>
+</g>
+<g data-original-id="xtick_10" id="annular-svg-9-xtick_10">
+<g data-original-id="line2d_30" id="annular-svg-9-line2d_30">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="648.676981" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_21" id="annular-svg-9-text_21">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 648.676981 283.620073)" x="648.676981" y="283.620073">7</text>
+</g>
+</g>
+<g data-original-id="xtick_11" id="annular-svg-9-xtick_11">
+<g data-original-id="line2d_31" id="annular-svg-9-line2d_31">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="717.247745" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_22" id="annular-svg-9-text_22">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 717.247745 283.620073)" x="717.247745" y="283.620073">8</text>
+</g>
+</g>
+<g data-original-id="xtick_12" id="annular-svg-9-xtick_12">
+<g data-original-id="line2d_32" id="annular-svg-9-line2d_32">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="785.81851" xlink:href="#annular-svg-9-m6bbff59098" y="269.021635"></use>
+</g>
+</g>
+<g data-original-id="text_23" id="annular-svg-9-text_23">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536b75" transform="rotate(-0 785.81851 283.620073)" x="785.81851" y="283.620073">9</text>
+</g>
+</g>
+<g data-original-id="text_24" id="annular-svg-9-text_24">
+<!-- Energy variable $s/M$ -->
+<g style="fill: #233e4b" transform="translate(564.841599 297.29976)">
+<text>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="0" y="-0.40625">E</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="6.318359" y="-0.40625">n</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="12.65625" y="-0.40625">e</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="18.808594" y="-0.40625">r</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="22.919922" y="-0.40625">g</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="29.267578" y="-0.40625">y</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="35.185547" y="-0.40625"> </tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="38.364258" y="-0.40625">v</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="44.282227" y="-0.40625">a</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="50.410156" y="-0.40625">r</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="54.521484" y="-0.40625">i</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="57.299805" y="-0.40625">a</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="63.427734" y="-0.40625">b</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="69.775391" y="-0.40625">l</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="72.553711" y="-0.40625">e</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="78.706055" y="-0.40625"> </tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="87.094727" y="-0.40625">/</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="81.884766" y="-0.40625">s</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #233e4b" x="90.463867" y="-0.40625">M</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="matplotlib.axis_4" id="annular-svg-9-matplotlib.axis_4">
+<g data-original-id="ytick_6" id="annular-svg-9-ytick_6">
+<g data-original-id="line2d_33" id="annular-svg-9-line2d_33">
+<path clip-path="url(#annular-svg-9-pdd5c22c3f0)" d="M 442.964687 265.607843 
+L 785.81851 265.607843 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g data-original-id="line2d_34" id="annular-svg-9-line2d_34">
+<g>
+<use style="fill: #536b75; stroke: #536b75; stroke-width: 0.8" x="442.964687" xlink:href="#annular-svg-9-m115920491b" y="265.607843"></use>
+</g>
+</g>
+<g data-original-id="text_25" id="annular-svg-9-text_25">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536b75" transform="rotate(-0 435.964687 269.407062)" x="435.964687" y="269.407062">0.05</text>
+</g>
+</g>

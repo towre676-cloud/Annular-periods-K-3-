@@ -1,0 +1,1000 @@
+      stages:[
+        {at:0,title:'Trace the parameter circle',detail:'The displayed path is s(θ) = 4 − 0.2 eⁱᶿ at t = −1. The cursor starts at s = 3.8 and follows the given positive circuit.'},
+        {at:.35,title:'The parameter returns to its starting point',detail:'The archived continuation is compared with the displayed integer matrix. The reported maximum discrepancy is 3.94 × 10⁻¹³.'},
+        {at:.44,title:'Read the γ₂ column',detail:'The first cycle plane illustrates the integer endpoint action γ₂ ↦ γ₂ − γ₁. The grey reference and the colored image show the displacement.'},
+        {at:.62,title:'Read the γ₃ column',detail:'The second cycle plane illustrates γ₃ ↦ γ₃ + 2γ₁. Both changed columns move along the same γ₁ direction.'},
+        {at:.80,title:'See the common rank-one direction',detail:'Writing E = M − I gives e₁(0, −1, 2, 0, 0). Its image is one-dimensional and E² = 0.'},
+        {at:.92,title:'Hold the complete endpoint action',detail:'The other basis cycles γ₁, γ₄, and γ₅ are fixed. The original caption retains the numerical status of the integer identification.'}
+      ],render(p){
+        const f=A.phase(p,.015,.35),theta=2*Math.PI*f;
+        const steps=Math.max(1,Math.ceil(f*160)),pts=[];
+        for(let i=0;i<=steps;i++){const a=theta*i/steps;pts.push([cx-r*Math.cos(a),cy+r*Math.sin(a)]);}
+        trace.setAttribute('d',pts.map((v,i)=>(i?'L':'M')+v.join(',')).join(' '));
+        const end=pts[pts.length-1];attr(dot,{cx:end[0],cy:end[1]});
+        angle.textContent='θ = '+(2*f).toFixed(2)+'π';
+        const re=4-.2*Math.cos(theta),im=-.2*Math.sin(theta);param.textContent='s = '+re.toFixed(3)+(im<-.0005?' − ':' + ')+Math.abs(im).toFixed(3)+'i';
+        const travel=A.phase(p,.35,.43);attr(transfer,{cx:329+61*travel,cy:225,opacity:p>=.35&&p<.44?1:0});
+        const lf=smooth(A.phase(p,.44,.60)),rf=smooth(A.phase(p,.62,.78));left.render(lf);right.render(rf);
+        const col=p>=.44&&p<.62?1:p>=.62&&p<.80?2:-1;
+        attr(column,{x:756+36*Math.max(0,col),fill:col===1?C.rust:C.teal,opacity:col>=0?1:0});
+        for(let i=0;i<5;i++)for(let j=0;j<5;j++){
+          const changed=i===0&&(j===1||j===2),on=changed&&(j===col||p>=.80);
+          attr(grid.entries[i][j].text,{fill:on?(j===1?C.rust:C.teal):M[i][j]?C.ink:'#afbfba','font-weight':on?750:M[i][j]?550:400});
+          attr(grid.entries[i][j].back,{fill:on?(j===1?C.rust:C.teal):'none','fill-opacity':.10});
+        }
+        rank.setAttribute('fill',p>=.80?C.teal:C.muted);
+      }});
+  }
+  for(const[name,setup]of [['exact readout theater',observation],['cycle-action theater',monodromy]]){
+    try{setup();}catch(error){console.warn('Annular advanced figure unavailable: '+name,error);}
+  }
+})();
+
+
+/* Geometric demonstrations derived from the retained tangent directions and curve equations. */
+(() => {
+  'use strict';
+  const A=window.AnnularMotion;
+  if(!A||!A.upgrade)return;
+  const C={paper:'#fffefb',ink:'#18323e',muted:'#657c83',teal:'#006f75',rust:'#bd542e',gold:'#b18b4f',rule:'#d9e5df',wash:'#edf5f1'};
+  const E=A.el;
+  const clamp=x=>Math.max(0,Math.min(1,x));
+  const mix=(a,b,t)=>a+(b-a)*t;
+  const smooth=x=>{x=clamp(x);return x*x*(3-2*x);};
+  const set=(node,attrs)=>{for(const [k,v] of Object.entries(attrs))node.setAttribute(k,String(v));};
+  const add=(parent,tag,attrs={},text)=>{const n=E(tag,attrs,text);parent.append(n);return n;};
+  const text=(parent,x,y,value,size=14,fill=C.ink,attrs={})=>add(parent,'text',{x,y,fill,'font-family':'system-ui,-apple-system,Segoe UI,sans-serif','font-size':size,...attrs},value);
+  const line=(parent,x1,y1,x2,y2,color=C.rule,width=1,attrs={})=>add(parent,'line',{x1,y1,x2,y2,stroke:color,'stroke-width':width,...attrs});
+  const rule=(parent,y)=>line(parent,28,y,1072,y);
+  const group=(parent,attrs={})=>add(parent,'g',attrs);
+  const fmt=(x,d=3)=>Math.abs(x)<1e-8?'0':Number(x.toPrecision(d)).toString().replace('-','−');
+  const svg=(id,height,label)=>{
+    const root=E('svg',{viewBox:`0 0 1100 ${height}`,role:'img','aria-label':label,'class':'advanced-plate geometry-plate','data-demonstration':id});
+    add(root,'rect',{x:0,y:0,width:1100,height,fill:C.paper});
+    add(root,'title',{},label);
+    return root;
+  };
+  function dot(parent,x,y,color,r=4.3){return add(parent,'circle',{cx:x,cy:y,r,fill:color,stroke:C.paper,'stroke-width':1.6});}
+  function trace(path,head,color,width=3.1){
+    let length=0;
+    return f=>{
+      if(!length)length=path.getTotalLength();
+      path.setAttribute('stroke-dasharray',length+' '+length);
+      path.setAttribute('stroke-dashoffset',String(length*(1-clamp(f))));
+      const p=path.getPointAtLength(length*clamp(f));set(head,{cx:p.x,cy:p.y});
+    };
+  }
+  function heading(parent,kicker,title,subtitle){
+    text(parent,30,30,kicker,10,C.teal,{'font-weight':750,'letter-spacing':'1.4'});
+    text(parent,30,61,title,26,C.ink,{'font-weight':650,'letter-spacing':'-.5'});
+    text(parent,30,86,subtitle,12.5,C.muted);
+    rule(parent,106);
+  }
+  const section=(parent,x,y,index,label)=>{
+    text(parent,x,y,index,11,C.teal,{'font-weight':750,'letter-spacing':'1'});
+    text(parent,x+25,y,label,14,C.ink,{'font-weight':650});
+  };
+
+  function branches(){
+    const root=svg('normalization-tangents',650,'Six normalization labels mapped to one image, their exact tangent directions, and the balanced divisor orders.');
+    heading(root,'NORMALIZATION  →  TANGENT CONE  →  DIVISOR BALANCE','Six branches meet; their directions remain distinct.','D = [2]C   ·   y² = x(x − 1)(x − 2)(x − 3)(x − 5)   ·   the normalization incidence at left is schematic');
+    section(root,30,138,'A','Ordered preimages');
+    section(root,340,138,'B','Exact tangent directions');
+    section(root,820,138,'C','Divisor orders');
+    line(root,790,157,790,469,C.rule);
+    const values=[0,1,2,3,5,Infinity],labels=['0','1','2','3','5','∞'];
+    const colors=['#007b82','#327e92','#496e91','#7c708b','#a4834c',C.rust];
+    const cx=544,cy=312,radius=145;
+    const sources=[],routes=[],routeHeads=[],routeTraces=[],rays=[],rayHeads=[],rayTraces=[],rows=[],balances=[];
+    const preimageY=[190,236,282,328,374,420];
+    const sourceGuideline=add(root,'path',{d:'M 96 171 C 55 208 55 401 96 439',fill:'none',stroke:'#c5d8d3','stroke-width':1.5});
+    sourceGuideline.setAttribute('stroke-dasharray','2 5');
+    for(let i=0;i<6;i++){
+      const y=preimageY[i],c=colors[i];
+      const route=add(root,'path',{d:`M 160 ${y} C 237 ${y} 267 312 327 312`,fill:'none',stroke:c,'stroke-width':1.2,'stroke-opacity':.17});
+      const moving=add(root,'path',{d:route.getAttribute('d'),fill:'none',stroke:c,'stroke-width':2.1});
+      const bead=dot(root,160,y,c,4.1);
+      routes.push(moving);routeHeads.push(bead);routeTraces.push(trace(moving,bead,c));
+      const sg=group(root);
+      const halo=add(sg,'circle',{cx:100,cy:y,r:14,fill:C.paper,stroke:c,'stroke-width':1.5});
+      const core=dot(sg,100,y,c,3.2);
+      text(sg,127,y+5,'q'+(['₀','₁','₂','₃','₅','∞'][i]),16,c,{'font-weight':600});
+      text(sg,51,y+4,String(i+1).padStart(2,'0'),10,C.muted,{'text-anchor':'end'});
+      sources.push({sg,halo,core});
+      const dx=Number.isFinite(values[i])?1/Math.sqrt(1+values[i]*values[i]):0;
+      const dy=Number.isFinite(values[i])?-values[i]/Math.sqrt(1+values[i]*values[i]):-1;
+      const x1=cx-radius*dx,y1=cy-radius*dy,x2=cx+radius*dx,y2=cy+radius*dy;
+      line(root,x1,y1,x2,y2,c,1.5,{'stroke-opacity':.45});
+      const ray=add(root,'path',{d:`M ${x1} ${y1} L ${x2} ${y2}`,fill:'none',stroke:c,'stroke-width':3.2,'stroke-linecap':'round'});
+      const head=dot(root,x1,y1,c,4.3);rays.push(ray);rayHeads.push(head);rayTraces.push(trace(ray,head,c));
+      const row=group(root),ry=185+i*43;
+      const background=add(row,'rect',{x:814,y:ry-21,width:251,height:36,rx:3,fill:c,'fill-opacity':.04});
+      text(row,829,ry+2,'q'+(['₀','₁','₂','₃','₅','∞'][i]),14,c,{'font-weight':650});
+      text(row,921,ry+2,i===5?'−5':'+1',19,c,{'font-weight':600,'text-anchor':'middle'});
+      const subtotal=text(row,1047,ry+2,i===5?'0':String(i+1),15,C.muted,{'text-anchor':'end','font-variant-numeric':'tabular-nums'});
+      rows.push({row,background,subtotal});
+    }
+    text(root,922,159,'ord(y)',10,C.muted,{'text-anchor':'middle'});
+    text(root,1049,159,'partial Σ',10,C.muted,{'text-anchor':'end'});
+    add(root,'circle',{cx,cy,r:radius,fill:'none',stroke:'#e1ebe7','stroke-width':1,'stroke-dasharray':'2 7'});
+    line(root,374,cy,727,cy,'#bccfc9',1);
+    line(root,cx,cy+164,cx,cy-164,'#bccfc9',1);
+    text(root,729,cy+5,'u₁',13,C.muted,{'font-style':'italic'});text(root,cx+10,151,'u₂',13,C.muted,{'font-style':'italic'});
+    const origin=dot(root,cx,cy,C.ink,5.1);
+    text(root,cx+9,cy+19,'0',12,C.ink);
+    const arrow=add(root,'path',{d:'M 333 312 L 385 312 M 377 307 L 385 312 L 377 317',stroke:C.gold,'stroke-width':1.6,fill:'none'});
+    text(root,334,293,'ν',20,C.ink,{'font-family':'Georgia,serif','font-style':'italic'});
+    text(root,191,455,'ν(p) = 2[p − q∞]',14,C.ink,{'text-anchor':'middle'});
+    const leaders=[
+      [689,312,703,326,706,337,'e = 0'],
+      [646.5,209.5,662,201,666,201,'e = 1'],
+      [479.2,441.7,429,456,385,461,'e = 2'],
+      [589.8,174.4,621,166,627,170,'e = 3'],
+      [515.6,454.2,505,465,471,475,'e = 5'],
+      [544,167,502,160,450,163,'e = ∞']
+    ];
+    leaders.forEach((v,i)=>{line(root,v[0],v[1],v[2],v[3],colors[i],.9);text(root,v[4],v[5],v[6],12.5,colors[i]);});
+    const angle=add(root,'path',{d:'',fill:'none',stroke:C.gold,'stroke-width':1.8,'stroke-dasharray':'2 3'});
+    const tangentLaw=text(root,550,494,'',12,C.muted,{'text-anchor':'middle'});
+    rule(root,505);
+    const state=text(root,30,533,'',11,C.teal,{'font-weight':700,'letter-spacing':'.6','data-live-readout':'branch-state'});
+    const algebra=text(root,30,568,'',23,C.ink,{'font-family':'Georgia,serif','data-live-readout':'branch-divisor'});
+    const sumText=text(root,674,568,'Σ = 0',32,C.teal,{'font-family':'Georgia,serif','data-live-readout':'divisor-sum'});
+    const sumNote=text(root,675,591,'',11.5,C.muted);
+    text(root,886,535,'ONE COMMON IMAGE',10,C.muted,{'letter-spacing':'1','font-weight':650});
+    text(root,886,568,'ν∗ divC(y) = 0',21,C.ink,{'font-family':'Georgia,serif'});
+    text(root,886,592,'D ∼ 4Θ  ·  17 − 2 = 15',12,C.muted);
+    text(root,30,626,'The lines retain the six labeled directions. Each positive order and the pole contribute at the same image 0.',11.5,C.muted);
+    const stages=labels.map((e,i)=>({at:i*.12,title:'Branch '+(e==='∞'?'at infinity':'e = '+e),detail:i===5?'The order −5 at q∞ balances the five simple zeros. Its tangent direction is (0, 1).':'The normalization label is carried to 0 while its tangent retains direction (1, '+e+'). The divisor order is +1.'}));
+    stages.push({at:.76,title:'Six labels, one balanced image',detail:'All six tangent directions remain distinct. The exact divisor orders sum to zero at their common image.'});
+    A.upgrade(window.AnnularFigureIndex("geometric-cycle"),{svg:root,title:'The normalization, tangent cone, and divisor balance',duration:28000,stages,render(p){
+      const complete=p>=.76,i=Math.min(5,Math.floor(p/.12)),local=A.phase(p,i*.12,i*.12+.112),f=smooth(A.phase(local,.05,.90));
+      const settled=complete||local>.82;
+      for(let j=0;j<6;j++){
+        const current=j===i,shown=complete||j<i||(current&&settled);
+        set(sources[j].halo,{'fill-opacity':current&&!complete?.12:1,fill:current&&!complete?colors[j]:C.paper,'stroke-width':current&&!complete?2.6:1.3});
+        sources[j].sg.style.opacity=complete||current?'1':'.50';
+        routes[j].style.opacity=current&&!complete?'1':'0';routeHeads[j].style.opacity=current&&!complete?'1':'0';
+        if(current&&!complete)routeTraces[j](f);
+        rays[j].style.opacity=complete||current?'1':'.12';rayHeads[j].style.opacity=current&&!complete?'1':'0';
+        if(current&&!complete)rayTraces[j](A.phase(local,.13,.95));else rayTraces[j](1);
+        set(rows[j].background,{'fill-opacity':complete?.08:current?.15:.02});
+        rows[j].row.style.opacity=complete||current||j<i?'1':'.40';
+        rows[j].subtotal.textContent=shown?(j===5?'0':String(j+1)):'·';
+      }
+      if(!complete){
+        const a=Number.isFinite(values[i])?Math.atan(values[i]):Math.PI/2;
+        const rr=40,x=cx+rr*Math.cos(a),y=cy-rr*Math.sin(a);
+        angle.setAttribute('d',`M ${cx+rr} ${cy} A ${rr} ${rr} 0 0 0 ${x} ${y}`);
+      }
+      angle.style.opacity=complete?'0':'1';
+      tangentLaw.textContent=complete?'T₀D:  u₁ ∏ (u₂ − e u₁) = 0':i===5?'u₁ = 0   ·   direction (0, 1)':'u₂ = '+labels[i]+'u₁   ·   direction (1, '+labels[i]+')';
+      const partial=complete?0:i===5?(settled?0:5):i+(settled?1:0);
+      state.textContent=complete?'PUSHFORWARD OF THE FULL DIVISOR':'READING NORMALIZATION LABEL q'+(['₀','₁','₂','₃','₅','∞'][i]);
+      algebra.textContent=complete?'[0] + [0] + [0] + [0] + [0] − 5[0]':i===5?'Five simple zeros  −  the order-five pole':'ordq'+(['₀','₁','₂','₃','₅','∞'][i])+'(y) = +1   →   +[0]';
+      sumText.textContent='Σ = '+partial;
+      sumNote.textContent=complete||i===5&&settled?'The divisor cancels.':'Running sum of the orders.';
+      set(origin,{r:complete?6:5.1});
+    }});
+  }
+
+  function conic(){
+    const root=svg('reciprocal-charts',690,'Exact paired conic charts, the reciprocal coordinate transition, and the six-edge gluing graph.');
+    heading(root,'TWO CURVES  →  SIX INTERSECTIONS  →  FIVE GLUING COORDINATES','Infinity becomes an ordinary intersection in the second chart.','Q(x) = x(x² − 1)(x² − 4)   ·   R₊ and R₋ are the two lifts of the conic');
+    section(root,34,137,'A','Finite chart');section(root,610,137,'B','Reciprocal chart');
+    text(root,61,161,'W = ±Q(x)',15,C.ink,{'font-family':'Georgia,serif'});
+    text(root,632,161,'W∞ = ±s(1 − s²)(1 − 4s²)',15,C.ink,{'font-family':'Georgia,serif'});
+    const F={x:56,y:185,w:446,h:244,xmin:-2.25,xmax:2.25,ymin:-11,ymax:11};
+    const I={x:636,y:185,w:412,h:244,xmin:-.3,xmax:.3,ymin:-.21,ymax:.21};
+    const project=(panel,x,y)=>[panel.x+(x-panel.xmin)/(panel.xmax-panel.xmin)*panel.w,panel.y+panel.h-(y-panel.ymin)/(panel.ymax-panel.ymin)*panel.h];
+    const Q=x=>x*(x*x-1)*(x*x-4),R=s=>s*(1-s*s)*(1-4*s*s);
+    const defs=add(root,'defs');
+    for(const [id,b] of [['finite',F],['reciprocal',I]]){
+      const clip=add(defs,'clipPath',{id:'annular-advanced-geo4-'+id});add(clip,'rect',{x:b.x,y:b.y,width:b.w,height:b.h});
+    }
+    function grid(b,xticks,yticks,xlabel){
+      for(const x of xticks){const [xx]=project(b,x,0);line(root,xx,b.y,xx,b.y+b.h,'#e9efea',1);text(root,xx,b.y+b.h+19,String(x).replace('-','−'),10,C.muted,{'text-anchor':'middle'});}
+      for(const y of yticks){const [,yy]=project(b,0,y);line(root,b.x,yy,b.x+b.w,yy,'#e9efea',1);text(root,b.x-9,yy+3,String(y).replace('-','−'),10,C.muted,{'text-anchor':'end'});}
+      const [zx,zy]=project(b,0,0);line(root,b.x,zy,b.x+b.w,zy,'#adc5be',1.2);line(root,zx,b.y,zx,b.y+b.h,'#c1d4cd',1);
+      text(root,b.x+b.w,b.y+b.h+38,xlabel,12,C.muted,{'text-anchor':'end','font-style':'italic'});
+    }
+    grid(F,[-2,-1,0,1,2],[-10,0,10],'x');grid(I,[-.25,0,.25],[-.2,0,.2],'s = 1/x');
+    const path=(b,fn,a,z,n=300)=>Array.from({length:n+1},(_,j)=>{const x=mix(a,z,j/n),v=project(b,x,fn(x));return(j?'L':'M')+v[0].toFixed(4)+','+v[1].toFixed(4);}).join(' ');
+    const fg=group(root,{'clip-path':'url(#annular-advanced-geo4-finite)'}),ig=group(root,{'clip-path':'url(#annular-advanced-geo4-reciprocal)'});
+    const fcurves=[],icurves=[],fheads=[],iheads=[];
+    for(const [sign,color] of [[1,C.teal],[-1,C.rust]]){
+      add(fg,'path',{d:path(F,x=>sign*Q(x),F.xmin,F.xmax),fill:'none',stroke:color,'stroke-width':1.4,'stroke-opacity':.5});
+      add(ig,'path',{d:path(I,x=>sign*R(x),I.xmin,I.xmax),fill:'none',stroke:color,'stroke-width':1.4,'stroke-opacity':.5});
+      fcurves.push(add(fg,'path',{fill:'none',stroke:color,'stroke-width':2.9,'stroke-linejoin':'round','stroke-linecap':'round'}));
+      icurves.push(add(ig,'path',{fill:'none',stroke:color,'stroke-width':2.9,'stroke-linejoin':'round','stroke-linecap':'round'}));
+      fheads.push(dot(fg,0,0,color,4.5));iheads.push(dot(ig,0,0,color,4.5));
+    }
+    const fguide=line(fg,0,F.y,0,F.y+F.h,C.gold,1.1,{'stroke-dasharray':'3 4'});
+    const iguide=line(ig,0,I.y,0,I.y+I.h,C.gold,1.1,{'stroke-dasharray':'3 4'});
+    const roots=[-2,-1,0,1,2],intersections=roots.map(x=>{const [cx,cy]=project(F,x,0);return add(root,'circle',{cx,cy,r:7,fill:C.paper,'fill-opacity':.7,stroke:C.gold,'stroke-width':1.6});});
+    const infinityPoint=project(I,0,0),infinityRing=add(root,'circle',{cx:infinityPoint[0],cy:infinityPoint[1],r:9,fill:C.paper,'fill-opacity':.4,stroke:C.gold,'stroke-width':2});
+    const infinityLabel=text(root,infinityPoint[0]+14,infinityPoint[1]-13,'p∞',16,C.gold,{'font-family':'Georgia,serif','font-style':'italic'});
+    text(root,472,199,'R₊',14,C.teal,{'font-weight':650});text(root,472,418,'R₋',14,C.rust,{'font-weight':650});
+    text(root,1015,209,'R₊',14,C.teal,{'font-weight':650});text(root,1015,414,'R₋',14,C.rust,{'font-weight':650});
+    const bridge=group(root);
+    add(bridge,'path',{d:'M 516 287 C 546 268 581 268 614 287 M 606 279 L 614 287 L 605 290',stroke:C.gold,'stroke-width':1.6,fill:'none'});
+    text(bridge,564,259,'s = 1/x',15,C.ink,{'font-family':'Georgia,serif','text-anchor':'middle'});
+    text(bridge,564,323,'W∞ = s⁶W',13,C.ink,{'font-family':'Georgia,serif','text-anchor':'middle'});
+    text(bridge,564,343,'same two lifts',10.5,C.muted,{'text-anchor':'middle'});
+    const xread=text(root,58,483,'',12,C.ink,{'data-live-readout':'finite-coordinate','font-variant-numeric':'tabular-nums'});
+    const sread=text(root,637,483,'',12,C.ink,{'data-live-readout':'reciprocal-coordinate','font-variant-numeric':'tabular-nums'});
+    rule(root,501);
+    text(root,31,532,'C   THE GLUING GRAPH',10,C.teal,{'font-weight':750,'letter-spacing':'1'});
+    text(root,31,565,'Two vertices.',19,C.ink,{'font-family':'Georgia,serif'});
+    text(root,31,592,'Six retained intersections.',18,C.ink,{'font-family':'Georgia,serif'});
+    text(root,31,620,'Degree-zero weights:  ℤ₀⁶ ≅ ℤ⁵',12.5,C.muted);
+    const graph=group(root),gx=369,ex=710,gy=588,offsets=[-81,-49,-17,17,49,81],edges=[],edgeLabels=[],edgeHeads=[];
+    for(let i=0;i<6;i++){
+      const yy=gy+offsets[i],d=`M ${gx} ${gy} C 458 ${yy} 619 ${yy} ${ex} ${gy}`;
+      add(graph,'path',{d,fill:'none',stroke:'#b8cec4','stroke-width':1.2});
+      const edge=add(graph,'path',{d,fill:'none',stroke:i===5?C.rust:C.teal,'stroke-width':2.5});edges.push(edge);
+      const y=gy+.75*offsets[i];
+      add(graph,'rect',{x:519,y:y-9,width:41,height:17,rx:3,fill:C.paper});
+      edgeLabels.push(text(graph,539.5,y+4,i===5?'∞':String(roots[i]),11.5,i===5?C.rust:C.teal,{'text-anchor':'middle','font-weight':650}));
+      edgeHeads.push(dot(graph,gx,gy,i===5?C.rust:C.teal,3.9));
+    }
+    add(graph,'circle',{cx:gx,cy:gy,r:8,fill:C.teal,stroke:C.paper,'stroke-width':2});
+    add(graph,'circle',{cx:ex,cy:gy,r:8,fill:C.rust,stroke:C.paper,'stroke-width':2});
+    text(graph,gx-13,gy+5,'R₊',15,C.teal,{'text-anchor':'end','font-weight':650});
+    text(graph,ex+13,gy+5,'R₋',15,C.rust,{'font-weight':650});
+    const rank=text(root,818,566,'b₁ = 6 − 2 + 1 = 5',23,C.ink,{'font-family':'Georgia,serif'});
+    const cycleRead=text(root,819,593,'',12,C.teal,{'data-live-readout':'gluing-cycle'});
+    text(root,819,620,'μ∞ = −(μ₁ + ⋯ + μ₅)',14,C.muted,{'font-family':'Georgia,serif'});
+    text(root,30,671,'The displayed curves use the exact chart equations. The graph records incidence; its five cycles organize the gluing weights.',11.5,C.muted);
+    const stages=[
+      {at:0,title:'Follow the two lifts in the finite chart',detail:'Both moving points use the exact equations W = ±x(x² − 1)(x² − 4). Each zero is an intersection of R₊ and R₋.'},
+      {at:.34,title:'Five finite intersection labels',detail:'The finite chart retains x = −2, −1, 0, 1, 2. Their identities will become five edges of the gluing graph.'},
+      {at:.50,title:'Change coordinates, retaining the curve',detail:'Use s = 1/x and W∞ = s⁶W. The polynomial becomes s(1 − s²)(1 − 4s²) in the reciprocal chart.'},
+      {at:.69,title:'Resolve the sixth point at infinity',detail:'As x tends to infinity, s tends to zero. The two chart equations meet at p∞ with distinct slopes +1 and −1.'},
+      {at:.84,title:'Six edges produce five independent gluing cycles',detail:'The two vertices are R₊ and R₋. Pairing each finite edge with the infinity edge displays the five independent cycles, b₁ = 6 − 2 + 1.'}
+    ];
+    A.upgrade(window.AnnularFigureIndex("annular-scientific-figure-4"),{svg:root,title:'Reciprocal charts and the five gluing coordinates',duration:34000,stages,render(p){
+      const finite=smooth(A.phase(p,.02,.46)),xf=mix(F.xmin,F.xmax,finite),after=p>=.50;
+      let s=.3;
+      if(after)s=.3*(1-smooth(A.phase(p,.50,.84)));
+      if(p>=.84)s=0;
+      const x=after?(s>1e-10?1/s:Infinity):xf;
+      for(let i=0;i<2;i++){
+        const sign=i===0?1:-1;
+        fcurves[i].setAttribute('d',path(F,z=>sign*Q(z),F.xmin,xf,Math.max(2,Math.ceil(200*finite))));
+        const fp=project(F,xf,sign*Q(xf));set(fheads[i],{cx:fp[0],cy:fp[1]});fheads[i].style.opacity=after?'0':'1';
+        icurves[i].setAttribute('d',after?path(I,z=>sign*R(z),.3,s,110):'');
+        const ip=project(I,s,sign*R(s));set(iheads[i],{cx:ip[0],cy:ip[1]});iheads[i].style.opacity=after&&p<.84?'1':'0';
+      }
+      const fxx=project(F,xf,0)[0],sxx=project(I,s,0)[0];set(fguide,{x1:fxx,x2:fxx});set(iguide,{x1:sxx,x2:sxx});
+      fguide.style.opacity=after?'0':'1';iguide.style.opacity=after&&p<.84?'1':'0';
+      intersections.forEach((ring,i)=>ring.style.opacity=xf>=roots[i]?'1':'0');
+      infinityRing.style.opacity=p>=.78?'1':'0';infinityLabel.style.opacity=p>=.69?'1':'.3';
+      bridge.style.opacity=after?'1':'.26';
+      xread.textContent=after?'Five finite intersections retained:  −2, −1, 0, 1, 2':'x = '+fmt(xf,4)+'     W₊ = '+fmt(Q(xf),4)+'     W₋ = '+fmt(-Q(xf),4);
+      sread.textContent=after?(s>1e-10?'x = '+fmt(x,4)+'   ↔   s = '+fmt(s,4)+'     W∞,+ = '+fmt(R(s),4):'x = ∞   ↔   s = 0     ·     W∞ = 0'):'The second chart retains the point at infinity.';
+      const ready=p>=.84,k=Math.min(4,Math.floor(A.phase(p,.84,.99)*5)),u=ready?(A.phase(p,.84,.99)*5)%1:0;
+      for(let i=0;i<6;i++){
+        const retained=i===5?p>=.78:xf>=roots[i];
+        edges[i].style.opacity=ready?(i===k||i===5?'1':'.19'):(retained?'.7':'0');
+        edgeLabels[i].style.opacity=retained?'1':'.22';
+        edgeHeads[i].style.opacity=ready&&(i===k||i===5)?'1':'0';
+        if(ready&&(i===k||i===5)){
+          const length=edges[i].getTotalLength(),pos=edges[i].getPointAtLength(length*(i===5?1-u:u));set(edgeHeads[i],{cx:pos.x,cy:pos.y});
+        }
+      }
+      rank.style.opacity=ready?'1':'.35';
+      cycleRead.textContent=ready?'Cycle '+(k+1)+' of 5:  edge '+roots[k]+' − edge ∞':'Each retained label supplies one edge.';
+    }});
+  }
+  for(const [name,setup] of [['normalization geometry',branches],['reciprocal charts',conic]]){
+    try{setup();}catch(error){console.warn('Advanced '+name+' unavailable; the previous figure remains.',error);}
+  }
+})();
+
+
+/* Quantitative instruments. All numbers come from the archived annular calculations. */
+(() => {
+  'use strict';
+  const A=window.AnnularMotion;
+  const payload=document.getElementById('annular-sophisticated-data');
+  if(!A?.upgrade||!payload)return;
+  const D=JSON.parse(payload.textContent);
+  const C={ink:'#18323e',muted:'#687d82',teal:'#006f75',rust:'#bd542e',gold:'#b18b4f',grey:'#91a3ac',rule:'#d9e3df',paper:'#fffefb',wash:'#f0f6f2'};
+  const E=A.el,clamp=x=>Math.max(0,Math.min(1,x));
+  const number=(x,d=5)=>Math.abs(x)<1e-16?'0':Math.abs(x)<.0001||Math.abs(x)>1e5?x.toExponential(3).replace('e-','e−'):x.toFixed(d).replace('-','−');
+  const scientific=x=>x===0?'0':x.toExponential(3).replace('e-','e−');
+  const set=(n,o)=>{for(const [k,v] of Object.entries(o))n.setAttribute(k,String(v));};
+  const text=(g,x,y,s,size=12,color=C.muted,weight=400,anchor='start')=>{
+    const n=E('text',{x,y,fill:color,'font-family':'system-ui, sans-serif','font-size':size,'font-weight':weight,'text-anchor':anchor},s);g.append(n);return n;
+  };
+  const line=(g,x1,y1,x2,y2,color=C.rule,width=1,dash)=>{
+    const n=E('line',{x1,y1,x2,y2,stroke:color,'stroke-width':width});if(dash)n.setAttribute('stroke-dasharray',dash);g.append(n);return n;
+  };
+  const circle=(g,x,y,r=4,color=C.teal,fill=color)=>{const n=E('circle',{cx:x,cy:y,r,stroke:color,fill,'stroke-width':1.7});g.append(n);return n;};
+  const path=(g,d,color=C.teal,width=2,fill='none')=>{const n=E('path',{d,stroke:color,'stroke-width':width,fill,'stroke-linejoin':'round','stroke-linecap':'round'});g.append(n);return n;};
+  const poly=points=>points.map((p,i)=>(i?'L':'M')+p[0].toFixed(3)+','+p[1].toFixed(3)).join(' ');
+  const rect=(g,x,y,w,h,fill,stroke='none')=>{const n=E('rect',{x,y,width:w,height:h,fill,stroke});g.append(n);return n;};
+  function svg(index,height,label){
+    const s=E('svg',{viewBox:`0 0 1000 ${height}`,role:'img','aria-label':label,'class':'sophisticated-quantitative'});
+    s.append(E('title',{},label));rect(s,0,0,1000,height,C.paper);line(s,34,13,966,13,C.gold,1.3);return s;
+  }
+  function heading(s,kicker,formula,subtitle){
+    text(s,40,39,kicker.toUpperCase(),10,C.teal,700).setAttribute('letter-spacing','1.7');
+    text(s,40,72,formula,25,C.ink,550).setAttribute('font-family','Georgia, serif');
+    if(subtitle)text(s,40,94,subtitle,11,C.muted);
+  }
+  function plot(s,bounds,xrange,yrange,xticks,yticks,title,xlabel,ylabel){
+    const {x,y,w,h}=bounds,g=E('g');s.append(g);
+    const X=v=>x+(v-xrange[0])/(xrange[1]-xrange[0])*w;
+    const Y=v=>y+h-(v-yrange[0])/(yrange[1]-yrange[0])*h;
+    text(g,x,y-17,title,13,C.ink,650);
+    for(const v of yticks){const py=Y(v);line(g,x,py,x+w,py,'#e6ece7');text(g,x-10,py+4,Math.abs(v)>=1?String(v):String(Number(v.toFixed(5))),10,C.muted,400,'end');}
+    for(const v of xticks){const px=X(v);line(g,px,y+h,px,y+h+5,C.grey);text(g,px,y+h+20,String(v),10,C.muted,400,'middle');}
+    line(g,x,y+h,x+w,y+h,C.grey);line(g,x,y,x,y+h,C.grey);
+    text(g,x+w/2,y+h+40,xlabel,11,C.muted,400,'middle');
+    if(ylabel)text(g,x,y-36,ylabel,10,C.teal,600);
+    return {g,X,Y,...bounds};
+  }
+  function drawSeries(p,rows,xf,yf,color,width=1.6,opacity=1){
+    const points=rows.map(r=>[p.X(xf(r)),p.Y(yf(r))]);const n=path(p.g,poly(points),color,width);n.setAttribute('opacity',opacity);return {n,points};
+  }
+  function cursor(p,color=C.teal){
+    const vertical=line(p.g,p.x,p.y,p.x,p.y+p.h,color,1,'3 5');vertical.setAttribute('opacity','.45');
+    const horizontal=line(p.g,p.x,p.y,p.x+p.w,p.y,color,1,'3 5');horizontal.setAttribute('opacity','.25');
+    const dot=circle(p.g,p.x,p.y,4.5,color,color);dot.setAttribute('stroke','#fff');
+    return {vertical,horizontal,dot,set(x,y){set(vertical,{x1:x,x2:x});set(horizontal,{y1:y,y2:y});set(dot,{cx:x,cy:y});}};
+  }
+  function interpolate(rows,x,column=0){
+    if(x<=rows[0][column])return {r:rows[0],index:0,u:0};
+    if(x>=rows.at(-1)[column])return {r:rows.at(-1),index:rows.length-2,u:1};
+    let lo=0,hi=rows.length-1;while(hi-lo>1){const mid=(lo+hi)>>1;if(rows[mid][column]<x)lo=mid;else hi=mid;}
+    const u=(x-rows[lo][column])/(rows[hi][column]-rows[lo][column]);
+    return {r:rows[lo].map((v,j)=>v+u*(rows[hi][j]-v)),index:lo,u};
+  }
+  function energyTimeline(p){
+    if(p<.04)return 4;
+    if(p<.28)return 4+5*A.phase(p,.04,.28);
+    if(p<.38)return 9;
+    if(p<.56)return 9+3*A.phase(p,.38,.56);
+    if(p<.67)return 12;
+    if(p<.93)return 12+8*A.phase(p,.67,.93);
+    return 20;
+  }
+  function register(index,build){try{build();}catch(error){console.warn('Quantitative instrument '+index+' keeps its earlier view.',error);}}
+
+  register(10,()=>{
+    const rows=D.energy,s=svg(10,602,'Two linked energy plots expose the numerical decomposition into two-particle and combined three-particle channels, including signed separation ribbons and the independent transport check.');
+    heading(s,'Opening channels','Two-particle + three-particle = complete','cos χ = 1/3 · μ²/M = 1 · One energy drives both coefficients; the vertical separation is the added contribution.');
+    const energyLabel=text(s,960,46,'s/M = 4.000',16,C.teal,650,'end');
+    const rulerY=116,rulerX=70,rulerW=860,ruler=v=>rulerX+(v-4)/16*rulerW;
+    line(s,rulerX,rulerY,rulerX+rulerW,rulerY,C.rule,2);
+    const swept=line(s,rulerX,rulerY,rulerX,rulerY,C.teal,2.5),rulerDot=circle(s,rulerX,rulerY,4,C.teal);
+    for(const [v,label] of [[4,'4 · first threshold'],[9,'9 · new channels'],[12,'12 · transport check'],[20,'20']]){line(s,ruler(v),rulerY-5,ruler(v),rulerY+5,v===9?C.rust:C.grey,1.2);text(s,ruler(v),rulerY+21,label,10,v===9?C.rust:C.muted,500,v===4?'start':v===20?'end':'middle');}
+    const panels=[
+      plot(s,{x:70,y:185,w:380,h:210},[4,20],[-.11,.025],[4,6,9,12,16,20],[-.10,-.05,0,.02],'Ordinary coefficient','Energy s/M','M³ Im I₀'),
+      plot(s,{x:560,y:185,w:380,h:210},[4,20],[-.32,.06],[4,6,9,12,16,20],[-.30,-.20,-.10,0,.05],'First regulator coefficient','Energy s/M','M³ Im I₁')
+    ];
+    const colors=[C.grey,C.rust,C.teal],instruments=[];
+    panels.forEach((p,j)=>{
+      const shade=rect(p.g,p.X(9),p.y,p.X(20)-p.X(9),p.h,'#e9f1ed');p.g.insertBefore(shade,p.g.firstChild);shade.setAttribute('opacity','.5');
+      line(p.g,p.X(9),p.y,p.X(9),p.y+p.h,C.rust,1,'3 4');line(p.g,p.X(12),p.y,p.X(12),p.y+p.h,C.gold,1,'2 5');
+      const ribbon=path(p.g,'',C.rust,0,'#e3b598');ribbon.setAttribute('opacity','.28');
+      const paths=[],dots=[];
+      for(let k=0;k<3;k++){
+        drawSeries(p,rows,r=>r[0],r=>r[1+3*j+k],colors[k],k===2?2:1.4,.35);
+        paths.push(path(p.g,'',colors[k],k===2?2.7:1.7));
+        if(k===0)paths.at(-1).setAttribute('stroke-dasharray','6 4');
+        dots.push(circle(p.g,0,0,k===2?4.5:3.5,colors[k]));dots.at(-1).setAttribute('stroke','#fff');
+      }
+      const cross=line(p.g,p.x,p.y,p.x,p.y+p.h,C.ink,1,'3 5');cross.setAttribute('opacity','.4');
+      const delta=line(p.g,p.x,p.y,p.x,p.y,C.rust,2.2),cap1=line(p.g,0,0,0,0,C.rust,1.4),cap2=line(p.g,0,0,0,0,C.rust,1.4);
+      const deltaLabel=text(p.g,0,0,'+ three-particle',10,C.rust,650);
+      circle(p.g,p.X(12),p.Y(D.energy_transport[j+1]),5,C.teal,C.paper);
+      const x=p.x;
+      text(s,x,469,'TWO-PARTICLE',9,C.grey,700).setAttribute('letter-spacing','1');
+      text(s,x+145,469,'THREE-PARTICLE',9,C.rust,700).setAttribute('letter-spacing','1');
+      text(s,x+295,469,'COMPLETE',9,C.teal,700).setAttribute('letter-spacing','1');
+      const values=[text(s,x,496,'0',18,C.grey,600),text(s,x+145,496,'0',18,C.rust,600),text(s,x+295,496,'0',18,C.teal,650)];
+      text(s,x+122,493,'+',20,C.muted,400,'middle');text(s,x+272,493,'≈',20,C.muted,400,'middle');
+      line(s,x,509,x+380,509,C.rule);
+      instruments.push({p,paths,dots,cross,ribbon,delta,cap1,cap2,deltaLabel,values,j});
+    });
+    const event=text(s,40,550,'Only the two-particle channel contributes.',14,C.ink,600);
+    text(s,40,577,'Readouts follow numerical plotting segments. Open rings at 12M: independent full-system transport.',10,C.muted);
+    A.upgrade(window.AnnularFigureIndex("all-energy-figure"),{svg:s,title:'Watch the channels assemble the observable',duration:30000,
+      stages:[{at:0,title:'The first channel opens at 4M',detail:'The two-particle contribution and the full answer initially coincide.'},{at:.28,title:'At 9M, the additional channels begin',detail:'The rust contribution starts at the three-particle threshold; its sign determines the displacement of the full answer.'},{at:.38,title:'Resolve the channel sum',detail:'The shaded separation and live arithmetic show how the positive added contribution shifts each complete coefficient.'},{at:.56,title:'Pause at the independent check',detail:'At 12M, the moving complete value meets the open marker from full-system transport.'},{at:.67,title:'Continue both coefficients at one energy',detail:'A single energy cursor coordinates the two response plots and both three-term sums.'},{at:.93,title:'Retain the whole finite-energy picture',detail:'The numerical curves and the independently checked markers keep the qualifications in the original caption.'}],
+      render(p){
+        const energy=energyTimeline(p),state=interpolate(rows,energy),r=state.r;
+        energyLabel.textContent='s/M = '+energy.toFixed(3);set(swept,{x2:ruler(energy)});set(rulerDot,{cx:ruler(energy)});
+        for(const z of instruments){
+          const {p:plot,j}=z,x=plot.X(energy),prefix=rows.slice(0,state.index+1).concat([r]);
+          set(z.cross,{x1:x,x2:x});
+          for(let k=0;k<3;k++){const y=plot.Y(r[1+j*3+k]);z.paths[k].setAttribute('d',poly(prefix.map(v=>[plot.X(v[0]),plot.Y(v[1+j*3+k])])));set(z.dots[k],{cx:x,cy:y});z.values[k].textContent=number(r[1+j*3+k],6);}
+          const after=prefix.filter(v=>v[0]>=9),top=after.map(v=>[plot.X(v[0]),plot.Y(v[3+3*j])]),bottom=after.slice().reverse().map(v=>[plot.X(v[0]),plot.Y(v[1+3*j])]);
+          z.ribbon.setAttribute('d',top.length>1?poly(top.concat(bottom))+'Z':'');
+          const y0=plot.Y(r[1+3*j]),y1=plot.Y(r[3+3*j]),offset=x+8;
+          set(z.delta,{x1:offset,x2:offset,y1:y0,y2:y1});set(z.cap1,{x1:offset-4,x2:offset+4,y1:y0,y2:y0});set(z.cap2,{x1:offset-4,x2:offset+4,y1:y1,y2:y1});
+          const show=energy>9.35;[z.delta,z.cap1,z.cap2,z.deltaLabel].forEach(n=>n.setAttribute('opacity',show?'1':'0'));
+          set(z.deltaLabel,{x:x>plot.x+plot.w*.58?x-9:x+18,y:(y0+y1)/2-5,'text-anchor':x>plot.x+plot.w*.58?'end':'start'});
+        }
+        event.textContent=energy<9?'Only the two-particle channel contributes.':energy===9?'New channels begin at the same threshold in both coefficients.':energy===12?'At 12M, both complete values meet the independent transport markers.':'Positive three-particle contributions lift the complete answer above the two-particle curve.';
+      }});
+  });
+
+  register(8,()=>{
+    const s=svg(8,602,'Finite spectral coefficients share an energy cursor, with the raw regulator coefficient, its known logarithmic term, and the regularized value displayed as a live algebraic sum.');
+    heading(s,'Remove the known singular term','S₁ʳᵉᵍ = S₁ + 2 log(β) S₀','The regularized curve is linked to its unregularized value through the same archived calculation.');
+    const energyLabel=text(s,960,43,'',14,C.teal,650,'end'),angleLabel=text(s,960,68,'',11,C.muted,500,'end');
+    const panels=[plot(s,{x:75,y:159,w:380,h:221},[4,9],[.06,.18],[4,5,6,7,8,9],[.06,.09,.12,.15,.18],'Ordinary coefficient','Energy s/M','S₀'),plot(s,{x:560,y:159,w:380,h:221},[4,9],[.045,.29],[4,5,6,7,8,9],[.05,.10,.15,.20,.25],'Regularized coefficient','Energy s/M','S₁ + 2 log(β) S₀')];
+    const colors=[C.grey,C.teal,C.rust],paths=[],dots=[];
+    for(let a=0;a<3;a++){
+      const group=D.spectral[a],linepair=[];
+      panels.forEach((p,j)=>{drawSeries(p,group.points,r=>r[0],r=>r[j===0?2:4],colors[a],1.6,.35);linepair.push(path(p.g,'',colors[a],2.5));});paths.push(linepair);
+    }
+    panels.forEach((p,j)=>D.certified.forEach(v=>circle(p.g,p.X(v[0]),p.Y(v[j+1]),4,C.teal,C.paper)));
+    const cursors=panels.map(p=>cursor(p));
+    const names=['RAW S₁','KNOWN LOG TERM','REGULARIZED VALUE'],xs=[75,400,725];
+    const values=names.map((name,i)=>{text(s,xs[i],463,name,10,[C.ink,C.rust,C.teal][i],700).setAttribute('letter-spacing','1');return text(s,xs[i],496,'',25,[C.ink,C.rust,C.teal][i],600);});
+    text(s,340,493,'+',24,C.muted,400,'middle');text(s,665,493,'≈',24,C.muted,400,'middle');
+    const betaText=text(s,75,524,'',11,C.muted),normalization=text(s,400,524,'',11,C.muted);
+    line(s,40,543,960,543,C.rule);text(s,40,569,'Curves: numerical evaluation. Open rings: certified values at cos χ = 1/3. Live readout: archived interpolation.',10,C.muted);
+    A.upgrade(window.AnnularFigureIndex("finite-spectral-figure"),{svg:s,title:'Reveal the logarithmic subtraction',duration:33000,
+      stages:[{at:0,title:'Start close to the threshold',detail:'The raw S₁ value contains the known logarithmic term. Their sum yields the displayed regularized coefficient.'},{at:1/3,title:'Compare the middle scattering angle',detail:'The same energy controls both panels and every term in the subtraction.'},{at:2/3,title:'Repeat at the third angle',detail:'The arithmetic changes with the angle while the independent interior markers remain visible.'}],
+      render(p){
+        const phase=Math.min(p*3,3-1e-8),a=Math.floor(phase),f=A.phase(phase-a,.08,.88),rows=D.spectral[a].points,energy=rows[0][0]+f*(rows.at(-1)[0]-rows[0][0]),z=interpolate(rows,energy),r=z.r;
+        energyLabel.textContent='s/M = '+energy.toFixed(4);angleLabel.textContent='cos χ = '+['0','1/3','2/3'][a];
+        paths.forEach((pair,k)=>pair.forEach((n,j)=>{n.setAttribute('opacity',k===a?'1':'0');if(k===a)n.setAttribute('d',poly(rows.slice(0,z.index+1).concat([r]).map(v=>[panels[j].X(v[0]),panels[j].Y(v[j===0?2:4])])));}));
+        cursors.forEach((c,j)=>c.set(panels[j].X(energy),panels[j].Y(r[j===0?2:4])));
+        /* The known term is taken as the archived difference; this preserves the
+           displayed algebra during linear visual interpolation between samples. */
+        const known=r[4]-r[3];values[0].textContent=number(r[3],6);values[1].textContent=number(known,6);values[2].textContent=number(r[4],6);
+        betaText.textContent='β ≈ '+number(r[1],6)+'   ·   S₀ ≈ '+number(r[2],6);normalization.textContent='2 log(β) S₀ · interpolated archived term';
+      }});
+  });
+
+  register(7,()=>{
+    const s=svg(7,602,'The measured coefficient approaches its threshold constant. A shrinking residual bracket is carried through division by beta squared to the finite normalized correction, using exact recorded sample readouts.');
+    heading(s,'A small residual reveals its scale','B(β) = B₀ + β² R(β)','Follow five archived quadrature samples toward the threshold, then repeat at the next angle.');
+    const betaReadout=text(s,960,42,'',16,C.teal,650,'end'),angle=text(s,960,67,'',11,C.muted,500,'end');
+    const B0=D.threshold.B0;
+    const panels=[plot(s,{x:75,y:159,w:375,h:218},[0,.17],[.164,.1696],[0,.04,.08,.12,.16],[.164,.166,.168],'Coefficient approaches B₀','β','B(β) = Disc / (−iπβ)'),plot(s,{x:565,y:159,w:375,h:218},[0,.026],[-.1735,-.1728],[0,.008,.016,.024],[-.1734,-.1732,-.1730,-.1728],'The normalized residual stays finite','β²','R(β) = [B(β) − B₀] / β²')];
+    line(panels[0].g,panels[0].x,panels[0].Y(B0),panels[0].x+panels[0].w,panels[0].Y(B0),C.gold,1.4,'5 4');
+    text(panels[0].g,panels[0].x+panels[0].w,panels[0].Y(B0)-7,'B₀ ≈ 0.1691226703',10,C.gold,600,'end');
+    const colors=[C.teal,C.rust,C.ink],series=[];
+    D.threshold.series.forEach((group,a)=>{
+      const pair=[];panels.forEach((p,j)=>{const q=drawSeries(p,group.points,r=>j===0?r[0]:r[0]**2,r=>r[j+1],colors[a],1.8,.5);pair.push(q.n);});series.push(pair);
+    });
+    const cursors=panels.map(p=>cursor(p)),bracket=line(panels[0].g,0,0,0,0,C.rust,3);
+    const arc=path(s,'M465,123 C500,105 520,105 550,123',C.gold,1.6),arcDot=circle(s,465,123,3,C.gold);
+    text(s,507,145,'÷ β²',14,C.gold,600,'middle');
+    const values=[text(s,75,489,'',23,C.ink,600),text(s,390,489,'',23,C.rust,600),text(s,720,489,'',23,C.teal,600)];
+    text(s,75,459,'MEASURED B(β) − B₀',10,C.ink,700);text(s,390,459,'β²',10,C.rust,700);text(s,720,459,'NORMALIZED RESIDUAL',10,C.teal,700);
+    text(s,325,487,'÷',23,C.muted,400,'middle');text(s,655,487,'≈',23,C.muted,400,'middle');
+    const sampleText=text(s,75,519,'',11,C.muted),scaleText=text(s,720,519,'',11,C.muted);
+    line(s,40,544,960,544,C.rule);text(s,40,570,'Live arithmetic uses the five recorded sample values. The quadrature comparison is numerical corroboration.',10,C.muted);
+    A.upgrade(window.AnnularFigureIndex("physical-threshold-figure"),{svg:s,title:'Watch the residual shrink and normalize',duration:36000,
+      stages:[{at:0,title:'t = −1/2: isolate the small difference',detail:'The rust bracket measures the gap between the recorded coefficient and the exact threshold constant.'},{at:1/3,title:'t = −1: divide by the correct scale',detail:'Dividing by the recorded β² reveals the finite correction instead of concealing it near the threshold line.'},{at:2/3,title:'t = −3/2: repeat the same operation',detail:'The paired cursors and live division use the same archived sample; the two panels have different horizontal variables.'}],
+      render(p){
+        const phase=Math.min(p*3,3-1e-8),a=Math.floor(phase),local=phase-a,step=Math.min(4,Math.floor(local*5)),rows=D.threshold.series[a].points,r=rows[4-step],beta=r[0],left=panels[0],right=panels[1];
+        betaReadout.textContent='β = '+beta.toFixed(3);angle.textContent='t = '+['−1/2','−1','−3/2'][a];
+        series.forEach((pair,k)=>pair.forEach(n=>n.setAttribute('opacity',k===a?'1':'.23')));
+        cursors[0].set(left.X(beta),left.Y(r[1]));cursors[1].set(right.X(beta*beta),right.Y(r[2]));
+        set(bracket,{x1:left.X(beta)+8,x2:left.X(beta)+8,y1:left.Y(B0),y2:left.Y(r[1])});
+        const t=(local*5)%1,u=clamp(t/.75),point=arc.getPointAtLength(arc.getTotalLength()*u);set(arcDot,{cx:point.x,cy:point.y});
+        values[0].textContent=scientific(r[1]-B0);values[1].textContent=scientific(beta*beta);values[2].textContent=number(r[2],9);
+        sampleText.textContent='Recorded sample '+(step+1)+' / 5 · approaching β = 0';scaleText.textContent='The normalized correction remains finite.';
+      }});
+  });
+
+  register(5,()=>{
+    const s=svg(5,610,'Even and odd projections are compared using recorded high-precision errors. Linked log plots show the actual two-point slopes and the quadratic reduction in each prediction error.');
+    heading(s,'Two projections, one quadratic scale','Even projection → finite part     ·     Odd projection → pole coefficient','The slope triangles use adjacent archived quadrature points; both errors follow the q² scale.');
+    const label=text(s,960,42,'',13,C.teal,650,'end');
+    const p1=plot(s,{x:80,y:160,w:375,h:230},[-7,-1.4],[-14.8,-2],[-7,-5,-3,-1.5],[-14,-11,-8,-5,-2],'Finite-part error','log₁₀ q','log₁₀ |error|'),p2=plot(s,{x:565,y:160,w:375,h:230},[-7,-1.4],[-14.8,-2],[-7,-5,-3,-1.5],[-14,-11,-8,-5,-2],'Pole-coefficient error','log₁₀ q','log₁₀ |error|');
+    const panels=[p1,p2],colors=[C.teal,C.rust,'#627e9b'],series=[];
+    D.quadrature.forEach((group,a)=>{const pair=[];panels.forEach((p,j)=>pair.push(drawSeries(p,group.points,r=>Math.log10(r[0]),r=>Math.log10(r[j+1]),colors[a],1.8,.5).n));series.push(pair);});
+    panels.forEach(p=>{const ref=path(p.g,poly([[p.X(-7),p.Y(-14)],[p.X(-1.5),p.Y(-3)]]),C.gold,1.1);ref.setAttribute('stroke-dasharray','5 5');text(p.g,p.X(-3.3),p.Y(-6.1),'slope 2 reference',10,C.gold);});
+    const cursors=panels.map(p=>cursor(p)),triangles=panels.map(p=>path(p.g,'',C.rust,1.5));
+    triangles.forEach(n=>n.setAttribute('stroke-dasharray','4 4'));
+    const slopes=[text(s,80,486,'',21,C.teal,650),text(s,565,486,'',21,C.teal,650)];
+    text(s,80,457,'MEASURED ADJACENT-POINT SLOPE',10,C.muted,700);text(s,565,457,'MEASURED ADJACENT-POINT SLOPE',10,C.muted,700);
+    const errors=[text(s,80,516,'',11,C.muted),text(s,565,516,'',11,C.muted)];
+    const qLabel=text(s,500,555,'',13,C.ink,600,'middle');text(s,40,585,'55-digit quadrature · readouts are recorded samples · slopes are finite differences.',10,C.muted);
+    A.upgrade(window.AnnularFigureIndex("annular-scientific-figure-5"),{svg:s,title:'Measure the quadratic convergence mechanism',duration:36000,
+      stages:[{at:0,title:'First component pair: resolve the slope',detail:'Each triangle relates a change in log q to the observed change in log error.'},{at:1/3,title:'Second component pair: repeat both projections',detail:'The finite-part and pole-coefficient errors use independent predictions and the same six q values.'},{at:2/3,title:'Third component pair: inspect the fine end',detail:'The recorded errors reach the fine scale shown in the caption; the local two-point slopes stay close to two.'}],
+      render(p){
+        const phase=Math.min(p*3,3-1e-8),a=Math.floor(phase),local=phase-a,step=Math.min(5,Math.floor(local*6)),group=D.quadrature[a],rows=group.points,index=5-step,r=rows[index],pairIndex=Math.max(0,index-1),lo=rows[pairIndex],hi=rows[pairIndex+1];
+        label.textContent='k = '+group.k+'   ·   L = '+group.L;
+        series.forEach((pair,k)=>pair.forEach(n=>n.setAttribute('opacity',k===a?'1':'.20')));
+        panels.forEach((plot,j)=>{
+          const x0=plot.X(Math.log10(lo[0])),x1=plot.X(Math.log10(hi[0])),y0=plot.Y(Math.log10(lo[j+1])),y1=plot.Y(Math.log10(hi[j+1]));
+          cursors[j].set(plot.X(Math.log10(r[0])),plot.Y(Math.log10(r[j+1])));
+          const frac=clamp((local*6-step)/.65),corner=[x0+(x1-x0)*Math.min(1,frac*2),y0];
+          const coords=frac<.5?[[x0,y0],corner]:[[x0,y0],[x1,y0],[x1,y0+(y1-y0)*(frac-.5)*2]];
+          triangles[j].setAttribute('d',poly(coords));
+          const slope=Math.log(hi[j+1]/lo[j+1])/Math.log(hi[0]/lo[0]);slopes[j].textContent='Δ log(error) / Δ log(q) ≈ '+slope.toFixed(6);
+          errors[j].textContent='At q = '+scientific(r[0])+':  error = '+scientific(r[j+1]);
+        });
+        qLabel.textContent='Recorded q = '+scientific(r[0])+'   ·   sample '+(step+1)+' / 6';
+      }});
+  });
+
+  register(9,()=>{
+    const s=svg(9,603,'Three synchronized paths are reconstructed from all 241 recorded continuation samples. Return chords and numeric closure distances distinguish the closed parameter and ordinary period from the shifted extra scalar.');
+    heading(s,'A closed circuit and its open lift','The base returns. The extra coordinate retains a displacement.','Return chords compare each moving point with its own initial value; each panel has its own axis scale.');
+    const thetaLabel=text(s,960,43,'',14,C.teal,650,'end');
+    const rows=D.continuation,columns=[[1,2],[3,4],[5,6]],titles=['Plumbing parameter q','Normalized ordinary period','Extra scalar a'],colors=[C.grey,C.teal,C.rust];
+    const panels=[],curves=[],trails=[],dots=[],chords=[],projections=[],readouts=[],distances=[];
+    columns.forEach((cols,j)=>{
+      const values=rows.map(r=>[r[cols[0]],r[cols[1]]]);const xs=values.map(v=>v[0]),ys=values.map(v=>v[1]);
+      const xmin=Math.min(...xs,0),xmax=Math.max(...xs,0),ymin=Math.min(...ys,0),ymax=Math.max(...ys,0),size=Math.max(xmax-xmin,ymax-ymin)*1.22,cx=(xmin+xmax)/2,cy=(ymin+ymax)/2;
+      const plot=plotForComplex(s,{x:64+320*j,y:155,w:235,h:235},[cx-size/2,cx+size/2],[cy-size/2,cy+size/2],titles[j]);
+      panels.push(plot);curves.push(values.map(v=>[plot.X(v[0]),plot.Y(v[1])]));
+      path(plot.g,poly(curves[j]),colors[j],1.6).setAttribute('opacity','.22');
+      for(let k=0;k<values.length;k+=30)circle(plot.g,curves[j][k][0],curves[j][k][1],1.7,colors[j],C.paper);
+      const start=curves[j][0];circle(plot.g,start[0],start[1],4.5,colors[j],C.paper);
+      chords.push(line(plot.g,start[0],start[1],start[0],start[1],colors[j],1.4,'4 4'));
+      projections.push([line(plot.g,0,0,0,0,colors[j],.7,'2 4'),line(plot.g,0,0,0,0,colors[j],.7,'2 4')]);
+      trails.push(path(plot.g,'',colors[j],2.6));dots.push(circle(plot.g,start[0],start[1],4.8,colors[j]));dots[j].setAttribute('stroke','#fff');
+      text(s,64+320*j,455,['q(θ)','P₁₁(θ) / P₁₁(0)','a(θ) − a(0)'][j],11,colors[j],650);
+      readouts.push(text(s,64+320*j,483,'',16,C.ink,600));
+      distances.push(text(s,64+320*j,511,'',11,C.muted));
+      line(s,64+320*j,529,299+320*j,529,colors[j],1.2);
+      text(s,64+320*j,551,['Endpoint: q returns','Endpoint: period returns','Endpoint: shift −12πi'][j],12,colors[j],650);
+    });
+    text(s,40,583,'241 recorded ODE samples · linked by continuation phase · readouts interpolate those samples.',10,C.muted);
+    A.upgrade(window.AnnularFigureIndex("trajectory"),{svg:s,title:'Expose the return defect in the lifted coordinate',duration:23000,
+      stages:[{at:0,title:'Begin from the shared initial phase',detail:'The hollow circles mark the three starting values. Each moving point is connected back to its own start.'},{at:.24,title:'Compare three different responses to one circuit',detail:'The dotted return chords and coordinate projections remain synchronized by θ.'},{at:.55,title:'The loop carries a changing extra scalar',detail:'Both ordinary paths approach closure while the extra coordinate follows its open lifted trajectory.'},{at:.86,title:'Hold the recorded endpoint',detail:'The numerical closure distances become tiny in the first two panels. The extra scalar retains the −12πi shift.'}],
+      render(p){
+        const f=A.phase(p,.04,.86),position=f*(rows.length-1),i=Math.min(rows.length-2,Math.floor(position)),u=position-i,r=rows[i].map((v,k)=>v+u*(rows[i+1][k]-v));
+        thetaLabel.textContent='θ = '+(r[0]/Math.PI).toFixed(3)+'π';
+        columns.forEach((cols,j)=>{
+          const plot=panels[j],x=plot.X(r[cols[0]]),y=plot.Y(r[cols[1]]),start=curves[j][0];
+          trails[j].setAttribute('d',poly(curves[j].slice(0,i+1).concat([[x,y]])));set(dots[j],{cx:x,cy:y});set(chords[j],{x2:x,y2:y});
+          set(projections[j][0],{x1:plot.X(0),y1:y,x2:x,y2:y});set(projections[j][1],{x1:x,y1:plot.Y(0),x2:x,y2:y});
+          const real=r[cols[0]],imag=r[cols[1]],distance=Math.hypot(real-rows[0][cols[0]],imag-rows[0][cols[1]]);
+          readouts[j].textContent=complex(real,imag);distances[j].textContent='Distance from start: '+(distance<1e-5?scientific(distance):number(distance,6));
+        });
+      }});
+  });
+
+  function complex(real,imag){const a=Math.abs(real)<1e-10?0:real,b=Math.abs(imag)<1e-10?0:imag;return number(a,4)+(b<0?' − ':' + ')+number(Math.abs(b),4)+' i';}
+  function plotForComplex(s,bounds,xrange,yrange,title){
+    const {x,y,w,h}=bounds,g=E('g');s.append(g);const X=v=>x+(v-xrange[0])/(xrange[1]-xrange[0])*w,Y=v=>y+h-(v-yrange[0])/(yrange[1]-yrange[0])*h;
+    text(g,x,y-19,title,12,C.ink,650);line(g,x,Y(0),x+w,Y(0),C.rule);line(g,X(0),y,X(0),y+h,C.rule);
+    for(const f of [0,.5,1]){const xv=xrange[0]+f*(xrange[1]-xrange[0]),yv=yrange[0]+f*(yrange[1]-yrange[0]);text(g,x+f*w,y+h+19,Math.abs(xv)<1e-10?'0':number(xv,2),9,C.muted,400,'middle');text(g,x-9,y+h-f*h+3,Math.abs(yv)<1e-10?'0':number(yv,2),9,C.muted,400,'end');}
+    text(g,x+w,y+h+37,'Re',10,C.muted,400,'end');text(g,x+w,y-3,'Im',10,C.muted,400,'end');return {g,X,Y,...bounds};
+  }
+})();
+
+</script>
+<script id="annular-frontier-a">/*
+ * Scientific figures for report §§46–50. No external dependencies.
+ * Source data: frontier/uncut/period_presentation.json;
+ * frontier/monodromy/integral_monodromy_certificate.json;
+ * frontier/monodromy/arithmeticity_certificate.json.
+ *
+ * mount() is explicit: call after the two figure elements and AnnularMotion
+ * exist. renderStatic('uncut'|'monodromy') also runs in Node, without a DOM,
+ * and supplies the literal SVG fallback files embedded by the report build.
+ * Animation explains the retained exact data; it supplies no new proof.
+ */
+(function (global) {
+  'use strict';
+  const NS = 'http://www.w3.org/2000/svg';
+  const C = {ink:'#18323e',muted:'#647c82',teal:'#006f75',rust:'#b74c2b',gold:'#a67936',paper:'#fffefb',wash:'#f2f6f0',rule:'#d8e2db',pale:'#e1ede6'};
+  const WORDS = [
+    {word:[],boundary:1},{word:[1],boundary:0},
+    {word:[1,1],boundary:-1},{word:[2],boundary:-1},
+    {word:[1,1,1],boundary:-2},{word:[1,2],boundary:-2},
+    {word:[2,1],boundary:-2},{word:[3],boundary:-2}
+  ];
+  const GAMMAS = ['12','13','14','15','23','24','25','34','35','45'];
+  const EXPONENTS = [1,2,4,4,8,16,16,20,20,32];
+  const RELATIONS = [[2,3],[5,6],[7,8],[2,5,7]];
+  const VALUATIONS = [[1,0,0,0,0,0],[0,1,0,0,0,0],[0,1,1,0,0,1],[0,0,0,1,0,0],[1,0,1,0,1,1],[0,0,0,0,0,1]];
+  const U = [[1,-4,0],[0,1,0],[0,-4,1]];
+  const P = [[1,0,-1],[0,1,0]];
+  const RADICAL = [[1],[0],[1]];
+  const SEED = [[0],[1],[0]];
+  const ID3 = [[1,0,0],[0,1,0],[0,0,1]];
+  const instances = [];
+  const clamp = (v,a=0,b=1) => Math.max(a,Math.min(b,v));
+  const part = (p,a,b) => clamp((p-a)/(b-a));
+  const sub = n => String(n).replace(/[-0-9]/g,c=>({'-':'₋','0':'₀','1':'₁','2':'₂','3':'₃','4':'₄','5':'₅','6':'₆','7':'₇','8':'₈','9':'₉'}[c]));
+  const fmt = n => String(n).replace(/-/g,'−');
+  const parity = n => {let p=0;while(n){p^=n&1;n>>>=1;}return p;};
+  const bits = (n,count) => Array.from({length:count},(_,i)=>(n>>i)&1);
+  const signsFor = n => EXPONENTS.map(mask=>parity(mask&n));
+  const relationsFor = b => RELATIONS.map(indices=>indices.reduce((x,i)=>x^b[i],0));
+  const multiply = (a,b) => a.map(row=>b[0].map((_,j)=>row.reduce((s,x,k)=>s+x*b[k][j],0)));
+  const equal = (a,b) => JSON.stringify(a)===JSON.stringify(b);
+  function power(a,n){let out=ID3.map(r=>r.slice());for(let i=0;i<n;i++)out=multiply(out,a);return out;}
+  function rank2(matrix){
+    const a=matrix.map(r=>r.slice());let rank=0;
+    for(let j=0;j<(a[0]||[]).length;j++){
+      const k=a.findIndex((r,i)=>i>=rank&&r[j]);if(k<0)continue;
+      [a[k],a[rank]]=[a[rank],a[k]];
+      for(let i=0;i<a.length;i++)if(i!==rank&&a[i][j])for(let l=j;l<a[i].length;l++)a[i][l]^=a[rank][l];
+      rank++;
+    }
+    return rank;
+  }
+  function verify(){
+    const states=Array.from({length:64},(_,i)=>signsFor(i));
+    const n=U.map((row,i)=>row.map((v,j)=>v-ID3[i][j]));
+    return {
+      eightWeightRecipes:WORDS.length===8&&WORDS.every(r=>r.word.reduce((a,b)=>a+b,0)+r.boundary===1),
+      maximumWordLength:Math.max(...WORDS.map(r=>r.word.length)),
+      valuationRank:rank2(VALUATIONS),
+      distinctKernelStates:new Set(states.map(s=>s.join(''))).size,
+      squareRelationsHold:states.every(s=>relationsFor(s).every(x=>x===0)),
+      centralSignObstruction:relationsFor(Array(10).fill(1))[3]===1,
+      radicalFixed:equal(multiply(U,RADICAL),RADICAL),
+      quotientFixed:equal(multiply(P,U),P),
+      squareZero:equal(multiply(n,n),[[0,0,0],[0,0,0],[0,0,0]]),
+      finiteImageOrder:8*64,
+      finiteImageIndex:720*1024/(8*64)
+    };
+  }
+
+  /* This tiny virtual node is only for deterministic, dependency-free SVG export. */
+  function vnode(tag,attributes,text){
+    const node={tag,attributes:{...attributes},children:[],value:text===undefined?'':String(text)};
+    node.setAttribute=(k,v)=>{node.attributes[k]=String(v);};
+    node.removeAttribute=k=>{delete node.attributes[k];};
+    node.append=(...children)=>{node.children.push(...children);};
+    node.replaceChildren=(...children)=>{node.children=children;node.value='';};
+    Object.defineProperty(node,'textContent',{get(){return node.value;},set(v){node.value=String(v);node.children=[];}});
+    return node;
+  }
+  function escapeXML(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function serialize(node){
+    const attrs=Object.entries(node.attributes).map(([k,v])=>' '+k+'="'+escapeXML(v)+'"').join('');
+    return '<'+node.tag+attrs+'>'+escapeXML(node.value)+node.children.map(serialize).join('')+'</'+node.tag+'>';
+  }
+  function drawing(doc,width,height,id,title,description){
+    function el(tag,attrs={},text){
+      if(!doc)return vnode(tag,attrs,text);
+      const n=doc.createElementNS(NS,tag);
+      Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,String(v)));
+      if(text!==undefined)n.textContent=text;
+      return n;
+    }
+    const svg=el('svg',{xmlns:NS,viewBox:'0 0 '+width+' '+height,role:'img','aria-labelledby':id+'-title '+id+'-desc','font-family':"system-ui,-apple-system,'Segoe UI',sans-serif",'font-size':14,fill:C.ink});
+    svg.append(el('title',{id:id+'-title'},title),el('desc',{id:id+'-desc'},description));
+    svg.append(el('rect',{x:0,y:0,width,height,fill:C.paper}));
+    const group=(parent,attrs={})=>{const n=el('g',attrs);parent.append(n);return n;};
+    const text=(parent,x,y,s,attrs={})=>{const n=el('text',{x,y,...attrs},s);parent.append(n);return n;};
+    const line=(parent,x1,y1,x2,y2,attrs={})=>{const n=el('line',{x1,y1,x2,y2,stroke:C.rule,'stroke-width':1,...attrs});parent.append(n);return n;};
+    const path=(parent,d,attrs={})=>{const n=el('path',{d,fill:'none',stroke:C.rule,'stroke-width':1.3,...attrs});parent.append(n);return n;};
+    const circle=(parent,cx,cy,r,attrs={})=>{const n=el('circle',{cx,cy,r,...attrs});parent.append(n);return n;};
+    const math=(parent,x,y,s,attrs={})=>{
+      const n=text(parent,x,y,s,{'font-family':"Georgia,'Times New Roman',serif",'font-size':18,...attrs});
+      if(s.includes('Fc')){
+        n.textContent='';s.split('Fc').forEach((piece,i)=>{
+          if(i)n.append(el('tspan',{},'F'),el('tspan',{'baseline-shift':'sub','font-size':'.7em'},'c'));
+          n.append(el('tspan',{},piece));
+        });
+      }
+      return n;
+    };
+    const label=(parent,x,y,s,attrs={})=>text(parent,x,y,s,{'font-size':11,'font-weight':600,'letter-spacing':1.1,fill:C.muted,...attrs});
+    return {svg,el,group,text,line,path,circle,math,label};
+  }
+  function matrix(d,parent,x,y,values,opts={}){
+    const cw=opts.cw||31,ch=opts.ch||27,fs=opts.fs||17;
+    const cells=values.map((row,i)=>row.map((v,j)=>d.text(parent,x+j*cw+cw/2,y+i*ch+ch*.7,fmt(v),{'text-anchor':'middle','font-size':fs,'font-family':"Georgia,'Times New Roman',serif",fill:v<0?C.rust:C.ink})));
+    const w=values[0].length*cw,h=values.length*ch;
+    d.path(parent,'M '+(x-2)+' '+y+' h -6 v '+h+' h 6',{stroke:C.muted});
+    d.path(parent,'M '+(x+w+2)+' '+y+' h 6 v '+h+' h -6',{stroke:C.muted});
+    return {cells,w,h};
+  }
+
+  function buildUncut(doc,width=960,staticMode=false){
+    const narrow=width<650,W=narrow?420:960,H=narrow?1032:660;
+    const d=drawing(doc,W,H,staticMode?'frontier-uncut-static':'frontier-uncut-live',
+      'The full uncut coefficient: eight weighted words and one relative primitive layer',
+      'Eight ordered matrix words have weight plus boundary Laurent order equal to one. The words 12 and 21 are distinct because the latest form is on the left. A separate affine reduction uses four independent closed forms over K finite. Relative primitive depth is one and the independent rank is exactly four, by the physical-source commutator theorem in section 54.  Motion illustrates formal weight bookkeeping, not a kinematic path.');
+    const {svg,el,group,text,line,path,circle,math,label}=d;
+    const f=narrow?13:12;
+    label(svg,24,25,'FULL UNCUT I₁  /  TWO EXACT PRESENTATIONS',{'font-size':narrow?11.3:11});
+    text(svg,24,47,narrow?'Full source and boundary data retained.':'All 65 components and lower-sector sources retained; ordered branch and based continuation are part of the data.',{'font-size':f,fill:C.muted});
+    if(narrow)text(svg,24,66,'Based continuation · ordinary physical boundary germ',{'font-size':12,fill:C.muted});
+    const tx=24,ty=narrow?98:83,tw=narrow?372:420,rowh=30;
+    label(svg,tx,ty,'01  THE EIGHT WORDS',{'font-size':narrow?12:11});
+    const columns=narrow?[0,76,267,335]:[0,92,305,383];
+    ['boundary','matrix word','weight','length'].forEach((s,i)=>text(svg,tx+columns[i],ty+26,s,{'font-size':narrow?11.8:11,fill:C.muted,'text-anchor':i>1?'middle':'start'}));
+    line(svg,tx,ty+34,tx+tw,ty+34);
+    const rowGroups=[],rowWashes=[];
+    WORDS.forEach((recipe,i)=>{
+      const y=ty+55+i*rowh,g=group(svg),wash=el('rect',{x:tx-7,y:y-19,width:tw+9,height:27,rx:3,fill:C.wash,opacity:0});g.append(wash);
+      math(g,tx,y,'b'+sub(recipe.boundary),{'font-size':19});
+      if(recipe.word.length===0)math(g,tx+columns[1],y,'∅',{'font-size':20,fill:C.muted});
+      recipe.word.forEach((letter,j)=>{
+        const x=tx+columns[1]+j*37;
+        g.append(el('rect',{x:x-5,y:y-18,width:32,height:25,rx:3,fill:[null,C.pale,'#f4e7df','#f2ebda'][letter]}));
+        math(g,x,y,'Ω'+sub(letter),{'font-size':18,fill:[null,C.teal,C.rust,C.gold][letter]});
+      });
+      const wt=recipe.word.reduce((a,b)=>a+b,0);
+      text(g,tx+columns[2],y,String(wt),{'text-anchor':'middle','font-size':16,'font-variant-numeric':'tabular-nums'});
+      text(g,tx+columns[3],y,String(recipe.word.length),{'text-anchor':'middle','font-size':16,'font-variant-numeric':'tabular-nums',fill:C.muted});
+      rowGroups.push(g);rowWashes.push(wash);
+    });
+    const tableBottom=ty+55+7*rowh+22;
+    line(svg,tx,tableBottom,tx+tw,tableBottom);
+    text(svg,tx,tableBottom+22,'Weight determines the boundary level; length counts letters.',{'font-size':narrow?11.9:11.5,fill:C.muted});
+
+    const px=narrow?24:498,py=narrow?438:83,pw=narrow?372:436;
+    label(svg,px,py,'02  WEIGHT TRANSPORT',{'font-size':narrow?12:11});
+    const wordReadout=math(svg,px,py+32,'',{'font-size':narrow?20:22});
+    text(svg,px,py+56,'Earlier action → later action',{'font-size':f,fill:C.muted});
+    const baseline=py+157,x0=px+24,dx=(pw-48)/3;
+    line(svg,x0,baseline,x0+dx*3,baseline,{stroke:'#b7c9c3','stroke-width':1.5});
+    const levelNodes=[];
+    for(let j=0;j<4;j++){
+      const x=x0+j*dx;
+      levelNodes.push(circle(svg,x,baseline,4.5,{fill:C.paper,stroke:'#9db4ac','stroke-width':1.4}));
+      math(svg,x,baseline+27,'ε'+['⁻²','⁻¹','⁰','¹'][j],{'text-anchor':'middle','font-size':18,fill:j===3?C.teal:C.muted});
+    }
+    const arcs=group(svg),tracer=circle(svg,x0,baseline,5,{fill:C.teal,stroke:C.paper,'stroke-width':2});
+    const totalReadout=text(svg,px,py+218,'',{'font-size':narrow?15:16,'font-variant-numeric':'tabular-nums',fill:C.teal});
+    text(svg,px,py+243,'Latest form is on the left in the matrix product.',{'font-size':narrow?12.3:12,fill:C.muted});
+    text(svg,px,py+264,'Ω₁Ω₂ and Ω₂Ω₁ retain their distinct order.',{'font-size':narrow?12.3:12,fill:C.muted});
+
+    const bottom=narrow?744:434;
+    line(svg,24,bottom-18,W-24,bottom-18);
+    const ax=24,ay=bottom,aw=narrow?372:420;
+    label(svg,ax,ay,'03  FOUR INDEPENDENT CLASSES',{'font-size':narrow?12:11});
+    math(svg,ax,ay+32,'d(Fc⁻¹k₁) = α,     dα = 0',{'font-size':20});
+    const alphaNodes=[],alphaPaths=[],alphaDots=[];
+    for(let i=0;i<4;i++){
+      const x=ax+41+i*(aw-82)/3;
+      const c=circle(svg,x,ay+66,17,{fill:C.paper,stroke:C.teal,'stroke-width':1.2});
+      math(svg,x,ay+72,'α'+sub(i+1),{'text-anchor':'middle','font-size':18,fill:C.teal});
+      const pth=path(svg,'M '+x+' '+(ay+86)+' V '+(ay+105),{stroke:C.teal,'stroke-width':1.5,pathLength:1});
+      const dot=circle(svg,x,ay+108,3.3,{fill:C.teal});
+      alphaNodes.push(c);alphaPaths.push(pth);alphaDots.push(dot);
+    }
+    math(svg,ax,ay+134,'I₁ = e₀ᵀFc ( k₁(b) + ∫ α )',{'font-size':narrow?19:20});
+    const rx=narrow?24:498,ry=narrow?916:434,rw=narrow?372:436;
+    label(svg,rx,ry,'04  THE PRECISE MINIMUM',{'font-size':narrow?12:11});
+    if(!narrow){
+      math(svg,rx,ry+32,'r = dimℂ span([α₁], …, [α₄])',{'font-size':20});
+      const bx=rx+26,bd=(rw-52)/3,by=ry+77;
+      line(svg,bx,by,bx+3*bd,by,{stroke:'#bbcec5','stroke-width':3});
+      for(let i=0;i<4;i++){
+        circle(svg,bx+i*bd,by,5,{fill:i===3?C.teal:C.paper,stroke:i===3?C.teal:'#9eb8ac','stroke-width':1.5});
+        text(svg,bx+i*bd,by+24,String(i+1),{'text-anchor':'middle','font-size':15,fill:i===3?C.teal:C.muted});
+      }
+      text(svg,rx,ry+134,'r = 4: the physical source supplies all four translations.',{'font-size':13,fill:C.muted});
+      line(svg,24,598,W-24,598);
+      text(svg,24,621,'Relative primitive depth: exactly 1 over Kfinite.  Ordered-word length: ≤ 3 over the ordinary F₆₅.',{'font-size':13,fill:C.teal});
+      text(svg,24,641,'The physical threshold word proves r = 4 (§47). ',{'font-size':12,fill:C.muted});
+    }else{
+      math(svg,rx,ry+28,'r = 4; four classes are independent.',{'font-size':19});
+      text(svg,rx,ry+52,'Relative primitive depth 1 over Kfinite is proved.',{'font-size':12.9,fill:C.teal});
+      text(svg,rx,ry+74,'Ordered-word length ≤ 3 over the ordinary F₆₅.',{'font-size':12.5,fill:C.muted});
+      text(svg,rx,ry+96,'Four independent primitive directions are detected.',{'font-size':12.5,fill:C.muted});
+    }
+    let lastWord=-1,segments=[],state={};
+    function render(p,info={}){
+      p=clamp(Number(p)||0);
+      let selected=5,trace=1;
+      if(!info.static&&p<.18){const seq=[7,3,1,0];selected=seq[Math.min(3,Math.floor(part(p,0,.18)*4))];trace=part(p,0,.18)*4%1;}
+      else if(!info.static&&p<.49){const q=part(p,.18,.49)*8;selected=Math.min(7,Math.floor(q));trace=q%1;}
+      else if(!info.static&&p<.69){const q=part(p,.49,.69)*4;selected=Math.floor(q)%2?6:5;trace=q%1;}
+      const recipe=WORDS[selected],weight=recipe.word.reduce((a,b)=>a+b,0);
+      rowWashes.forEach((n,i)=>n.setAttribute('opacity',i===selected?1:0));
+      wordReadout.textContent=recipe.word.length?'Word ('+recipe.word.join(', ')+') · length '+recipe.word.length:'Empty word · length 0';
+      totalReadout.textContent='weight '+weight+' + boundary ('+fmt(recipe.boundary)+') = 1';
+      levelNodes.forEach((n,i)=>{n.setAttribute('fill',i===recipe.boundary+2?C.teal:C.paper);n.setAttribute('r',i===recipe.boundary+2?5.2:4.5);});
+      if(selected!==lastWord){
+        lastWord=selected;arcs.replaceChildren();segments=[];let level=recipe.boundary;
+        recipe.word.slice().reverse().forEach(letter=>{
+          const start=x0+(level+2)*dx,end=start+letter*dx,h=48+letter*24;
+          const col=[null,C.teal,C.rust,C.gold][letter];
+          const pth=path(arcs,'M '+start+' '+baseline+' Q '+((start+end)/2)+' '+(baseline-h)+' '+end+' '+baseline,{stroke:col,'stroke-width':2.5,pathLength:1,'stroke-linecap':'round'});
+          math(arcs,(start+end)/2,baseline-h/2-9,'Ω'+sub(letter),{'font-size':18,fill:col,'text-anchor':'middle'});
+          segments.push({start,end,h,letter,node:pth});level+=letter;
+        });
+      }
+      let tracerPoint={x:x0+(recipe.boundary+2)*dx,y:baseline,color:C.teal};
+      const progress=info.static?1:clamp(trace*1.3);
+      segments.forEach((s,i)=>{
+        const t=clamp(progress*segments.length-i);
+        s.node.setAttribute('stroke-dasharray','1');s.node.setAttribute('stroke-dashoffset',1-t);
+        if(progress*segments.length>=i){tracerPoint={x:s.start+(s.end-s.start)*t,y:baseline-2*(1-t)*t*s.h,color:[null,C.teal,C.rust,C.gold][s.letter]};}
+      });
+      tracer.setAttribute('cx',tracerPoint.x);tracer.setAttribute('cy',tracerPoint.y);tracer.setAttribute('fill',tracerPoint.color);
+      const alphaPhase=p>=.69&&p<.87&&!info.static?part(p,.69,.87)*4:4;
+      alphaNodes.forEach((n,i)=>n.setAttribute('fill',i<alphaPhase?C.pale:C.paper));
+      alphaPaths.forEach((n,i)=>{n.setAttribute('stroke-dasharray',1);n.setAttribute('stroke-dashoffset',1-clamp(alphaPhase-i));});
+      alphaDots.forEach((n,i)=>n.setAttribute('opacity',i<alphaPhase?1:.25));
+      state={word:recipe.word.slice(),boundary:recipe.boundary,weight,length:recipe.word.length,total:weight+recipe.boundary,wordCount:WORDS.length,relativePrimitiveDepth:1,primitiveRankBounds:[1,4],absoluteMinimalityProved:false};
+      svg.setAttribute('data-readout',JSON.stringify(state));
+    }
+    render(1,{static:staticMode});
+    return {svg,render,get state(){return state;},width:W,height:H};
+  }
+
+  function buildMonodromy(doc,width=960,staticMode=false){
+    const narrow=width<650,W=narrow?420:960,H=narrow?1278:754;
+    const d=drawing(doc,W,H,staticMode?'frontier-monodromy-static':'frontier-monodromy-live',
+      'The exact mod-four image and a physical unipotent-radical word',
+      'The compact genus-two monodromy on the complex smooth two-parameter locus has eight root-pair permutations and a 64-element ordered mod-four kernel, hence image order 512 and finite-quotient index 1440. A rank-six valuation matrix proves independence. The central minus identity violates an odd square relation. The certified word U equals C AC times C B to the power minus two; on its three-dimensional span it fixes the quotient and translates along the radical. The additional far B-C meridian and its level-four certificate prove the exact integral group, level four and index 1440, in section 55.');
+    const {svg,el,group,text,line,path,circle,math,label}=d;
+    label(svg,24,25,narrow?'PHYSICAL MONODROMY  /  EXACT AND OPEN':'PHYSICAL MONODROMY  /  FINITE IMAGE AND INTEGRAL WORD',{'font-size':narrow?11:11});
+    text(svg,24,47,narrow?'Compact rank four · complex smooth (s,t) locus':'Compact rank-four local system on the complex smooth two-parameter locus; the retained marking is fixed.',{'font-size':narrow?12.5:12,fill:C.muted});
+    const rootY=83,rootX=24;
+    label(svg,rootX,rootY,'01  THREE LABELED PAIRS',{'font-size':narrow?12:11});
+    const pairNodes=[],pairLetters=[];
+    const pairs=[{name:'A',indices:[4,5]},{name:'B',indices:[2,6]},{name:'C',indices:[1,3]}];
+    pairs.forEach((pair,i)=>{
+      const y=rootY+(narrow?57:48)+i*(narrow?0:55);
+      const left=narrow?42+i*128:87,right=narrow?110+i*128:218;
+      const nameX=narrow?(left+right)/2:rootX+7;
+      text(svg,nameX,narrow?rootY+28:y+5,pair.name,{'font-size':15,'font-weight':600,'text-anchor':narrow?'middle':'start',fill:C.teal});
+      path(svg,'M '+left+' '+y+' Q '+((left+right)/2)+' '+(y-25)+' '+right+' '+y,{stroke:'#b7cbc2','stroke-width':1.2});
+      line(svg,left,y,right,y,{stroke:'#b7cbc2'});
+      const l=circle(svg,left,y,14,{fill:C.paper,stroke:C.teal,'stroke-width':1.3}),r=circle(svg,right,y,14,{fill:C.paper,stroke:C.teal,'stroke-width':1.3});
+      const lt=math(svg,left,y+5,'α'+sub(pair.indices[0]),{'text-anchor':'middle','font-size':17}),rt=math(svg,right,y+5,'α'+sub(pair.indices[1]),{'text-anchor':'middle','font-size':17});
+      const bit=text(svg,(left+right)/2,y+33,'0',{'text-anchor':'middle','font-size':13,fill:C.muted,'font-variant-numeric':'tabular-nums'});
+      pairNodes.push({l,r,lt,rt,bit,pair});pairLetters.push(pair.name);
+    });
+    const deckReadout=text(svg,rootX,narrow?204:303,'',{'font-size':narrow?14:13,fill:C.teal});
+    text(svg,rootX,narrow?226:324,'Pair permutations; no kinematic path is drawn.',{'font-size':narrow?11.7:10.9,fill:C.muted});
+
+    const vx=narrow?24:328,vy=narrow?270:83;
+    label(svg,vx,vy,'02  SIX INDEPENDENT SQUARECLASSES',{'font-size':narrow?11.8:10.7});
+    const mx=vx+(narrow?112:62),my=vy+43,cw=narrow?35:27,ch=narrow?26:25;
+    const valuationGroup=group(svg),columnWashes=[];
+    for(let j=0;j<6;j++){
+      const wash=el('rect',{x:mx+j*cw+1,y:my-17,width:cw-2,height:ch*6+20,rx:2,fill:C.wash});valuationGroup.append(wash);columnWashes.push(wash);
+      math(valuationGroup,mx+j*cw+cw/2,my-5,'g'+sub(j+1),{'text-anchor':'middle','font-size':15,fill:C.teal});
+    }
+    ['W₁','z','k = √3','W₃','U₁','k'].forEach((s,i)=>text(valuationGroup,mx-17,my+i*ch+ch*.7,s,{'font-size':narrow?13:11.5,'text-anchor':'end',fill:C.muted}));
+    matrix(d,valuationGroup,mx,my,VALUATIONS,{cw,ch,fs:narrow?16:15});
+    const rankReadout=text(svg,vx,vy+(narrow?233:220),'',{'font-size':narrow?14:13,fill:C.teal});
+    text(svg,vx,vy+(narrow?255:241),'Valuations modulo 2; exact rank, not a sample fit.',{'font-size':narrow?12:10.7,fill:C.muted});
+
+    const sx=narrow?24:645,sy=narrow?568:83,sw=narrow?372:291;
+    label(svg,sx,sy,'03  TEN RADICAL SIGNS',{'font-size':narrow?12:11});
+    math(svg,sx,sy+28,'βᵢⱼ = σ(√γᵢⱼ) / √γᵢⱼ',{'font-size':narrow?19:18});
+    const signNodes=[];
+    GAMMAS.forEach((pair,i)=>{
+      const col=i%5,row=Math.floor(i/5),x=sx+sw*(col+.5)/5,y=sy+65+row*59;
+      const c=circle(svg,x,y,17,{fill:C.paper,stroke:'#aec5b9','stroke-width':1.1});
+      const t=text(svg,x,y+6,'+',{'text-anchor':'middle','font-size':21,fill:C.teal});
+      math(svg,x,y+36,'β'+sub(pair),{'text-anchor':'middle','font-size':15,fill:C.muted});
+      signNodes.push({c,t});
+    });
+    const signReadout=text(svg,sx,sy+184,'',{'font-size':narrow?13.1:12,fill:C.teal});
+    const relationReadout=math(svg,sx,sy+210,'',{'font-size':narrow?19:18});
+    text(svg,sx,sy+232,'−I would give (−1)³ = −1: forbidden.',{'font-size':narrow?13:12,fill:C.rust});
+    text(svg,sx,sy+252,'Also β₁₄=β₁₅, β₂₄=β₂₅, β₃₄=β₃₅.',{'font-size':narrow?12.1:11.4,fill:C.muted});
+
+    const bandY=narrow?858:361,bandH=narrow?83:66;
+    svg.append(el('rect',{x:24,y:bandY,width:W-48,height:bandH,rx:3,fill:C.wash}));
+    math(svg,40,bandY+27,'8 × 64 = 512 = |H₄|',{'font-size':narrow?24:25,fill:C.teal});
+    text(svg,narrow?40:425,bandY+(narrow?52:25),narrow?'Index in Sp₄(ℤ/4): 1440':'Index in Sp₄(ℤ/4): 1440.   The naive pair-stabilizer preimage is 16× larger.',{'font-size':narrow?14:12.2});
+    text(svg,40,bandY+(narrow?72:51),narrow?'Normal-form count; lifts need not commute.':'This counts normal forms; deck lifts need not commute or square to 1.',{'font-size':narrow?11.2:11.6,fill:C.muted});
+
+    const uy=narrow?981:468,ux=24;
+    label(svg,ux,uy,'04  A CERTIFIED PHYSICAL WORD',{'font-size':narrow?11.8:11});
+    const wordEquation=math(svg,ux,uy+30,'U = C',{'font-size':22});
+    wordEquation.append(el('tspan',{'baseline-shift':'sub','font-size':14},'AC'),el('tspan',{},' C'),el('tspan',{'baseline-shift':'sub','font-size':14},'B'),el('tspan',{'baseline-shift':'super','font-size':14},'−2'));
+    if(!narrow){
+      text(svg,ux,uy+52,'Restriction to W = ⟨e₁, e₁+e₂, e₃⟩',{'font-size':12,fill:C.muted});
+      matrix(d,svg,ux+17,uy+68,U,{cw:38,ch:29,fs:20});
+      math(svg,ux+165,uy+97,'= I + r (0, −4, 0)',{'font-size':20});
+      text(svg,ux+165,uy+125,'r = (1,0,1)ᵀ;  (U−I)² = 0',{'font-size':13,fill:C.muted});
+      text(svg,ux+165,uy+150,'U ≠ I;  Ur = r;  PU = P',{'font-size':14,fill:C.teal});
+    }else{
+      matrix(d,svg,ux+9,uy+48,U,{cw:32,ch:25,fs:18});
+      text(svg,ux+139,uy+67,'r = (1,0,1)ᵀ',{'font-size':15});
+      text(svg,ux+139,uy+91,'(U−I)² = 0',{'font-size':15,fill:C.muted});
+      text(svg,ux+139,uy+115,'Ur = r;  PU = P',{'font-size':15,fill:C.teal});
+    }
+    const ox=narrow?24:498,oy=narrow?1140:468,ow=narrow?372:436;
+    if(!narrow)label(svg,ox,oy,'05  THE QUOTIENT IS FIXED');
+    const orbitReadout=text(svg,ox,oy+(narrow?0:30),'',{'font-size':narrow?13.2:15,fill:C.teal});
+    const orbitNodes=[],orbitLines=[];
+    if(!narrow){
+      text(svg,ox,oy+51,'xₙ = Uⁿ(0,1,0)ᵀ; integer powers of the same physical word.',{'font-size':11.5,fill:C.muted});
+      const y=oy+89;
+      line(svg,ox+17,y,ox+ow-17,y,{stroke:'#b7c9c3','stroke-width':1.4});
+      for(let i=0;i<4;i++){
+        const x=ox+ow-30-i*(ow-60)/3;
+        const l=path(svg,'M '+x+' '+(y+8)+' Q '+x+' '+(y+54)+' '+(ox+ow/2)+' '+(y+84),{stroke:'#ccdcd2','stroke-width':1.1});
+        const n=circle(svg,x,y,4.7,{fill:C.paper,stroke:C.teal,'stroke-width':1.3});
+        text(svg,x,y-13,'n = '+i,{'font-size':12,'text-anchor':'middle',fill:C.muted});
+        orbitNodes.push(n);orbitLines.push(l);
+      }
+      circle(svg,ox+ow/2,y+84,4.5,{fill:C.teal});
+      text(svg,ox+ow/2+14,y+89,'Pxₙ = (0,1)ᵀ',{'font-size':14,fill:C.teal});
+      text(svg,ox,oy+204,'P = [ 1  0  −1 ;  0  1  0 ];  Pr = 0',{'font-size':12.5,fill:C.muted});
+    }else{
+      text(svg,ox,oy+23,'P = [1 0 −1; 0 1 0]; all Pxₙ = (0,1)ᵀ.',{'font-size':12.8,fill:C.muted});
+      text(svg,ox,oy+46,'The nonzero displacement lies along the radical.',{'font-size':12,fill:C.muted});
+    }
+    const fy=narrow?1220:704;
+    line(svg,24,fy-12,W-24,fy-12);
+    math(svg,24,fy+13,'[Sp₄(ℤ) : H] = 1440;   level(H) = 4',{'font-size':narrow?21:24,fill:C.teal});
+    text(svg,24,fy+36,narrow?'Γ(4) containment is proved in §55.':'The additional geometric meridian proves Γ(4) containment; see §55.',{'font-size':narrow?11.9:13,fill:C.muted});
+    let state={};
+    function render(p,info={}){
+      p=clamp(Number(p)||0);let deck=7,kernel=63,prefix=6,central=false,n=1;
+      if(!info.static&&p<.18){deck=Math.min(7,Math.floor(part(p,0,.18)*8));kernel=0;}
+      else if(!info.static&&p<.43){
+        const choices=[0,1,3,7,15,31,63,62,60,56,48,32,0];
+        const q=part(p,.18,.43);kernel=choices[Math.min(choices.length-1,Math.floor(q*choices.length))];
+        prefix=Math.min(6,Math.floor(q*6)+1);
+      }else if(!info.static&&p<.62){central=true;deck=0;kernel=0;}
+      else if(!info.static&&p<.84){
+        n=Math.min(3,Math.floor(part(p,.62,.84)*4));
+        /* The certified full 4×4 word is I modulo four. Align the
+         * finite-image panel with its identity residue in this stage. */
+        deck=0;kernel=0;
+      }
+      const db=bits(deck,3),gb=central?Array(10).fill(1):signsFor(kernel),rb=relationsFor(gb);
+      pairNodes.forEach((o,i)=>{
+        const order=db[i]?o.pair.indices.slice().reverse():o.pair.indices;
+        o.lt.textContent='α'+sub(order[0]);o.rt.textContent='α'+sub(order[1]);o.bit.textContent='swap '+db[i];
+        o.l.setAttribute('fill',db[i]?C.pale:C.paper);o.r.setAttribute('fill',db[i]?C.pale:C.paper);
+      });
+      deckReadout.textContent='2³ = 8 deck states · current '+db.join('');
+      columnWashes.forEach((node,i)=>node.setAttribute('opacity',i<prefix?1:0));
+      const prefixRank=rank2(VALUATIONS.map(row=>row.slice(0,prefix)));
+      rankReadout.textContent=prefix<6?'First '+prefix+' columns: rank '+prefixRank+' over 𝔽₂':'rank𝔽₂ V = '+prefixRank+'  ⇒  2⁶ = 64';
+      signNodes.forEach((o,i)=>{o.t.textContent=gb[i]?'−':'+';o.t.setAttribute('fill',central?C.rust:C.teal);o.c.setAttribute('fill',central?'#f8eee6':gb[i]?C.pale:C.paper);o.c.setAttribute('stroke',central?C.rust:'#aec5b9');});
+      signReadout.textContent=central?'Candidate −I: all ten signs would flip':'Six basis bits: '+bits(kernel,6).join('')+'  ·  valid kernel state';
+      signReadout.setAttribute('fill',central?C.rust:C.teal);
+      relationReadout.textContent='β₁₄ β₂₄ β₃₄ = '+(rb[3]?'−1 ≠ +1':'+1');
+      relationReadout.setAttribute('fill',rb[3]?C.rust:C.teal);
+      const un=power(U,n),xn=multiply(un,SEED),px=multiply(P,xn);
+      orbitReadout.textContent='n = '+n+':  xₙ = ('+xn.map(v=>fmt(v[0])).join(', ')+')ᵀ';
+      orbitNodes.forEach((o,i)=>{o.setAttribute('r',i===n?6:4.7);o.setAttribute('fill',i===n?C.teal:C.paper);});
+      orbitLines.forEach((o,i)=>{o.setAttribute('stroke',i===n?C.teal:'#ccdcd2');o.setAttribute('stroke-width',i===n?2:1.1);});
+      state={deckBits:db,kernelBits:bits(kernel,6),gammaSignBits:gb,relationParities:rb,centralCandidate:central,prefixValuationRank:prefixRank,valuationRank:rank2(VALUATIONS),finiteImageOrder:512,finiteImageIndex:1440,unipotentPower:n,unipotentVector:xn.map(v=>v[0]),quotientVector:px.map(v=>v[0]),integralResidualIndex:1,integralIndex:1440,congruenceLevel:4};
+      svg.setAttribute('data-readout',JSON.stringify(state));
+    }
+    render(1,{static:staticMode});
+    return {svg,render,get state(){return state;},width:W,height:H};
+  }
+
+  const SPECS = [
+    {id:'frontier-uncut-figure',kind:'uncut',build:buildUncut,title:'The full uncut coefficient: words, order, and relative depth',duration:32000,stages:[
+      {at:0,label:'Boundary levels',title:'A Laurent floor fixes the admissible weight',detail:'The physical solution begins at ε⁻². Only words whose total weight plus the boundary order equals 1 contribute to I₁. The retained boundary germ supplies every bₘ.'},
+      {at:.18,label:'Eight words',title:'Eight terms retain the entire uncut coefficient',detail:'The exact coefficient extraction gives three matrix letters Ωⱼ = F₆₅⁻¹AⱼF₆₅. All eight recipes satisfy weight + boundary = 1. The diagram traces formal Laurent weights, not a kinematic path.'},
+      {at:.49,label:'Keep the order',title:'The mixed words follow different ordered products',detail:'For word (1,2), Ω₂ acts first; for (2,1), Ω₁ acts first. Latest time is on the left. Their common total weight does not identify the two matrix iterated integrals.'},
+      {at:.69,label:'Four forms',title:'The affine reduction has four independent closed forms',detail:'For the actual physical source, α = Fc⁻¹f is closed and I₁ = e₀ᵀFc(k₁(b) + ∫α). The finite field already contains prescribed finite masters and lower regulator jets.'},
+      {at:.87,label:'Exact scope',title:'Four primitives in one relative layer are minimal',detail:'Relative primitive depth over Kfinite is exactly one, and section 47 proves r = 4. The threshold-nine variation forces an affine finite-source radical; its commutators with the primitive cut directions give all four translations. '}
+    ]},
+    {id:'frontier-monodromy-figure',kind:'monodromy',build:buildMonodromy,title:'The mod-four image and the integral radical word',duration:42000,stages:[
+      {at:0,label:'Root-pair deck',title:'The root cover has all eight pair permutations',detail:'The three independently labeled quadratics permit three independent pair swaps. This is the compact mod-two image (ℤ/2)³ on the complex smooth physical locus. The schematic shows label permutations, not a new physical path.'},
+      {at:.18,label:'Six sign choices',title:'Exact valuations prove a 64-element ordered kernel',detail:'The six-column valuation matrix has rank six over 𝔽₂. Its radical signs determine all ten γ-signs, subject to four relations. Together with the eight root-deck states this gives |H₄| = 512; no direct-product splitting is assumed.'},
+      {at:.43,label:'Central obstruction',title:'An odd square relation excludes the central minus sign',detail:'The candidate −I fixes the roots but negates every radical. The product β₁₄β₂₄β₃₄ would then equal −1, while the retained square relation forces +1. Thus −I is absent even modulo four.'},
+      {at:.62,label:'Physical word',title:'A literal word translates along the radical',detail:'U = C_AC C_B⁻² restricts to I + r(0,−4,0), with r = (1,0,1)ᵀ. The displayed integer powers move xₙ along that radical while P xₙ stays (0,1)ᵀ. This is the exact physical word used in the arithmeticity argument.'},
+      {at:.84,label:'Integral scope',title:'The geometric meridians fix the exact index',detail:'The arithmeticity theorem is the input to section 55. A fifth actual meridian supplies the full ten-dimensional level-four congruence layer. Odd-prime surjectivity and the congruence theorem then give H = red₄⁻¹(H₄), exact level 4 and integral index 1440. The geometric figure displays the additional meridian.'}
+    ]}
+  ];
+  function renderStatic(kind){
+    const spec=SPECS.find(s=>s.kind===kind);if(!spec)throw new Error('Unknown scientific figure: '+kind);
+    const scene=spec.build(null,960,true);return serialize(scene.svg)+'\n';
+  }
+  function mount(container){
+    const doc=global.document,A=global.AnnularMotion;
+    if(!doc||!A)return [];
+    container=container||doc;
+    const mounted=[];
+    SPECS.forEach(spec=>{
+      const figure=container.id===spec.id?container:container.querySelector('#'+spec.id);
+      if(!figure||figure.dataset.frontierMounted==='true')return;
+      const original=figure.querySelector('svg');if(!original)return;
+      figure.dataset.frontierMounted='true';
+      let narrow=(figure.getBoundingClientRect().width||global.innerWidth)<650;
+      let scene=spec.build(doc,narrow?420:960);
+      const initial=A.register({figure,svg:original,title:spec.title,stages:spec.stages,duration:spec.duration,render:()=>{}});
+      let outer;

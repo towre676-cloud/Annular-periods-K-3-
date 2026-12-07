@@ -1,0 +1,1000 @@
+L 681.424325 72 
+" style="fill: none; stroke: #d7e1e3; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-monodromy-line2d_25" id="annular-svg-7-physical-monodromy-line2d_25"></g>
+</g>
+<g data-original-id="physical-monodromy-xtick_13" id="annular-svg-7-physical-monodromy-xtick_13">
+<g data-original-id="physical-monodromy-line2d_26" id="annular-svg-7-physical-monodromy-line2d_26">
+<path clip-path="url(#annular-svg-7-physical-monodromy-p9b134a2826)" d="M 722.104325 275.4 
+L 722.104325 72 
+" style="fill: none; stroke: #d7e1e3; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-monodromy-line2d_27" id="annular-svg-7-physical-monodromy-line2d_27"></g>
+</g>
+<g data-original-id="physical-monodromy-xtick_14" id="annular-svg-7-physical-monodromy-xtick_14">
+<g data-original-id="physical-monodromy-line2d_28" id="annular-svg-7-physical-monodromy-line2d_28">
+<path clip-path="url(#annular-svg-7-physical-monodromy-p9b134a2826)" d="M 762.784325 275.4 
+L 762.784325 72 
+" style="fill: none; stroke: #d7e1e3; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-monodromy-line2d_29" id="annular-svg-7-physical-monodromy-line2d_29"></g>
+</g>
+<g data-original-id="physical-monodromy-text_17" id="annular-svg-7-physical-monodromy-text_17">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 661.084325 307.676562)" x="661.084325" y="307.676562">Cycle after transport (column)</text>
+</g>
+</g>
+<g data-original-id="physical-monodromy-matplotlib.axis_4" id="annular-svg-7-physical-monodromy-matplotlib.axis_4">
+<g data-original-id="physical-monodromy-ytick_4" id="annular-svg-7-physical-monodromy-ytick_4">
+<g data-original-id="physical-monodromy-line2d_30" id="annular-svg-7-physical-monodromy-line2d_30"></g>
+<g data-original-id="physical-monodromy-text_18" id="annular-svg-7-physical-monodromy-text_18">
+<!-- $\gamma_1$ -->
+<g style="fill: #526571" transform="translate(542.684325 96.129063)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="0" y="-0.53125">γ</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #526571" x="5.917969" y="1.109375">1</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="physical-monodromy-ytick_5" id="annular-svg-7-physical-monodromy-ytick_5">
+<g data-original-id="physical-monodromy-line2d_31" id="annular-svg-7-physical-monodromy-line2d_31"></g>
+<g data-original-id="physical-monodromy-text_19" id="annular-svg-7-physical-monodromy-text_19">
+<!-- $\gamma_2$ -->
+<g style="fill: #526571" transform="translate(542.684325 136.809063)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="0" y="-0.53125">γ</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #526571" x="5.917969" y="1.109375">2</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="physical-monodromy-ytick_6" id="annular-svg-7-physical-monodromy-ytick_6">
+<g data-original-id="physical-monodromy-line2d_32" id="annular-svg-7-physical-monodromy-line2d_32"></g>
+<g data-original-id="physical-monodromy-text_20" id="annular-svg-7-physical-monodromy-text_20">
+<!-- $\gamma_3$ -->
+<g style="fill: #526571" transform="translate(542.684325 177.489063)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="0" y="-0.53125">γ</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #526571" x="5.917969" y="1.109375">3</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="physical-monodromy-ytick_7" id="annular-svg-7-physical-monodromy-ytick_7">
+<g data-original-id="physical-monodromy-line2d_33" id="annular-svg-7-physical-monodromy-line2d_33"></g>
+<g data-original-id="physical-monodromy-text_21" id="annular-svg-7-physical-monodromy-text_21">
+<!-- $\gamma_4$ -->
+<g style="fill: #526571" transform="translate(542.684325 218.169063)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="0" y="-0.53125">γ</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #526571" x="5.917969" y="1.109375">4</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="physical-monodromy-ytick_8" id="annular-svg-7-physical-monodromy-ytick_8">
+<g data-original-id="physical-monodromy-line2d_34" id="annular-svg-7-physical-monodromy-line2d_34"></g>
+<g data-original-id="physical-monodromy-text_22" id="annular-svg-7-physical-monodromy-text_22">
+<!-- $\gamma_5$ -->
+<g style="fill: #526571" transform="translate(542.684325 258.849063)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="0" y="-0.53125">γ</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #526571" x="5.917969" y="1.109375">5</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="physical-monodromy-ytick_9" id="annular-svg-7-physical-monodromy-ytick_9">
+<g data-original-id="physical-monodromy-line2d_35" id="annular-svg-7-physical-monodromy-line2d_35">
+<path clip-path="url(#annular-svg-7-physical-monodromy-p9b134a2826)" d="M 559.384325 72 
+L 762.784325 72 
+" style="fill: none; stroke: #d7e1e3; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-monodromy-line2d_36" id="annular-svg-7-physical-monodromy-line2d_36"></g>
+</g>
+<g data-original-id="physical-monodromy-ytick_10" id="annular-svg-7-physical-monodromy-ytick_10">
+<g data-original-id="physical-monodromy-line2d_37" id="annular-svg-7-physical-monodromy-line2d_37">
+<path clip-path="url(#annular-svg-7-physical-monodromy-p9b134a2826)" d="M 559.384325 112.68 
+L 762.784325 112.68 
+" style="fill: none; stroke: #d7e1e3; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-monodromy-line2d_38" id="annular-svg-7-physical-monodromy-line2d_38"></g>
+</g>
+<g data-original-id="physical-monodromy-ytick_11" id="annular-svg-7-physical-monodromy-ytick_11">
+<g data-original-id="physical-monodromy-line2d_39" id="annular-svg-7-physical-monodromy-line2d_39">
+<path clip-path="url(#annular-svg-7-physical-monodromy-p9b134a2826)" d="M 559.384325 153.36 
+L 762.784325 153.36 
+" style="fill: none; stroke: #d7e1e3; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-monodromy-line2d_40" id="annular-svg-7-physical-monodromy-line2d_40"></g>
+</g>
+<g data-original-id="physical-monodromy-ytick_12" id="annular-svg-7-physical-monodromy-ytick_12">
+<g data-original-id="physical-monodromy-line2d_41" id="annular-svg-7-physical-monodromy-line2d_41">
+<path clip-path="url(#annular-svg-7-physical-monodromy-p9b134a2826)" d="M 559.384325 194.04 
+L 762.784325 194.04 
+" style="fill: none; stroke: #d7e1e3; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-monodromy-line2d_42" id="annular-svg-7-physical-monodromy-line2d_42"></g>
+</g>
+<g data-original-id="physical-monodromy-ytick_13" id="annular-svg-7-physical-monodromy-ytick_13">
+<g data-original-id="physical-monodromy-line2d_43" id="annular-svg-7-physical-monodromy-line2d_43">
+<path clip-path="url(#annular-svg-7-physical-monodromy-p9b134a2826)" d="M 559.384325 234.72 
+L 762.784325 234.72 
+" style="fill: none; stroke: #d7e1e3; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-monodromy-line2d_44" id="annular-svg-7-physical-monodromy-line2d_44"></g>
+</g>
+<g data-original-id="physical-monodromy-ytick_14" id="annular-svg-7-physical-monodromy-ytick_14">
+<g data-original-id="physical-monodromy-line2d_45" id="annular-svg-7-physical-monodromy-line2d_45">
+<path clip-path="url(#annular-svg-7-physical-monodromy-p9b134a2826)" d="M 559.384325 275.4 
+L 762.784325 275.4 
+" style="fill: none; stroke: #d7e1e3; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-monodromy-line2d_46" id="annular-svg-7-physical-monodromy-line2d_46"></g>
+</g>
+<g data-original-id="physical-monodromy-text_23" id="annular-svg-7-physical-monodromy-text_23">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-90 531.604637 173.7)" x="531.604637" y="173.7">Coefficient of basis cycle (row)</text>
+</g>
+</g>
+<g data-original-id="physical-monodromy-text_24" id="annular-svg-7-physical-monodromy-text_24">
+<text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 579.724325 95.927188)" x="579.724325" y="95.927188">1</text>
+</g>
+<g data-original-id="physical-monodromy-text_25" id="annular-svg-7-physical-monodromy-text_25">
+<text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 620.404325 95.927188)" x="620.404325" y="95.927188">-1</text>
+</g>
+<g data-original-id="physical-monodromy-text_26" id="annular-svg-7-physical-monodromy-text_26">
+<text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" transform="rotate(-0 661.084325 95.927188)" x="661.084325" y="95.927188">2</text>
+</g>
+<g data-original-id="physical-monodromy-text_27" id="annular-svg-7-physical-monodromy-text_27">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 701.764325 95.927188)" x="701.764325" y="95.927188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_28" id="annular-svg-7-physical-monodromy-text_28">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 742.444325 95.927188)" x="742.444325" y="95.927188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_29" id="annular-svg-7-physical-monodromy-text_29">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 579.724325 136.607188)" x="579.724325" y="136.607188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_30" id="annular-svg-7-physical-monodromy-text_30">
+<text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 620.404325 136.607188)" x="620.404325" y="136.607188">1</text>
+</g>
+<g data-original-id="physical-monodromy-text_31" id="annular-svg-7-physical-monodromy-text_31">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 661.084325 136.607188)" x="661.084325" y="136.607188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_32" id="annular-svg-7-physical-monodromy-text_32">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 701.764325 136.607188)" x="701.764325" y="136.607188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_33" id="annular-svg-7-physical-monodromy-text_33">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 742.444325 136.607188)" x="742.444325" y="136.607188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_34" id="annular-svg-7-physical-monodromy-text_34">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 579.724325 177.287188)" x="579.724325" y="177.287188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_35" id="annular-svg-7-physical-monodromy-text_35">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 620.404325 177.287188)" x="620.404325" y="177.287188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_36" id="annular-svg-7-physical-monodromy-text_36">
+<text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 661.084325 177.287188)" x="661.084325" y="177.287188">1</text>
+</g>
+<g data-original-id="physical-monodromy-text_37" id="annular-svg-7-physical-monodromy-text_37">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 701.764325 177.287188)" x="701.764325" y="177.287188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_38" id="annular-svg-7-physical-monodromy-text_38">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 742.444325 177.287188)" x="742.444325" y="177.287188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_39" id="annular-svg-7-physical-monodromy-text_39">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 579.724325 217.967188)" x="579.724325" y="217.967188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_40" id="annular-svg-7-physical-monodromy-text_40">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 620.404325 217.967188)" x="620.404325" y="217.967188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_41" id="annular-svg-7-physical-monodromy-text_41">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 661.084325 217.967188)" x="661.084325" y="217.967188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_42" id="annular-svg-7-physical-monodromy-text_42">
+<text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 701.764325 217.967188)" x="701.764325" y="217.967188">1</text>
+</g>
+<g data-original-id="physical-monodromy-text_43" id="annular-svg-7-physical-monodromy-text_43">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 742.444325 217.967188)" x="742.444325" y="217.967188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_44" id="annular-svg-7-physical-monodromy-text_44">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 579.724325 258.647188)" x="579.724325" y="258.647188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_45" id="annular-svg-7-physical-monodromy-text_45">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 620.404325 258.647188)" x="620.404325" y="258.647188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_46" id="annular-svg-7-physical-monodromy-text_46">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 661.084325 258.647188)" x="661.084325" y="258.647188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_47" id="annular-svg-7-physical-monodromy-text_47">
+<text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 701.764325 258.647188)" x="701.764325" y="258.647188">0</text>
+</g>
+<g data-original-id="physical-monodromy-text_48" id="annular-svg-7-physical-monodromy-text_48">
+<text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b47" transform="rotate(-0 742.444325 258.647188)" x="742.444325" y="258.647188">1</text>
+</g>
+<g data-original-id="physical-monodromy-text_49" id="annular-svg-7-physical-monodromy-text_49">
+<!-- B  Nearest integer matrix $M$ -->
+<g style="fill: #253b47" transform="translate(559.384325 57)">
+<text>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="0" y="-0.875">B</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="9.146484" y="-0.875"> </tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="13.324219" y="-0.875"> </tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="17.501953" y="-0.875">N</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="27.544922" y="-0.875">e</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="35.683594" y="-0.875">a</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="43.78125" y="-0.875">r</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="49.699219" y="-0.875">e</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="57.837891" y="-0.875">s</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="64.980469" y="-0.875">t</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="70.716797" y="-0.875"> </tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="74.894531" y="-0.875">i</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="79.007812" y="-0.875">n</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="87.550781" y="-0.875">t</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="93.287109" y="-0.875">e</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="101.425781" y="-0.875">g</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="110.015625" y="-0.875">e</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="118.154297" y="-0.875">r</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="124.072266" y="-0.875"> </tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="128.25" y="-0.875">m</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="140.753906" y="-0.875">a</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="148.851562" y="-0.875">t</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="154.587891" y="-0.875">r</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="160.505859" y="-0.875">i</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="164.619141" y="-0.875">x</tspan>
+<tspan style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="172.359375" y="-0.875"> </tspan>
+<tspan style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #253b47" x="176.537109" y="-0.875">M</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="physical-monodromy-axes_3" id="annular-svg-7-physical-monodromy-axes_3">
+<g data-original-id="physical-monodromy-patch_10" id="annular-svg-7-physical-monodromy-patch_10">
+<path d="M 776.762162 262.179 
+L 785.610062 262.179 
+L 785.610062 85.221 
+L 776.762162 85.221 
+z
+" style="fill: #ffffff"></path>
+</g>
+<image data-original-id="physical-monodromy-imagee901a43a73" height="177.12" id="annular-svg-7-physical-monodromy-imagee901a43a73" transform="scale(1 -1) translate(0 -177.12)" width="8.64" x="776.88" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAAwAAAD2CAYAAADifGaYAAABAElEQVR4nO2Y0RHDMAhDwfE8nabrZrPY7groQzkVyHfeKRbCcPH7+zkGPNN9IO/btOEYgCuggKOfhCs4qjDgM1woQLeVf2g8Gmj4UrjUdQgo6LmkGA34DBd6L+EDRe/QeFrpQ7Hm2G2XAgp6LvW+FFLgz+kX+qE3gYBCTZcKzunel2IKvS8xFNqliILgfOBvZOi9lCF8gp9UdBMo6BL0H97M5j4YkgJ41iYr7MNXQIEtV4cUwNartCCgGD65wr1xL+kBeDQqutQdRwEUXZIDnrXICopAimjQOy6FS3pAD8UAILkvdcdJAN1AFCBF+NiVlryXBKPRLjEUFAG00v/v0g9m4HTBMpYdKwAAAABJRU5ErkJggg==" y="-84.96"/>
+<g data-original-id="physical-monodromy-matplotlib.axis_5" id="annular-svg-7-physical-monodromy-matplotlib.axis_5"></g>
+<g data-original-id="physical-monodromy-matplotlib.axis_6" id="annular-svg-7-physical-monodromy-matplotlib.axis_6">
+<g data-original-id="physical-monodromy-ytick_15" id="annular-svg-7-physical-monodromy-ytick_15">
+<g data-original-id="physical-monodromy-line2d_47" id="annular-svg-7-physical-monodromy-line2d_47"></g>
+<g data-original-id="physical-monodromy-text_50" id="annular-svg-7-physical-monodromy-text_50">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526571" transform="rotate(-0 790.610062 221.738719)" x="790.610062" y="221.738719">−1</text>
+</g>
+</g>
+<g data-original-id="physical-monodromy-ytick_16" id="annular-svg-7-physical-monodromy-ytick_16">
+<g data-original-id="physical-monodromy-line2d_48" id="annular-svg-7-physical-monodromy-line2d_48"></g>
+<g data-original-id="physical-monodromy-text_51" id="annular-svg-7-physical-monodromy-text_51">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526571" transform="rotate(-0 790.610062 177.499219)" x="790.610062" y="177.499219">0</text>
+</g>
+</g>
+<g data-original-id="physical-monodromy-ytick_17" id="annular-svg-7-physical-monodromy-ytick_17">
+<g data-original-id="physical-monodromy-line2d_49" id="annular-svg-7-physical-monodromy-line2d_49"></g>
+<g data-original-id="physical-monodromy-text_52" id="annular-svg-7-physical-monodromy-text_52">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526571" transform="rotate(-0 790.610062 133.259719)" x="790.610062" y="133.259719">1</text>
+</g>
+</g>
+<g data-original-id="physical-monodromy-ytick_18" id="annular-svg-7-physical-monodromy-ytick_18">
+<g data-original-id="physical-monodromy-line2d_50" id="annular-svg-7-physical-monodromy-line2d_50"></g>
+<g data-original-id="physical-monodromy-text_53" id="annular-svg-7-physical-monodromy-text_53">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526571" transform="rotate(-0 790.610062 89.020219)" x="790.610062" y="89.020219">2</text>
+</g>
+</g>
+</g>
+<g data-original-id="physical-monodromy-LineCollection_1" id="annular-svg-7-physical-monodromy-LineCollection_1"></g>
+</g>
+<g data-original-id="physical-monodromy-text_54" id="annular-svg-7-physical-monodromy-text_54">
+<text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b47" transform="rotate(-0 76.176 23.997656)" x="76.176" y="23.997656">Transport around the nonseparating node</text>
+</g>
+<g data-original-id="physical-monodromy-text_55" id="annular-svg-7-physical-monodromy-text_55">
+<!-- $s(\theta)=4-\frac{1}{5} e^{i\theta}$, $0\leq\theta\leq2\pi$, $t=-1$ -->
+<g style="fill: #526571" transform="translate(76.176 35.28)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="0" y="-0.509375">s</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="9.111328" y="-0.509375">θ</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="55.747559" y="-0.509375">e</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="93.860111" y="-0.509375">θ</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="118.61597" y="-0.509375">π</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="130.9939" y="-0.509375">t</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="5.209961" y="-0.509375">(</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="15.229492" y="-0.509375">)</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="21.079102" y="-0.509375">=</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="31.40625" y="-0.509375">4</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="39.716797" y="-0.509375">−</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="68.864993" y="-0.509375">,</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="72.043704" y="-0.509375"> </tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="75.222415" y="-0.509375">0</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="83.532962" y="-0.509375">≤</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="101.926517" y="-0.509375">≤</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="112.253665" y="-0.509375">2</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="124.636478" y="-0.509375">,</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="127.815189" y="-0.509375"> </tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="136.86304" y="-0.509375">=</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="147.190189" y="-0.509375">−</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526571" x="155.569095" y="-0.509375">1</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #526571" x="50.043945" y="-4.892188">1</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #526571" x="50.043945" y="3.340625">5</tspan>
+<tspan style="font-style: oblique; font-size: 7px; font-family: 'DejaVu Sans'; fill: #526571" x="62.364017" y="-4.3375">i</tspan>
+<tspan style="font-style: oblique; font-size: 7px; font-family: 'DejaVu Sans'; fill: #526571" x="64.308841" y="-4.3375">θ</tspan>
+</text>
+<rect height="0.625" width="4.453613" x="50.043945" y="-3.392188"></rect>
+</g>
+</g>
+<g data-original-id="physical-monodromy-text_56" id="annular-svg-7-physical-monodromy-text_56">
+<!-- $\Pi_{\mathrm{end}}=\Pi_{\mathrm{start}}M$     $\mathrm{rank}(M-I)=1$     $(M-I)^2=0$ -->
+<g style="fill: #253b47" transform="translate(295.455 317.52)">
+<text>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="0" y="-0.06875">Π</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="24.193066" y="-0.06875">=</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="35.036572" y="-0.06875">Π</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="69.516357" y="-0.06875"> </tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="72.854004" y="-0.06875"> </tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="76.19165" y="-0.06875"> </tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="79.529297" y="-0.06875"> </tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="82.866943" y="-0.06875"> </tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="86.20459" y="-0.06875">r</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="90.521484" y="-0.06875">a</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="96.955811" y="-0.06875">n</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="103.610596" y="-0.06875">k</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="109.691162" y="-0.06875">(</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="124.892578" y="-0.06875">−</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="138.832764" y="-0.06875">)</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="144.974854" y="-0.06875">=</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="155.818359" y="-0.06875">1</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="162.498779" y="-0.06875"> </tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="165.836426" y="-0.06875"> </tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="169.174072" y="-0.06875"> </tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="172.511719" y="-0.06875"> </tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="175.849365" y="-0.06875"> </tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="179.187012" y="-0.06875">(</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="194.388428" y="-0.06875">−</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="208.328613" y="-0.06875">)</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="219.553052" y="-0.06875">=</tspan>
+<tspan style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="230.396558" y="-0.06875">0</tspan>
+<tspan style="font-size: 7.35px; font-family: 'DejaVu Sans'; fill: #253b47" x="8.000781" y="1.735937">e</tspan>
+<tspan style="font-size: 7.35px; font-family: 'DejaVu Sans'; fill: #253b47" x="12.522754" y="1.735937">n</tspan>
+<tspan style="font-size: 7.35px; font-family: 'DejaVu Sans'; fill: #253b47" x="17.181104" y="1.735937">d</tspan>
+<tspan style="font-size: 7.35px; font-family: 'DejaVu Sans'; fill: #253b47" x="43.037354" y="1.735937">s</tspan>
+<tspan style="font-size: 7.35px; font-family: 'DejaVu Sans'; fill: #253b47" x="46.866675" y="1.735937">t</tspan>
+<tspan style="font-size: 7.35px; font-family: 'DejaVu Sans'; fill: #253b47" x="49.748535" y="1.735937">a</tspan>
+<tspan style="font-size: 7.35px; font-family: 'DejaVu Sans'; fill: #253b47" x="54.252563" y="1.735937">r</tspan>
+<tspan style="font-size: 7.35px; font-family: 'DejaVu Sans'; fill: #253b47" x="57.27439" y="1.735937">t</tspan>
+<tspan style="font-size: 7.35px; font-family: 'DejaVu Sans'; fill: #253b47" x="212.530322" y="-4.279688">2</tspan>
+<tspan style="font-style: oblique; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="60.457031" y="-0.06875">M</tspan>
+<tspan style="font-style: oblique; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="113.787598" y="-0.06875">M</tspan>
+<tspan style="font-style: oblique; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="135.736084" y="-0.06875">I</tspan>
+<tspan style="font-style: oblique; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="183.283447" y="-0.06875">M</tspan>
+<tspan style="font-style: oblique; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #253b47" x="205.231934" y="-0.06875">I</tspan>
+</text>
+</g>
+</g>
+<g data-original-id="physical-monodromy-text_57" id="annular-svg-7-physical-monodromy-text_57">
+<!-- One loop exchanges the two $Q_A$ branch labels. The matrix uses the five archived finite-edge cycles. -->
+<g style="fill: #526571" transform="translate(189.495 339.84)">
+<text>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="0" y="-0.15625">O</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="7.083984" y="-0.15625">n</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="12.788086" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="18.325195" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="21.186035" y="-0.15625">l</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="23.686523" y="-0.15625">o</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="29.192871" y="-0.15625">o</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="34.699219" y="-0.15625">p</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="40.412109" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="43.272949" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="48.810059" y="-0.15625">x</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="54.13623" y="-0.15625">c</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="59.084473" y="-0.15625">h</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="64.788574" y="-0.15625">a</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="70.303711" y="-0.15625">n</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="76.007812" y="-0.15625">g</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="81.720703" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="87.257812" y="-0.15625">s</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="91.946777" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="94.807617" y="-0.15625">t</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="98.336426" y="-0.15625">h</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="104.040527" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="109.577637" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="112.438477" y="-0.15625">t</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="115.967285" y="-0.15625">w</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="123.328125" y="-0.15625">o</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="128.834473" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="143.335107" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="146.195947" y="-0.15625">b</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="151.908838" y="-0.15625">r</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="155.609033" y="-0.15625">a</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="161.12417" y="-0.15625">n</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="166.828271" y="-0.15625">c</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="171.776514" y="-0.15625">h</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="177.480615" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="180.341455" y="-0.15625">l</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="182.841943" y="-0.15625">a</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="188.35708" y="-0.15625">b</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="194.069971" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="199.60708" y="-0.15625">l</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="202.107568" y="-0.15625">s</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="206.796533" y="-0.15625">.</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="209.657373" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="212.518213" y="-0.15625">T</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="218.015771" y="-0.15625">h</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="223.719873" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="229.256982" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="232.117822" y="-0.15625">m</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="240.884912" y="-0.15625">a</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="246.400049" y="-0.15625">t</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="249.928857" y="-0.15625">r</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="253.629053" y="-0.15625">i</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="256.129541" y="-0.15625">x</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="261.455713" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="264.316553" y="-0.15625">u</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="270.020654" y="-0.15625">s</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="274.709619" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="280.246729" y="-0.15625">s</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="284.935693" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="287.796533" y="-0.15625">t</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="291.325342" y="-0.15625">h</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="297.029443" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="302.566553" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="305.427393" y="-0.15625">f</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="308.59585" y="-0.15625">i</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="311.096338" y="-0.15625">v</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="316.42251" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="321.959619" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="324.820459" y="-0.15625">a</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="330.335596" y="-0.15625">r</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="334.035791" y="-0.15625">c</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="338.984033" y="-0.15625">h</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="344.688135" y="-0.15625">i</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="347.188623" y="-0.15625">v</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="352.514795" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="358.051904" y="-0.15625">d</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="363.764795" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="366.625635" y="-0.15625">f</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="369.794092" y="-0.15625">i</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="372.29458" y="-0.15625">n</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="377.998682" y="-0.15625">i</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="380.49917" y="-0.15625">t</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="384.027979" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="389.565088" y="-0.15625">-</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="392.812646" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="398.349756" y="-0.15625">d</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="404.062646" y="-0.15625">g</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="409.775537" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="415.312646" y="-0.15625"> </tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="418.173486" y="-0.15625">c</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="423.121729" y="-0.15625">y</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="428.4479" y="-0.15625">c</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="433.396143" y="-0.15625">l</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="435.896631" y="-0.15625">e</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="441.43374" y="-0.15625">s</tspan>
+<tspan style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="446.122705" y="-0.15625">.</tspan>
+<tspan style="font-style: oblique; font-size: 9px; font-family: 'DejaVu Sans'; fill: #526571" x="131.695312" y="-0.15625">Q</tspan>
+<tspan style="font-style: oblique; font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #526571" x="138.779297" y="1.320312">A</tspan>
+</text>
+</g>
+</g>
+</g>
+<defs>
+<clippath data-original-id="physical-monodromy-p5b13e904f5" id="annular-svg-7-physical-monodromy-p5b13e904f5">
+<rect height="203.4" width="203.4" x="115.666279" y="72"></rect>
+</clippath>
+<clippath data-original-id="physical-monodromy-p9b134a2826" id="annular-svg-7-physical-monodromy-p9b134a2826">
+<rect height="203.4" width="203.4" x="559.384325" y="72"></rect>
+</clippath>
+</defs>
+</svg>
+<figcaption><strong class="publication-figure-number">Figure 9. </strong><strong>Analytic continuation around the physical threshold.</strong> The five-period system is transported around <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>=</mo><mn>4</mn><mo>−</mo><mn>0.2</mn><msup><mi>e</mi><mrow><mi>i</mi><mi>θ</mi></mrow></msup></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>t</mi><mo>=</mo><mo>−</mo><mn>1</mn></mrow></math>, from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>=</mo><mn>3.8</mn></mrow></math>. In the recorded finite-edge cycle frame it approaches the displayed integer transvection. Two integration tolerances give the same integer matrix; the finer calculation has maximum discrepancy <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3.94</mn><mi>×</mi><msup><mn>10</mn><mrow><mo>−</mo><mn>13</mn></mrow></msup></mrow></math>. The loop exchanges the two <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>Q</mi><mi>A</mi></msub></mrow></math> roots once. The integer identification is numerical corroboration of the independently proved local node.</figcaption></figure>
+<h3>Generic affine boundary coverage</h3>
+<p>Define</p>
+<div class="equation" id="eq-217"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtable><mtr><mtd columnalign="right"><msub><mi>f</mi><mrow><mi>A</mi><mi>C</mi></mrow></msub></mtd><mtd columnalign="left"><mo>=</mo><mo stretchy="false">(</mo><mi>s</mi><mo>−</mo><mn>4</mn><mo stretchy="false">)</mo><mi>t</mi><mo stretchy="false">(</mo><mi>s</mi><mo>+</mo><mi>t</mi><mo stretchy="false">)</mo><mo>−</mo><msup><mi>s</mi><mn>2</mn></msup><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right"><msub><mi>f</mi><mn>1</mn></msub></mtd><mtd columnalign="left"><mo>=</mo><msup><mi>s</mi><mn>2</mn></msup><mi>t</mi><mo>−</mo><mn>9</mn><msup><mi>s</mi><mn>2</mn></msup><mo>+</mo><mi>s</mi><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>s</mi><mi>t</mi><mo>−</mo><mn>4</mn><msup><mi>t</mi><mn>2</mn></msup><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right"><msub><mi>f</mi><mn>2</mn></msub></mtd><mtd columnalign="left"><mo>=</mo><msup><mi>s</mi><mn>2</mn></msup><mi>t</mi><mo>−</mo><msup><mi>s</mi><mn>2</mn></msup><mo>+</mo><mi>s</mi><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>s</mi><mi>t</mi><mo>−</mo><mn>4</mn><msup><mi>t</mi><mn>2</mn></msup><mo>.</mo></mtd></mtr></mtable></mrow></math></div><a aria-label="Equation 31.4" class="eq-number" href="#eq-217">(31.4)</a></div>
+<p>The sextic discriminant is</p>
+<div class="equation" id="eq-218"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>disc</mo><mi>Q</mi><mo>=</mo><mfrac><mrow><mi>t</mi><mo stretchy="false">(</mo><mi>s</mi><mo>−</mo><mn>4</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>s</mi><mo>+</mo><mn>12</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>s</mi><mo>+</mo><mi>t</mi><mo stretchy="false">)</mo><msubsup><mi>f</mi><mn>1</mn><mn>2</mn></msubsup><msubsup><mi>f</mi><mrow><mi>A</mi><mi>C</mi></mrow><mn>4</mn></msubsup><msubsup><mi>f</mi><mn>2</mn><mn>2</mn></msubsup></mrow><mrow><msup><mn>2</mn><mrow><mn>18</mn></mrow></msup><msup><mi>s</mi><mn>3</mn></msup></mrow></mfrac><mo>.</mo></mrow></math></div><a aria-label="Equation 31.5" class="eq-number" href="#eq-218">(31.5)</a></div>
+<table><thead><tr><th>Generic component</th><th>Compact local action</th><th>Reason</th></tr></thead><tbody>
+<tr><td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>=</mo><mn>4</mn><mo>,</mo><mtext> </mtext><mi>s</mi><mo>=</mo><mo>−</mo><mn>12</mn><mo>,</mo><mtext> </mtext><mi>t</mi><mo>=</mo><mn>0</mn><mo>,</mo><mtext> </mtext><mi>s</mi><mo>+</mo><mi>t</mi><mo>=</mo><mn>0</mn></mrow></math></td><td>One nonseparating Dehn twist</td><td>Simple pair collision</td></tr>
+<tr><td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>f</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn><mo>,</mo><mtext> </mtext><msub><mi>f</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow></math></td><td>Square of a nonseparating twist</td><td>Ordered-root collision parameter</td></tr>
+<tr><td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>f</mi><mrow><mi>A</mi><mi>C</mi></mrow></msub><mo>=</mo><mn>0</mn></mrow></math></td><td>Fourth power of a nonseparating twist</td><td>Tangency of the physical kinematic map</td></tr>
+<tr><td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>=</mo><mn>0</mn></mrow></math></td><td>Quasi-unipotent; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msubsup><mi>T</mi><mi>s</mi><mn>2</mn></msubsup><mo>=</mo><msubsup><mi>T</mi><mi>v</mi><mn>4</mn></msubsup></mrow></math></td><td>Quadratic base change with node smoothing of order four</td></tr>
+</tbody></table>
+<p>For the last row, set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>=</mo><msup><mi>z</mi><mn>2</mn></msup></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mi>z</mi><mi>ξ</mi></mrow></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi><mo>=</mo><mi>z</mi><mi>η</mi></mrow></math>. The elliptic normalization and its smoothing parameter are</p>
+<div class="equation" id="eq-219"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>η</mi><mn>2</mn></msup><mo>=</mo><mo>−</mo><mfrac><mrow><msup><mi>t</mi><mn>2</mn></msup></mrow><mrow><mn>16</mn></mrow></mfrac><mo stretchy="false">(</mo><mn>4</mn><msup><mi>ξ</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>4</mn><msup><mi>ξ</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo stretchy="false">)</mo><mo>,</mo><mspace width="2em"></mspace><msub><mi>τ</mi><mn>0</mn></msub><mo>=</mo><mfrac><mrow><mn>16</mn><mi>t</mi><msup><mi>z</mi><mn>4</mn></msup></mrow><mrow><mo stretchy="false">(</mo><msup><mi>z</mi><mn>2</mn></msup><mo>+</mo><mi>t</mi><mo stretchy="false">)</mo><mo stretchy="false">[</mo><msup><mi>z</mi><mn>2</mn></msup><mo stretchy="false">(</mo><msup><mi>z</mi><mn>2</mn></msup><mo>+</mo><mi>t</mi><mo stretchy="false">)</mo><mo>−</mo><mn>4</mn><mi>t</mi><msup><mo stretchy="false">]</mo><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mfrac><mrow><msup><mi>z</mi><mn>4</mn></msup></mrow><mrow><msup><mi>t</mi><mn>2</mn></msup></mrow></mfrac><mo>+</mo><mi>O</mi><mo stretchy="false">(</mo><msup><mi>z</mi><mn>6</mn></msup><mo stretchy="false">)</mo><mo>.</mo></mrow></math></div><a aria-label="Equation 31.6" class="eq-number" href="#eq-219">(31.6)</a></div>
+<p>The deck action is a nonzero two-torsion translation on this elliptic curve and exchanges the two node branches. Consequently <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo movablelimits="true">det</mo><mo stretchy="false">(</mo><mi>λ</mi><mi>I</mi><mo>−</mo><msub><mi>T</mi><mi>s</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mi>λ</mi><mo>−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo stretchy="false">(</mo><mi>λ</mi><mo>+</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></math>. The statement is for compact monodromy; it does not posit an integral splitting or identify the regulator-weighted monodromy at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>=</mo><mn>0</mn></mrow></math>.</p>
+<p>All generic affine components are treated. Their intersections, projective strata and physical-sheet accessibility require additional analysis. A discriminant component alone does not establish a physical pinch; the integration contour and Landau conditions enter that question. <a class="cite" href="#r36">[36]</a></p>
+<nav aria-label="Section 31 navigation" class="section-navigation"><a href="#part-physical">Part III</a><a data-contents-return="part-physical" href="#publication-contents">Contents</a></nav></section><section id="physical-threshold"><h2>32. The full scalar threshold coefficient</h2>
+<p>There is a result for the uncut scalar itself. Write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mo>Disc</mo><mi>s</mi></msub><mi>I</mi><mo>=</mo><mi>I</mi><mo stretchy="false">(</mo><mi>s</mi><mo>+</mo><mi>i</mi><mn>0</mn><mo stretchy="false">)</mo><mo>−</mo><mi>I</mi><mo stretchy="false">(</mo><mi>s</mi><mo>−</mo><mi>i</mi><mn>0</mn><mo stretchy="false">)</mo></mrow></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>β</mi><mo>=</mo><msqrt><mrow><mn>1</mn><mo>−</mo><mn>4</mn><mi>M</mi><mo>/</mo><mi>s</mi></mrow></msqrt><mo>&gt;</mo><mn>0</mn></mrow></math>, at a generic physical angle just above threshold. The graph partitions show that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">{</mo><msub><mi>D</mi><mn>1</mn></msub><mo>,</mo><msub><mi>D</mi><mn>3</mn></msub><mo stretchy="false">}</mo></mrow></math> is the unique two-particle <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi></mrow></math>-channel cut. The other channel partitions require three or four massive particles. Hence this two-particle cut gives the full local discontinuity in a sufficiently small neighborhood of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi><mo>=</mo><mn>4</mn><mi>M</mi></mrow></math>.</p>
+<p>At threshold <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>ℓ</mi><mn>1</mn></msub><mo>=</mo><mi>P</mi><mo>/</mo><mn>2</mn></mrow></math>, the uncut line <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>D</mi><mn>2</mn></msub><mo>=</mo><mo>−</mo><mn>2</mn><mi>M</mi></mrow></math>. The remaining one-loop box has</p>
+<div class="equation" id="eq-220"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="script">F</mi><mrow><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">x</mi></mrow></mrow></msub><mo>=</mo><mi>M</mi><mo stretchy="false">[</mo><mn>1</mn><mo>−</mo><mo stretchy="false">(</mo><msub><mi>b</mi><mn>4</mn></msub><mo>−</mo><msub><mi>b</mi><mn>5</mn></msub><mo stretchy="false">)</mo><mo stretchy="false">(</mo><msub><mi>b</mi><mn>6</mn></msub><mo>−</mo><msub><mi>b</mi><mn>7</mn></msub><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mo>,</mo></mrow></math></div><a aria-label="Equation 32.1" class="eq-number" href="#eq-220">(32.1)</a></div>
+<div class="equation" id="eq-221"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><msub><mi mathvariant="script">F</mi><mrow><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">x</mi></mrow></mrow></msub></mrow><mrow><mi>M</mi></mrow></mfrac><mo>−</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msub><mi>b</mi><mn>4</mn></msub><mo>+</mo><msub><mi>b</mi><mn>5</mn></msub><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo stretchy="false">(</mo><msub><mi>b</mi><mn>4</mn></msub><msub><mi>b</mi><mn>7</mn></msub><mo>+</mo><msub><mi>b</mi><mn>5</mn></msub><msub><mi>b</mi><mn>6</mn></msub><mo stretchy="false">)</mo><mo>≥</mo><mn>0</mn><mo>.</mo></mrow></math></div><a aria-label="Equation 32.2" class="eq-number" href="#eq-221">(32.2)</a></div>
+<p>It is regular and its leading value loses the scattering-angle dependence. Combining its integral with the normalized two-particle phase space gives</p>
+<div class="equation" id="eq-222"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mo>Disc</mo><mi>s</mi></msub><mi>I</mi><mo>=</mo><mo>−</mo><mi>π</mi><mi>i</mi><msup><mi>M</mi><mrow><mo>−</mo><mn>3</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="script">G</mi><mo stretchy="false">(</mo><mi>ϵ</mi><mo stretchy="false">)</mo><mi>B</mi><mo stretchy="false">(</mo><mi>ϵ</mi><mo stretchy="false">)</mo><msup><mi>β</mi><mrow><mn>1</mn><mo>−</mo><mn>2</mn><mi>ϵ</mi></mrow></msup><mo stretchy="false">[</mo><mn>1</mn><mo>+</mo><mi>O</mi><mo stretchy="false">(</mo><msup><mi>β</mi><mn>2</mn></msup><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mo>,</mo></mrow></math></div><a aria-label="Equation 32.3" class="eq-number" href="#eq-222">(32.3)</a></div>
+<div class="equation" id="eq-223"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="script">G</mi><mo stretchy="false">(</mo><mi>ϵ</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mi>e</mi><mrow><mn>2</mn><msub><mi>γ</mi><mi>E</mi></msub><mi>ϵ</mi></mrow></msup><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mrow><msup><mi>μ</mi><mn>2</mn></msup></mrow><mrow><mi>M</mi></mrow></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mn>2</mn><mi>ϵ</mi></mrow></msup><msup><mn>4</mn><mrow><mo>−</mo><mi>ϵ</mi></mrow></msup><mfrac><mrow><mi>Γ</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>ϵ</mi><mo stretchy="false">)</mo><mi>Γ</mi><mo stretchy="false">(</mo><mn>2</mn><mo>+</mo><mi>ϵ</mi><mo stretchy="false">)</mo></mrow><mrow><mi>Γ</mi><mo stretchy="false">(</mo><mn>2</mn><mo>−</mo><mn>2</mn><mi>ϵ</mi><mo stretchy="false">)</mo></mrow></mfrac><mo>,</mo></mrow></math></div><a aria-label="Equation 32.4" class="eq-number" href="#eq-223">(32.4)</a></div>
+<div class="equation" id="eq-224"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>B</mi><mo stretchy="false">(</mo><mi>ϵ</mi><mo stretchy="false">)</mo><mo>=</mo><munder><mo>∑</mo><mrow><mi>k</mi><mo>≥</mo><mn>0</mn></mrow></munder><mfrac><mrow><mo stretchy="false">(</mo><mn>2</mn><mo>+</mo><mi>ϵ</mi><msub><mo stretchy="false">)</mo><mrow><mn>2</mn><mi>k</mi></mrow></msub><mo stretchy="false">(</mo><mn>2</mn><mi>k</mi><mo stretchy="false">)</mo><mo>!</mo></mrow><mrow><mo stretchy="false">(</mo><mn>4</mn><mi>k</mi><mo>+</mo><mn>3</mn><mo stretchy="false">)</mo><mo>!</mo></mrow></mfrac><mo>.</mo></mrow></math></div><a aria-label="Equation 32.5" class="eq-number" href="#eq-224">(32.5)</a></div>
+<p>This convergent series is also <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac><mspace width="0.167em"></mspace><msub><mrow></mrow><mn>4</mn></msub><msub><mi>F</mi><mn>3</mn></msub></mrow></math> at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>/</mo><mn>16</mn></mrow></math>, with upper parameters <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>,</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>,</mo><mn>1</mn><mo>+</mo><mfrac><mi>ϵ</mi><mn>2</mn></mfrac><mo>,</mo><mfrac><mn>3</mn><mn>2</mn></mfrac><mo>+</mo><mfrac><mi>ϵ</mi><mn>2</mn></mfrac></mrow></math> and lower parameters <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>5</mn><mn>4</mn></mfrac><mo>,</mo><mfrac><mn>3</mn><mn>2</mn></mfrac><mo>,</mo><mfrac><mn>7</mn><mn>4</mn></mfrac></mrow></math>. Its four-dimensional value is elementary:</p>
+<div class="theorem" data-statement-kind="formula" data-statement-title="Normalized physical discontinuity" id="formula-normalized-discontinuity"><p class="label">Formula · Normalized physical discontinuity</p>
+<div class="equation" id="eq-225"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>B</mi><mn>0</mn></msub><mo>=</mo><mi>B</mi><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo><mo>=</mo><msqrt><mn>5</mn></msqrt><mi>log</mi><mfrac><mrow><mn>1</mn><mo>+</mo><msqrt><mn>5</mn></msqrt></mrow><mrow><mn>2</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn><msqrt><mn>3</mn></msqrt></mrow></mfrac><mo>,</mo></mrow></math></div><a aria-label="Equation 32.6" class="eq-number" href="#eq-225">(32.6)</a></div>
+<div class="equation" id="eq-226"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><menclose notation="box"><mrow><msub><mo>Disc</mo><mi>s</mi></msub><mi>I</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mi>π</mi><mi>i</mi><mi>β</mi></mrow><mrow><msup><mi>m</mi><mn>6</mn></msup></mrow></mfrac><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><msqrt><mn>5</mn></msqrt><mi>log</mi><mfrac><mrow><mn>1</mn><mo>+</mo><msqrt><mn>5</mn></msqrt></mrow><mrow><mn>2</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn><msqrt><mn>3</mn></msqrt></mrow></mfrac><mo fence="true" form="postfix" stretchy="true">]</mo></mrow><mo>+</mo><mi>O</mi><mo stretchy="false">(</mo><msup><mi>β</mi><mn>3</mn></msup><mo stretchy="false">)</mo><mo>.</mo></mrow></menclose></mrow></math></div><a aria-label="Equation 32.7" class="eq-number" href="#eq-226">(32.7)</a></div>
+<p>The coefficient is independent of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>t</mi></mrow></math> at leading order. It is a statement about the original seven-propagator scalar in §26, with its measure and causal prescription fixed.</p></div>
+<p>One short derivation reduces <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>B</mi><mn>0</mn></msub></mrow></math> to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mo>atanh</mo><mo stretchy="false">(</mo><mi>r</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>r</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>r</mi></mrow></math>, whose two quadratic logarithms integrate to the expression above. Numerically,</p>
+<div class="equation" id="eq-227"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>B</mi><mn>0</mn></msub><mo>=</mo><mn>0.1691226702929011719265439535554356974193935823</mn><mi>…</mi><mo>.</mo></mrow></math></div><a aria-label="Equation 32.8" class="eq-number" href="#eq-227">(32.8)</a></div>
+<p>The first regulator coefficient is also explicit:</p>
+<div class="equation" id="eq-228"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>B</mi><mn>1</mn></msub><mo>=</mo><msup><mi>B</mi><mi>′</mi></msup><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo><mo>=</mo><munder><mo>∑</mo><mrow><mi>k</mi><mo>≥</mo><mn>0</mn></mrow></munder><mfrac><mrow><mo stretchy="false">(</mo><mn>2</mn><mi>k</mi><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>!</mo><mo stretchy="false">(</mo><mn>2</mn><mi>k</mi><mo stretchy="false">)</mo><mo>!</mo></mrow><mrow><mo stretchy="false">(</mo><mn>4</mn><mi>k</mi><mo>+</mo><mn>3</mn><mo stretchy="false">)</mo><mo>!</mo></mrow></mfrac><mo stretchy="false">(</mo><msub><mi>H</mi><mrow><mn>2</mn><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo>,</mo></mrow></math></div><a aria-label="Equation 32.9" class="eq-number" href="#eq-228">(32.9)</a></div>
+<div class="equation" id="eq-229"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>B</mi><mn>1</mn></msub><mo>=</mo><mn>0.0020813716944072580036558537626110939448702732</mn><mi>…</mi><mo>.</mo></mrow></math></div><a aria-label="Equation 32.10" class="eq-number" href="#eq-229">(32.10)</a></div>
+<p>At leading order in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>β</mi></mrow></math>, the coefficient of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>ϵ</mi></mrow></math> in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mo>Disc</mo><mi>s</mi></msub><mi>I</mi><mo>/</mo><mo stretchy="false">(</mo><mo>−</mo><mi>π</mi><mi>i</mi><msup><mi>M</mi><mrow><mo>−</mo><mn>3</mn></mrow></msup><mi>β</mi><mo stretchy="false">)</mo></mrow></math> is</p>
+<div class="equation" id="eq-230"><div class="equation-body"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>B</mi><mn>1</mn></msub><mo>+</mo><msub><mi>B</mi><mn>0</mn></msub><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mn>3</mn><mo>−</mo><mi>log</mi><mn>4</mn><mo>+</mo><mn>2</mn><mi>log</mi><mfrac><mrow><msup><mi>μ</mi><mn>2</mn></msup></mrow><mrow><mi>M</mi></mrow></mfrac><mo>−</mo><mn>2</mn><mi>log</mi><mi>β</mi><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>.</mo></mrow></math></div><a aria-label="Equation 32.11" class="eq-number" href="#eq-230">(32.11)</a></div>
+<p>The series ratio and harmonic-number bounds give rational enclosures of widths <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8.77</mn><mi>×</mi><msup><mn>10</mn><mrow><mo>−</mo><mn>66</mn></mrow></msup></mrow></math> for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>B</mi><mn>0</mn></msub></mrow></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3.70</mn><mi>×</mi><msup><mn>10</mn><mrow><mo>−</mo><mn>65</mn></mrow></msup></mrow></math> for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>B</mi><mn>1</mn></msub></mrow></math>. These are certified enclosures, unlike the finite-quadrature comparisons elsewhere.</p>
+<figure data-publication-number="10" id="physical-threshold-figure"><svg aria-label="Physical two-particle threshold: the normalized discontinuity approaches the exact constant B0, and the difference divided by beta squared stays finite for three angles. Lines connect archived numerical samples; nearly overlapping curves are not offset." height="352.8pt" role="img" version="1.1" viewbox="0 0 828 352.8" width="828pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<metadata>
+<rdf:rdf xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<cc:work>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
+<dc:description>Physical two-particle threshold: the normalized discontinuity approaches the exact constant B0, and the difference divided by beta squared stays finite for three angles. Lines connect archived numerical samples; nearly overlapping curves are not offset.</dc:description>
+<dc:format>image/svg+xml</dc:format>
+<dc:creator>
+<cc:agent>
+<dc:title>annular-periods/physics/physics_figures.py</dc:title>
+</cc:agent>
+</dc:creator>
+</cc:work>
+</rdf:rdf>
+</metadata>
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g data-original-id="physical-threshold-figure_1" id="annular-svg-8-physical-threshold-figure_1">
+<g data-original-id="physical-threshold-patch_1" id="annular-svg-8-physical-threshold-patch_1">
+<path d="M 0 352.8 
+L 828 352.8 
+L 828 0 
+L 0 0 
+z
+" style="fill: #ffffff"></path>
+</g>
+<g data-original-id="physical-threshold-axes_1" id="annular-svg-8-physical-threshold-axes_1">
+<g data-original-id="physical-threshold-patch_2" id="annular-svg-8-physical-threshold-patch_2">
+<path d="M 76.176 264.6 
+L 388.622154 264.6 
+L 388.622154 70.56 
+L 76.176 70.56 
+z
+" style="fill: #ffffff"></path>
+</g>
+<g data-original-id="physical-threshold-line2d_1" id="annular-svg-8-physical-threshold-line2d_1">
+<path clip-path="url(#annular-svg-8-physical-threshold-peec3fa85d8)" d="M 76.176 93.220021 
+L 388.622154 93.220021 
+" style="fill: none; stroke-dasharray: 4.6,3.45; stroke-dashoffset: 0; stroke: #bd542e; stroke-width: 1.15"></path>
+</g>
+<g data-original-id="physical-threshold-matplotlib.axis_1" id="annular-svg-8-physical-threshold-matplotlib.axis_1">
+<g data-original-id="physical-threshold-xtick_1" id="annular-svg-8-physical-threshold-xtick_1">
+<g data-original-id="physical-threshold-line2d_2" id="annular-svg-8-physical-threshold-line2d_2">
+<defs>
+<path d="M 0 0 
+L 0 3.5 
+" data-original-id="physical-threshold-m0cd0fd8f91" id="annular-svg-8-physical-threshold-m0cd0fd8f91" style="stroke: #526571; stroke-width: 0.8"></path>
+</defs>
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="76.176" xlink:href="#annular-svg-8-physical-threshold-m0cd0fd8f91" y="264.6"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_1" id="annular-svg-8-physical-threshold-text_1">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 76.176 280.698438)" x="76.176" y="280.698438">0.00</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-xtick_2" id="annular-svg-8-physical-threshold-xtick_2">
+<g data-original-id="physical-threshold-line2d_3" id="annular-svg-8-physical-threshold-line2d_3">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="150.567941" xlink:href="#annular-svg-8-physical-threshold-m0cd0fd8f91" y="264.6"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_2" id="annular-svg-8-physical-threshold-text_2">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 150.567941 280.698438)" x="150.567941" y="280.698438">0.04</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-xtick_3" id="annular-svg-8-physical-threshold-xtick_3">
+<g data-original-id="physical-threshold-line2d_4" id="annular-svg-8-physical-threshold-line2d_4">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="224.959883" xlink:href="#annular-svg-8-physical-threshold-m0cd0fd8f91" y="264.6"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_3" id="annular-svg-8-physical-threshold-text_3">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 224.959883 280.698438)" x="224.959883" y="280.698438">0.08</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-xtick_4" id="annular-svg-8-physical-threshold-xtick_4">
+<g data-original-id="physical-threshold-line2d_5" id="annular-svg-8-physical-threshold-line2d_5">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="299.351824" xlink:href="#annular-svg-8-physical-threshold-m0cd0fd8f91" y="264.6"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_4" id="annular-svg-8-physical-threshold-text_4">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 299.351824 280.698438)" x="299.351824" y="280.698438">0.12</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-xtick_5" id="annular-svg-8-physical-threshold-xtick_5">
+<g data-original-id="physical-threshold-line2d_6" id="annular-svg-8-physical-threshold-line2d_6">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="373.743766" xlink:href="#annular-svg-8-physical-threshold-m0cd0fd8f91" y="264.6"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_5" id="annular-svg-8-physical-threshold-text_5">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 373.743766 280.698438)" x="373.743766" y="280.698438">0.16</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_6" id="annular-svg-8-physical-threshold-text_6">
+<!-- $\beta$ -->
+<g style="fill: #253b47" transform="translate(229.199077 299.478125)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="0" y="-0.34375">β</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="physical-threshold-matplotlib.axis_2" id="annular-svg-8-physical-threshold-matplotlib.axis_2">
+<g data-original-id="physical-threshold-ytick_1" id="annular-svg-8-physical-threshold-ytick_1">
+<g data-original-id="physical-threshold-line2d_7" id="annular-svg-8-physical-threshold-line2d_7">
+<path clip-path="url(#annular-svg-8-physical-threshold-peec3fa85d8)" d="M 76.176 243.897107 
+L 388.622154 243.897107 
+" style="fill: none; stroke: #e4e8ea; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-line2d_8" id="annular-svg-8-physical-threshold-line2d_8">
+<defs>
+<path d="M 0 0 
+L -3.5 0 
+" data-original-id="physical-threshold-m8d0c767573" id="annular-svg-8-physical-threshold-m8d0c767573" style="stroke: #526571; stroke-width: 0.8"></path>
+</defs>
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="76.176" xlink:href="#annular-svg-8-physical-threshold-m8d0c767573" y="243.897107"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_7" id="annular-svg-8-physical-threshold-text_7">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526571" transform="rotate(-0 67.676 247.696326)" x="67.676" y="247.696326">0.165</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-ytick_2" id="annular-svg-8-physical-threshold-ytick_2">
+<g data-original-id="physical-threshold-line2d_9" id="annular-svg-8-physical-threshold-line2d_9">
+<path clip-path="url(#annular-svg-8-physical-threshold-peec3fa85d8)" d="M 76.176 189.074477 
+L 388.622154 189.074477 
+" style="fill: none; stroke: #e4e8ea; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-line2d_10" id="annular-svg-8-physical-threshold-line2d_10">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="76.176" xlink:href="#annular-svg-8-physical-threshold-m8d0c767573" y="189.074477"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_8" id="annular-svg-8-physical-threshold-text_8">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526571" transform="rotate(-0 67.676 192.873695)" x="67.676" y="192.873695">0.167</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-ytick_3" id="annular-svg-8-physical-threshold-ytick_3">
+<g data-original-id="physical-threshold-line2d_11" id="annular-svg-8-physical-threshold-line2d_11">
+<path clip-path="url(#annular-svg-8-physical-threshold-peec3fa85d8)" d="M 76.176 134.251846 
+L 388.622154 134.251846 
+" style="fill: none; stroke: #e4e8ea; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-line2d_12" id="annular-svg-8-physical-threshold-line2d_12">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="76.176" xlink:href="#annular-svg-8-physical-threshold-m8d0c767573" y="134.251846"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_9" id="annular-svg-8-physical-threshold-text_9">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526571" transform="rotate(-0 67.676 138.051065)" x="67.676" y="138.051065">0.168</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-ytick_4" id="annular-svg-8-physical-threshold-ytick_4">
+<g data-original-id="physical-threshold-line2d_13" id="annular-svg-8-physical-threshold-line2d_13">
+<path clip-path="url(#annular-svg-8-physical-threshold-peec3fa85d8)" d="M 76.176 79.429216 
+L 388.622154 79.429216 
+" style="fill: none; stroke: #e4e8ea; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-line2d_14" id="annular-svg-8-physical-threshold-line2d_14">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="76.176" xlink:href="#annular-svg-8-physical-threshold-m8d0c767573" y="79.429216"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_10" id="annular-svg-8-physical-threshold-text_10">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526571" transform="rotate(-0 67.676 83.228435)" x="67.676" y="83.228435">0.170</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_11" id="annular-svg-8-physical-threshold-text_11">
+<!-- $R=\mathrm{Disc}_s I/(-i\pi\beta)$ -->
+<g style="fill: #253b47" transform="translate(27.947875 208.68) rotate(-90)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="0" y="-0.34375">R</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="44.42627" y="-0.34375">I</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="63.024902" y="-0.34375">i</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="65.803223" y="-0.34375">π</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="71.82373" y="-0.34375">β</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="8.896484" y="-0.34375">=</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="19.223633" y="-0.34375">D</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="26.923828" y="-0.34375">i</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="29.702148" y="-0.34375">s</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="34.912109" y="-0.34375">c</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="47.375488" y="-0.34375">/</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="50.744629" y="-0.34375">(</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="54.645996" y="-0.34375">−</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="78.205566" y="-0.34375">)</tspan>
+<tspan style="font-style: oblique; font-size: 7px; font-family: 'DejaVu Sans'; fill: #253b47" x="40.505859" y="1.296875">s</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="physical-threshold-patch_3" id="annular-svg-8-physical-threshold-patch_3">
+<path d="M 76.176 264.6 
+L 76.176 70.56 
+" style="fill: none; stroke: #bcc5c9; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-patch_4" id="annular-svg-8-physical-threshold-patch_4">
+<path d="M 76.176 264.6 
+L 388.622154 264.6 
+" style="fill: none; stroke: #bcc5c9; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-line2d_15" id="annular-svg-8-physical-threshold-line2d_15">
+<path clip-path="url(#annular-svg-8-physical-threshold-peec3fa85d8)" d="M 94.773985 93.851729 
+L 113.371971 95.746946 
+L 150.567941 103.329215 
+L 224.959883 133.680661 
+L 373.743766 255.444623 
+" style="fill: none; stroke: #006b72; stroke-width: 1.65; stroke-linecap: square"></path>
+<defs>
+<path d="M 0 4.25 
+C 1.127113 4.25 2.208214 3.802193 3.005204 3.005204 
+C 3.802193 2.208214 4.25 1.127113 4.25 0 
+C 4.25 -1.127113 3.802193 -2.208214 3.005204 -3.005204 
+C 2.208214 -3.802193 1.127113 -4.25 0 -4.25 
+C -1.127113 -4.25 -2.208214 -3.802193 -3.005204 -3.005204 
+C -3.802193 -2.208214 -4.25 -1.127113 -4.25 0 
+C -4.25 1.127113 -3.802193 2.208214 -3.005204 3.005204 
+C -2.208214 3.802193 -1.127113 4.25 0 4.25 
+z
+" data-original-id="physical-threshold-m732d646d9b" id="annular-svg-8-physical-threshold-m732d646d9b" style="stroke: #006b72; stroke-width: 1.2"></path>
+</defs>
+<g clip-path="url(#annular-svg-8-physical-threshold-peec3fa85d8)">
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.2" x="94.773985" xlink:href="#annular-svg-8-physical-threshold-m732d646d9b" y="93.851729"></use>
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.2" x="113.371971" xlink:href="#annular-svg-8-physical-threshold-m732d646d9b" y="95.746946"></use>
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.2" x="150.567941" xlink:href="#annular-svg-8-physical-threshold-m732d646d9b" y="103.329215"></use>
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.2" x="224.959883" xlink:href="#annular-svg-8-physical-threshold-m732d646d9b" y="133.680661"></use>
+<use style="fill: #ffffff; stroke: #006b72; stroke-width: 1.2" x="373.743766" xlink:href="#annular-svg-8-physical-threshold-m732d646d9b" y="255.444623"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_12" id="annular-svg-8-physical-threshold-text_12">
+<!-- $B_0=0.1691226703\ldots$ -->
+<g style="fill: #bd542e" transform="translate(279.43796 85.39657)">
+<text>
+<tspan style="font-style: oblique; font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="0" y="-0.578125">B</tspan>
+<tspan style="font-size: 6.65px; font-family: 'DejaVu Sans'; fill: #bd542e" x="6.517334" y="1.0625">0</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="12.872534" y="-0.578125">=</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="22.683325" y="-0.578125">0</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="28.727515" y="-0.578125">.</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="31.74729" y="-0.578125">1</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="37.791479" y="-0.578125">6</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="43.835669" y="-0.578125">9</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="49.879858" y="-0.578125">1</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="55.924048" y="-0.578125">2</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="61.968237" y="-0.578125">2</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="68.012427" y="-0.578125">6</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="74.056616" y="-0.578125">7</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="80.100806" y="-0.578125">0</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="86.144995" y="-0.578125">3</tspan>
+<tspan style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #bd542e" x="92.189185" y="-0.578125">…</tspan>
+</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_13" id="annular-svg-8-physical-threshold-text_13">
+<text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b47" transform="rotate(-0 76.176 55.56)" x="76.176" y="55.56">A  Absolute discontinuity coefficient</text>
+</g>
+<g data-original-id="physical-threshold-line2d_16" id="annular-svg-8-physical-threshold-line2d_16">
+<path clip-path="url(#annular-svg-8-physical-threshold-peec3fa85d8)" d="M 94.773985 93.851729 
+L 113.371971 95.746949 
+L 150.567941 103.329258 
+L 224.959883 133.681361 
+L 373.743766 255.455929 
+" style="fill: none; stroke-dasharray: 6.6,3.3; stroke-dashoffset: 0; stroke: #bd542e; stroke-width: 1.65"></path>
+<defs>
+<path d="M -3.15 3.15 
+L 3.15 3.15 
+L 3.15 -3.15 
+L -3.15 -3.15 
+z
+" data-original-id="physical-threshold-mea9f5c853c" id="annular-svg-8-physical-threshold-mea9f5c853c" style="stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</defs>
+<g clip-path="url(#annular-svg-8-physical-threshold-peec3fa85d8)">
+<use style="fill: #ffffff; stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter" x="94.773985" xlink:href="#annular-svg-8-physical-threshold-mea9f5c853c" y="93.851729"></use>
+<use style="fill: #ffffff; stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter" x="113.371971" xlink:href="#annular-svg-8-physical-threshold-mea9f5c853c" y="95.746949"></use>
+<use style="fill: #ffffff; stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter" x="150.567941" xlink:href="#annular-svg-8-physical-threshold-mea9f5c853c" y="103.329258"></use>
+<use style="fill: #ffffff; stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter" x="224.959883" xlink:href="#annular-svg-8-physical-threshold-mea9f5c853c" y="133.681361"></use>
+<use style="fill: #ffffff; stroke: #bd542e; stroke-width: 1.2; stroke-linejoin: miter" x="373.743766" xlink:href="#annular-svg-8-physical-threshold-mea9f5c853c" y="255.455929"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-line2d_17" id="annular-svg-8-physical-threshold-line2d_17">
+<path clip-path="url(#annular-svg-8-physical-threshold-peec3fa85d8)" d="M 94.773985 93.851729 
+L 113.371971 95.746951 
+L 150.567941 103.329285 
+L 224.959883 133.681784 
+L 373.743766 255.462895 
+" style="fill: none; stroke-dasharray: 1.65,3.3; stroke-dashoffset: 0; stroke: #253b47; stroke-width: 1.65"></path>
+<defs>
+<path d="M 0 -2.25 
+L -2.25 2.25 
+L 2.25 2.25 
+z
+" data-original-id="physical-threshold-m9a63b46a91" id="annular-svg-8-physical-threshold-m9a63b46a91" style="stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</defs>
+<g clip-path="url(#annular-svg-8-physical-threshold-peec3fa85d8)">
+<use style="fill: #ffffff; stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter" x="94.773985" xlink:href="#annular-svg-8-physical-threshold-m9a63b46a91" y="93.851729"></use>
+<use style="fill: #ffffff; stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter" x="113.371971" xlink:href="#annular-svg-8-physical-threshold-m9a63b46a91" y="95.746951"></use>
+<use style="fill: #ffffff; stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter" x="150.567941" xlink:href="#annular-svg-8-physical-threshold-m9a63b46a91" y="103.329285"></use>
+<use style="fill: #ffffff; stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter" x="224.959883" xlink:href="#annular-svg-8-physical-threshold-m9a63b46a91" y="133.681784"></use>
+<use style="fill: #ffffff; stroke: #253b47; stroke-width: 1.2; stroke-linejoin: miter" x="373.743766" xlink:href="#annular-svg-8-physical-threshold-m9a63b46a91" y="255.462895"></use>
+</g>
+</g>
+</g>
+<g data-original-id="physical-threshold-axes_2" id="annular-svg-8-physical-threshold-axes_2">
+<g data-original-id="physical-threshold-patch_5" id="annular-svg-8-physical-threshold-patch_5">
+<path d="M 494.853846 264.6 
+L 807.3 264.6 
+L 807.3 70.56 
+L 494.853846 70.56 
+z
+" style="fill: #ffffff"></path>
+</g>
+<g data-original-id="physical-threshold-matplotlib.axis_3" id="annular-svg-8-physical-threshold-matplotlib.axis_3">
+<g data-original-id="physical-threshold-xtick_6" id="annular-svg-8-physical-threshold-xtick_6">
+<g data-original-id="physical-threshold-line2d_18" id="annular-svg-8-physical-threshold-line2d_18">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="494.853846" xlink:href="#annular-svg-8-physical-threshold-m0cd0fd8f91" y="264.6"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_14" id="annular-svg-8-physical-threshold-text_14">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 494.853846 280.698438)" x="494.853846" y="280.698438">0.000</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-xtick_7" id="annular-svg-8-physical-threshold-xtick_7">
+<g data-original-id="physical-threshold-line2d_19" id="annular-svg-8-physical-threshold-line2d_19">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="552.714245" xlink:href="#annular-svg-8-physical-threshold-m0cd0fd8f91" y="264.6"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_15" id="annular-svg-8-physical-threshold-text_15">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 552.714245 280.698438)" x="552.714245" y="280.698438">0.005</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-xtick_8" id="annular-svg-8-physical-threshold-xtick_8">
+<g data-original-id="physical-threshold-line2d_20" id="annular-svg-8-physical-threshold-line2d_20">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="610.574644" xlink:href="#annular-svg-8-physical-threshold-m0cd0fd8f91" y="264.6"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_16" id="annular-svg-8-physical-threshold-text_16">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 610.574644 280.698438)" x="610.574644" y="280.698438">0.010</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-xtick_9" id="annular-svg-8-physical-threshold-xtick_9">
+<g data-original-id="physical-threshold-line2d_21" id="annular-svg-8-physical-threshold-line2d_21">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="668.435043" xlink:href="#annular-svg-8-physical-threshold-m0cd0fd8f91" y="264.6"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_17" id="annular-svg-8-physical-threshold-text_17">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 668.435043 280.698438)" x="668.435043" y="280.698438">0.015</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-xtick_10" id="annular-svg-8-physical-threshold-xtick_10">
+<g data-original-id="physical-threshold-line2d_22" id="annular-svg-8-physical-threshold-line2d_22">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="726.295442" xlink:href="#annular-svg-8-physical-threshold-m0cd0fd8f91" y="264.6"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_18" id="annular-svg-8-physical-threshold-text_18">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 726.295442 280.698438)" x="726.295442" y="280.698438">0.020</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-xtick_11" id="annular-svg-8-physical-threshold-xtick_11">
+<g data-original-id="physical-threshold-line2d_23" id="annular-svg-8-physical-threshold-line2d_23">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="784.15584" xlink:href="#annular-svg-8-physical-threshold-m0cd0fd8f91" y="264.6"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_19" id="annular-svg-8-physical-threshold-text_19">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526571" transform="rotate(-0 784.15584 280.698438)" x="784.15584" y="280.698438">0.025</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_20" id="annular-svg-8-physical-threshold-text_20">
+<!-- $\beta^2$ -->
+<g style="fill: #253b47" transform="translate(645.126923 300.878125)">
+<text>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="0" y="-0.976562">β</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #253b47" x="7.134701" y="-4.804688">2</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="physical-threshold-matplotlib.axis_4" id="annular-svg-8-physical-threshold-matplotlib.axis_4">
+<g data-original-id="physical-threshold-ytick_5" id="annular-svg-8-physical-threshold-ytick_5">
+<g data-original-id="physical-threshold-line2d_24" id="annular-svg-8-physical-threshold-line2d_24">
+<path clip-path="url(#annular-svg-8-physical-threshold-p0ea2288246)" d="M 494.853846 239.080614 
+L 807.3 239.080614 
+" style="fill: none; stroke: #e4e8ea; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-line2d_25" id="annular-svg-8-physical-threshold-line2d_25">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="494.853846" xlink:href="#annular-svg-8-physical-threshold-m8d0c767573" y="239.080614"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_21" id="annular-svg-8-physical-threshold-text_21">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526571" transform="rotate(-0 486.353846 242.879833)" x="486.353846" y="242.879833">-0.1734</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-ytick_6" id="annular-svg-8-physical-threshold-ytick_6">
+<g data-original-id="physical-threshold-line2d_26" id="annular-svg-8-physical-threshold-line2d_26">
+<path clip-path="url(#annular-svg-8-physical-threshold-p0ea2288246)" d="M 494.853846 191.97762 
+L 807.3 191.97762 
+" style="fill: none; stroke: #e4e8ea; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-line2d_27" id="annular-svg-8-physical-threshold-line2d_27">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="494.853846" xlink:href="#annular-svg-8-physical-threshold-m8d0c767573" y="191.97762"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_22" id="annular-svg-8-physical-threshold-text_22">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526571" transform="rotate(-0 486.353846 195.776839)" x="486.353846" y="195.776839">-0.1732</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-ytick_7" id="annular-svg-8-physical-threshold-ytick_7">
+<g data-original-id="physical-threshold-line2d_28" id="annular-svg-8-physical-threshold-line2d_28">
+<path clip-path="url(#annular-svg-8-physical-threshold-p0ea2288246)" d="M 494.853846 144.874626 
+L 807.3 144.874626 
+" style="fill: none; stroke: #e4e8ea; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-line2d_29" id="annular-svg-8-physical-threshold-line2d_29">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="494.853846" xlink:href="#annular-svg-8-physical-threshold-m8d0c767573" y="144.874626"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_23" id="annular-svg-8-physical-threshold-text_23">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526571" transform="rotate(-0 486.353846 148.673844)" x="486.353846" y="148.673844">-0.1731</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-ytick_8" id="annular-svg-8-physical-threshold-ytick_8">
+<g data-original-id="physical-threshold-line2d_30" id="annular-svg-8-physical-threshold-line2d_30">
+<path clip-path="url(#annular-svg-8-physical-threshold-p0ea2288246)" d="M 494.853846 97.771632 
+L 807.3 97.771632 
+" style="fill: none; stroke: #e4e8ea; stroke-width: 0.75; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-line2d_31" id="annular-svg-8-physical-threshold-line2d_31">
+<g>
+<use style="fill: #526571; stroke: #526571; stroke-width: 0.8" x="494.853846" xlink:href="#annular-svg-8-physical-threshold-m8d0c767573" y="97.771632"></use>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_24" id="annular-svg-8-physical-threshold-text_24">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526571" transform="rotate(-0 486.353846 101.57085)" x="486.353846" y="101.57085">-0.1729</text>
+</g>
+</g>
+<g data-original-id="physical-threshold-text_25" id="annular-svg-8-physical-threshold-text_25">
+<!-- $(R-B_0)/\beta^2$ -->
+<g style="fill: #253b47" transform="translate(436.655409 194.53) rotate(-90)">
+<text>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="0" y="-0.976562">(</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="12.797852" y="-0.976562">−</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="34.712402" y="-0.976562">)</tspan>
+<tspan style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="38.61377" y="-0.976562">/</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="3.901367" y="-0.976562">R</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="23.125" y="-0.976562">B</tspan>
+<tspan style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #253b47" x="41.98291" y="-0.976562">β</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #253b47" x="29.985352" y="0.664062">0</tspan>
+<tspan style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #253b47" x="49.117611" y="-4.804688">2</tspan>
+</text>
+</g>
+</g>
+</g>
+<g data-original-id="physical-threshold-patch_6" id="annular-svg-8-physical-threshold-patch_6">
+<path d="M 494.853846 264.6 
+L 494.853846 70.56 
+" style="fill: none; stroke: #bcc5c9; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-patch_7" id="annular-svg-8-physical-threshold-patch_7">
+<path d="M 494.853846 264.6 
+L 807.3 264.6 
+" style="fill: none; stroke: #bcc5c9; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g data-original-id="physical-threshold-line2d_32" id="annular-svg-8-physical-threshold-line2d_32">
