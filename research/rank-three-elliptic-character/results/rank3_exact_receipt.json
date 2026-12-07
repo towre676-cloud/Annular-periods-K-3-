@@ -1,0 +1,224 @@
+{
+  "candidate_full4_bilinear": {
+    "invariant_alternating_dimension": 0,
+    "invariant_symmetric_dimension": 1,
+    "unique_symmetric_rank": 1
+  },
+  "candidate_rank3": {
+    "generators": {
+      "-12": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "3",
+          "2"
+        ],
+        [
+          "-4",
+          "-2",
+          "-1"
+        ]
+      ],
+      "-16": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "8",
+          "5",
+          "2"
+        ],
+        [
+          "-16",
+          "-8",
+          "-3"
+        ]
+      ],
+      "-4": [
+        [
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "4",
+          "0",
+          "1"
+        ]
+      ],
+      "0": [
+        [
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "3",
+          "2"
+        ],
+        [
+          "0",
+          "-2",
+          "-1"
+        ]
+      ],
+      "4": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-4",
+          "1",
+          "2"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "infty": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "-8",
+          "-4",
+          "1"
+        ]
+      ]
+    },
+    "half_class_local_shears": {
+      "-12": [
+        "1",
+        "0"
+      ],
+      "-16": [
+        "1",
+        "0"
+      ],
+      "-4": [
+        "0",
+        "1"
+      ],
+      "0": [
+        "0",
+        "0"
+      ],
+      "4": [
+        "0",
+        "-1"
+      ],
+      "infty": [
+        "1",
+        "0"
+      ]
+    },
+    "meridian_order": [
+      "4",
+      "0",
+      "-4",
+      "-12",
+      "-16",
+      "infty"
+    ],
+    "mod2_action": "trivial for proposed rank3 model and its primitive half",
+    "parabolic_class_exact_divisibility": 2,
+    "primitive_half_mod4_image_order": 16
+  },
+  "physical_rank4_horizontal_quadratic_form": "s/(s-4)*diag(1,0,0,0); exact horizontal identity passed",
+  "physical_seven_periods": "rank3 restriction depends on exactly b,c,e,g; other 3 are a,d,f",
+  "rank3_nonsplitting": {
+    "contradiction": "1/2",
+    "finite_algebraic_pullback_nonsplitting": "by normalized field trace",
+    "forced_pole_at_zero": [
+      "-2/3",
+      "1/3"
+    ],
+    "forced_values_v2": {
+      "-16": "-9/8",
+      "-4": "-3/8",
+      "4": "0"
+    },
+    "predicted_v2_at_minus16": "-5/8",
+    "rank3_hypergeometric_forcing": "exact 2-vector with prefactor 32*s/(pi*sqrt(s+12)*(s+4)^(3/2)); see proof note",
+    "required_v2_at_minus16": "-9/8",
+    "residue_exponents": {
+      "-12": [
+        [
+          "-1/2",
+          "-1"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ]
+      ],
+      "-16": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "-4": [
+        [
+          "3/2",
+          "0"
+        ],
+        [
+          "0",
+          "3/2"
+        ]
+      ],
+      "0": [
+        [
+          "-2",
+          "-1"
+        ],
+        [
+          "1/4",
+          "-1"
+        ]
+      ],
+      "4": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    },
+    "unique_linear_candidate": "(5*s**2 - 36*s + 64)/(192*s)"
+  },
+  "rank3_parabolic_H1_dimension": 4,
+  "source_identity": "rank11 connection source -> exact elliptic, Kummer, forcing blocks checked",
+  "status": "exact rational-symbolic; no physical transport integrality claimed"
+}

@@ -1,0 +1,350 @@
+{
+  "M_infinity_square_zero_part": true,
+  "candidate_raw_integer_gcd": 1,
+  "cohomology": {
+    "finite_local_coboundary_rank_sum": 13,
+    "global_gauge_rank": 4,
+    "infinity_local_constraints_rank": 2,
+    "nontrivial_class": "since X0=0 and D0 invertible but X4 !=0",
+    "parabolic_H1_rank": 7,
+    "parabolic_Z1_rank": 11
+  },
+  "generator_order": [
+    "4",
+    "0",
+    "-4",
+    "-12",
+    "-16"
+  ],
+  "generators": {
+    "-12": {
+      "M4": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          3,
+          2
+        ],
+        [
+          -1,
+          -4,
+          -2,
+          -1
+        ]
+      ],
+      "elliptic": [
+        [
+          3,
+          2
+        ],
+        [
+          -2,
+          -1
+        ]
+      ],
+      "kummer": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "local_coboundary_rank": 2,
+      "mixed": [
+        [
+          1,
+          4
+        ],
+        [
+          -1,
+          -4
+        ]
+      ]
+    },
+    "-16": {
+      "M4": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          8,
+          5,
+          2
+        ],
+        [
+          -6,
+          -16,
+          -8,
+          -3
+        ]
+      ],
+      "elliptic": [
+        [
+          5,
+          2
+        ],
+        [
+          -8,
+          -3
+        ]
+      ],
+      "kummer": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "local_coboundary_rank": 2,
+      "mixed": [
+        [
+          3,
+          8
+        ],
+        [
+          -6,
+          -16
+        ]
+      ]
+    },
+    "-4": {
+      "M4": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          4,
+          0,
+          1
+        ]
+      ],
+      "elliptic": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "kummer": [
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "local_coboundary_rank": 2,
+      "mixed": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    "0": {
+      "M4": [
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          -2,
+          -1
+        ]
+      ],
+      "elliptic": [
+        [
+          3,
+          2
+        ],
+        [
+          -2,
+          -1
+        ]
+      ],
+      "kummer": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "local_coboundary_rank": 4,
+      "mixed": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "4": {
+      "M4": [
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          1,
+          2
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "elliptic": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "kummer": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "local_coboundary_rank": 3,
+      "mixed": [
+        [
+          0,
+          -4
+        ],
+        [
+          -1,
+          0
+        ]
+      ]
+    }
+  },
+  "infinity": {
+    "M4": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        -4,
+        -8,
+        -4,
+        1
+      ]
+    ],
+    "local_coboundary_rank": 2,
+    "local_split": true
+  },
+  "mod_two_image_order": 8,
+  "mod_two_image_structure": "(C2)^3",
+  "scope": "EXACT ABSTRACT PARABOLIC INTEGRAL MODEL. Agreement with the physical rational connection is only numerical, not proved.",
+  "status": "PASS"
+}
