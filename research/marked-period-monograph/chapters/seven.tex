@@ -1,0 +1,96 @@
+\section{Two sunrise planes in the seven-state quotient}
+\label{sec:seven}
+Throughout, $Y'=B_{11}(s)Y$ denotes the archived equation in its polynomial gauge. Its entries are rational functions. The qualifier describes its gauge of origin. Index the rows from zero. The seven coordinates in positions
+\[
+ I=(0,2,3,4,6,7,8)
+\]
+are closed under differentiation and define the quotient. Setting them to zero gives the marked four-dimensional submodule in positions $(1,5,9,10)$. Write $B=B_{11}[I,I]$. The difference between a quotient and an invariant subsystem matters when a solution or a contour is specified.
+
+\begin{theorem}[Rational sunrise filtration]
+There is an invertible rational change of rows over $\mathbb Q(s)$ for which the diagonal blocks of $B$, in source-to-target order, are
+\[
+ A_+=\begin{pmatrix}0&1/P_+\\3-s&0\end{pmatrix},\quad
+ A_-=\begin{pmatrix}0&1/P_-\\-3-s&0\end{pmatrix},\quad
+ -\frac1{2s} I_2,\quad 0,
+ \qquad P_\pm=s(s\mp1)(s\mp9).
+\]
+The three terminal lines do not feed one another. The change of rows has determinant
+$-2000s^5/[(s-9)^2(s-1)^2(s+1)(s+9)]$.
+\end{theorem}
+\begin{proof}
+Use the coordinate covectors $r_0,\ldots,r_6$ on the quotient and put $d=(s-9)(s-1)$. The auxiliary row is
+\begin{align*}
+1120800v={}&(270s^3+247s^2+178s-159)r_1+(130s^2-197s-197)r_2\\
+ &-(2s-3)(5s+3)r_3-50s^2(s+1)(2s+3)r_4\\
+ &-50(s+1)(2s+3)r_5+200s(s+1)r_6 .
+\end{align*}
+Take the first two rows of $G$ to be
+\begin{align*}
+u_1&=2[-(229s^3-644s^2+2353s+606)r_0+(229s^2-563s+1746)v]/d^2,\\
+u_2&=s[(229s^2+396s+647)r_0-(229s+477)v]/d .
+\end{align*}
+For $z=r_2+3(s+1)r_1/2$ and $w=r_3-3(5s+1)r_1/2$ the third and fourth rows are
+\[
+ -(13s-3)z/[(s+1)(s+9)]+w/(s+1),\qquad 13sz-sw.
+\]
+The final three are
+\[
+ sr_4,\qquad r_5-\frac{3s+1}{s+1}r_1+s^2r_4,\qquad \frac{s}{2(s+1)}r_1 .
+\]
+Compute $D=(G'+GB)G^{-1}$. Its first two rows obey $u_1'+u_1B=u_2/P_+$ and $u_2'+u_2B=(3-s)u_1$. The third and fourth rows give the asserted reflected block modulo the first two rows. The lower-right $3\times3$ matrix is diagonal. These equalities and the determinant follow by clearing denominators in the displayed frame. The accompanying verifier multiplies the result back by $G$ and checks all 49 entries.
+\end{proof}
+
+Writing the first sunrise coordinate as $y$ gives
+\[
+ (P_+y')'+(s-3)y=0 .
+\]
+This identifies the plane with the equal-mass sunrise Picard--Fuchs system of Bloch and Vanhove \cite{bloch}. On replacing their variable by $-s$ one obtains the second plane, including the sign in the second row. This calculation identifies the two factors from the seven-state matrix without fitting periods or using a numerical connection matrix.
+
+\begin{proposition}[Independent elliptic factors]
+The full semisimplification of the eleven-state module is
+\[
+ P\oplus M\oplus E\oplus\eta^{\oplus2}\oplus 1\oplus c_1\oplus c_5 .
+\]
+Here $P,M$ stand for the two sunrise planes, $E$ for the marked elliptic plane and $\eta=s^{-1/2}$, $c_1=\sqrt{(s-4)/s}$, $c_5=\sqrt{s/(s+4)^3}$. Its differential Galois group over $\mathbb C(s)$ is $\mathrm{SL}_2^3\times(\mathbb Z/2)^3$.
+\end{proposition}
+\begin{proof}
+For the positive sunrise equation the finite exponents at $0,1,9$ are $0,0$ and the exponents at infinity are $1,1$, by substitution. The determinant is one in the displayed first-order gauge. At each finite puncture the local monodromy is a nontrivial unipotent: two independent holomorphic solutions would have a holomorphic Wronskian, whereas the scalar Wronskian is a nonzero constant divided by $P_+$. An invariant line would be pointwise fixed by the finite local monodromies and hence by their product at infinity. Its solution would be holomorphic on the finite line and tend to zero at infinity, which is impossible. Thus the unipotents have distinct fixed lines, and their one-parameter closures generate $\mathrm{SL}_2$. Reflection gives the same conclusion for $M$. The two distinct parabolics of the marked plane give its $\mathrm{SL}_2$ as well. At $1,-1,-12$, respectively, just one of the elliptic planes has a nontrivial unipotent. The projection of the normal closure of each such loop has support on that one plane and fills its $\mathrm{SL}_2$. Passing to a finite-index subgroup retains powers of the same unipotents. This proves the product assertion for the three planes also over the cover killing the signs. Finally, successive valuations at $4,-4,0$ prove independence of the three square classes. Surjectivity of the connected product on the elliptic factors leaves all eight signs independent in the diagonal image.
+\end{proof}
+
+\section{Exhaustive extension tests over the function field}
+\label{sec:exhaustive}
+For diagonal systems $A,B$ write $\mathcal D H=H'+HA-BH$. A lower coupling $C$ is a coboundary precisely when $\mathcal D H=C$. For repeated factors it is essential to test whether \emph{any} constant combination of their extension classes is a coboundary. Testing the individual nonzero rows can fail to detect dependence.
+
+\begin{lemma}[Pole bounds for a whole family of forcings]
+In a Fuchsian gauge write the row-major vectorized equation as $h'=Jh+\sum t_i c_i$, with constant $t_i$. At each finite singular point $a$ of $J$ or the forcing columns a pole of $h$ has order at most
+\[
+ b_a=\max\{0,\ \max_i(\operatorname{pole}_a c_i-1),\
+                 -\lambda:\lambda\in\operatorname{Spec}\operatorname{Res}_a J\cap\mathbb Z\}.
+\]
+At infinity the allowed growth degree is at most the maximum of zero, the degrees of the forcings plus one, and the integral eigenvalues of $\lim_{s\to\infty}sJ$. Here a vector pole order or degree means the maximum over entries.
+\end{lemma}
+\begin{proof}
+If a pole of order $k>0$ beats the forcing bound, its leading vector $v$ obeys $-kv=(\operatorname{Res}_a J)v$. At an ordinary point the same relation forbids a pole. For growth $s^qv$ the corresponding relation at infinity is $qv=(\lim sJ)v$. Hence $h$ is a polynomial vector divided by $\prod_a(s-a)^{b_a}$ with the stated finite degree bound. Substituting all its coefficients leaves linear algebra over the constants. Descent along a finite extension follows by applying the normalized field trace to $H$. In particular finite base changes preserve a proved nonsplitting.
+\end{proof}
+
+To put just the diagonal systems into Fuchsian gauge multiply the second and fourth rows of $G$ by $[(s-1)(s-9)]^{-1}$ and $[(s+1)(s+9)]^{-1}$. In this gauge the sole removable adjacent forcing into the constant line from $M$ has primitive row $H=(0,(s+9)/60)$. Subtracting $H$ times the negative-sunrise coordinates then corrects the residual forcing from $P$. With the unknown forcing coefficients included, exact coefficient comparison gives
+\begin{center}
+\begin{tabular}{lrrrl}
+\toprule
+Forcing & rows & columns & rank & rational consequence\\
+\midrule
+$P\to M$ &84&25&25&nonsplit\\
+$M\to\eta^{\oplus2}$ &18&8&8&two independent classes\\
+$M\to1$ &10&5&4&one normalized primitive\\
+$P\to1$ after the subtraction &28&11&11&nonsplit\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the first row the allowed poles are simple at $0,-1,-9$ and the growth bound is two. For the second they are a possible simple pole at zero and growth at most one. The remaining two allow, respectively, a polynomial of degree one and a possible simple pole at $-1$ with growth at most three. These bounds make the ranks proof certificates for nonexistence over $\mathbb C(s)$. The verifier constructs each integer matrix from the original input and computes its full nullspace.
+
+\begin{corollary}
+The connected group of the seven-state quotient has dimension $20$. Its unipotent radical has dimension $14$, center of dimension six, and commutator subgroup of dimension four.
+\end{corollary}
+\begin{proof}
+The semisimple action has two independent $\mathrm{SL}_2$ factors. After the subtraction the adjacent arrows are $P\to M$, $M\to\eta^{\oplus2}$ and $P\to1$, of dimensions four, four and two. A missing component of the image of the radical in an adjacent block would give a split extension, by complete reducibility of the reductive quotient. For the repeated factor a missing multiplicity direction would give a splitting for a nonzero constant combination. The joint row test excludes it. The three types of adjacent representations are pairwise distinct. Their commutators give all four maps $P\to\eta^{\oplus2}$. These and the two maps $P\to1$ are exactly the central directions of the radical: any nonzero block on the other two edges has a nonzero bracket with an elementary map on the adjoining edge. The total is $6+14=20$.
+\end{proof}

@@ -1,0 +1,975 @@
+{
+  "individual_groups": [
+    {
+      "order": 2,
+      "factors": [
+        {
+          "degree": 1,
+          "coefficients_sha256_low_to_high_ascii_csv": "a7cc81c017f927d293e27e693d29f8fe1c304f8dcb8ceed010e9229920773c2e"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "factors": [
+        {
+          "degree": 4,
+          "coefficients_sha256_low_to_high_ascii_csv": "5427c36631d9aeb8f6e2be767553e2c2821c0cc87585436b5fdc7b5af7a8415d",
+          "cycle_fixing_one_point": {
+            "prime": 5,
+            "cycle": [
+              1,
+              3
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 37,
+            "cycle": [
+              1,
+              1,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "factors": [
+        {
+          "degree": 1,
+          "coefficients_sha256_low_to_high_ascii_csv": "eff4fabb9a2ae30b537ffec67ab8b6956d979f68ef3fae37a99d784b93477bc3"
+        },
+        {
+          "degree": 1,
+          "coefficients_sha256_low_to_high_ascii_csv": "4f56bd3e3fa47d2d19672f121dfcbb2e7708f834bc95ecca8b4f2a4e31840932"
+        },
+        {
+          "degree": 2,
+          "coefficients_sha256_low_to_high_ascii_csv": "9ad805ecdb808e3014abc45b3ab746f4da399ed633877dcfd82a37b43a0cd6f5"
+        },
+        {
+          "degree": 2,
+          "coefficients_sha256_low_to_high_ascii_csv": "6af45b3807218b0c9cd2eb3a69ed904dd6c944a84feacad744e9ae8a98af9dd5"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "factors": [
+        {
+          "degree": 12,
+          "coefficients_sha256_low_to_high_ascii_csv": "ac7f55cfbc86a9d19e2ece30647a1bbe6cdd03b98ed6b18f70c2511eff94e091",
+          "cycle_fixing_one_point": {
+            "prime": 17,
+            "cycle": [
+              1,
+              11
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 11,
+            "cycle": [
+              1,
+              2,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "factors": [
+        {
+          "degree": 2,
+          "coefficients_sha256_low_to_high_ascii_csv": "14adc7417ea4a8e20c7213eca1678fc9c2afdad6b77ab65855db3f16933e8645"
+        },
+        {
+          "degree": 2,
+          "coefficients_sha256_low_to_high_ascii_csv": "b69758b9ef637baeaae6b9f60facfdc19fa88ca0b03bbecc93fc3b34558c3d66"
+        },
+        {
+          "degree": 3,
+          "coefficients_sha256_low_to_high_ascii_csv": "8b21c522706bb79e068660103bf9415d7213dc27906183e4d38afc2d2d0090be",
+          "cycle_fixing_one_point": {
+            "prime": 5,
+            "cycle": [
+              1,
+              2
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 5,
+            "cycle": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "degree": 4,
+          "coefficients_sha256_low_to_high_ascii_csv": "5225a868f28e1cea06127124bc3348f5866e069f27d4861fd48dadc875de25b6",
+          "cycle_fixing_one_point": {
+            "prime": 5,
+            "cycle": [
+              1,
+              3
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 19,
+            "cycle": [
+              1,
+              1,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "factors": [
+        {
+          "degree": 24,
+          "coefficients_sha256_low_to_high_ascii_csv": "2b8e0704137ac326ba533189a215a4e11959fac5238589eefe22d86659bcb3ca",
+          "cycle_fixing_one_point": {
+            "prime": 47,
+            "cycle": [
+              1,
+              23
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 149,
+            "cycle": [
+              1,
+              2,
+              21
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "factors": [
+        {
+          "degree": 8,
+          "coefficients_sha256_low_to_high_ascii_csv": "dac818e4289ce6e637f054d44284193325287f733918cf48f27750c7e69960cb",
+          "cycle_fixing_one_point": {
+            "prime": 41,
+            "cycle": [
+              1,
+              7
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 11,
+            "cycle": [
+              1,
+              2,
+              5
+            ]
+          }
+        },
+        {
+          "degree": 8,
+          "coefficients_sha256_low_to_high_ascii_csv": "c95badca61ed86ff2a8fd2610e14483045f6f0869582e029999ab6d46e0a39da",
+          "cycle_fixing_one_point": {
+            "prime": 19,
+            "cycle": [
+              1,
+              7
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 7,
+            "cycle": [
+              2,
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "degree": 8,
+          "coefficients_sha256_low_to_high_ascii_csv": "1cb10465104e7c9fd17736e4222cbfdee18447160ae47a678d8b93fc540fa7aa",
+          "cycle_fixing_one_point": {
+            "prime": 61,
+            "cycle": [
+              1,
+              7
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 7,
+            "cycle": [
+              1,
+              2,
+              5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "factors": [
+        {
+          "degree": 36,
+          "coefficients_sha256_low_to_high_ascii_csv": "d9e5d3b05a8a51257744727e1b6e69b29914c5fff12866437d55a3ec7aa99557",
+          "cycle_fixing_one_point": {
+            "prime": 47,
+            "cycle": [
+              1,
+              35
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 107,
+            "cycle": [
+              2,
+              11,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "factors": [
+        {
+          "degree": 6,
+          "coefficients_sha256_low_to_high_ascii_csv": "ba1754007f87be325fd3057f0e831f82dfc11c7c275e17a317656789e0f83e7a",
+          "cycle_fixing_one_point": {
+            "prime": 53,
+            "cycle": [
+              1,
+              5
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 5,
+            "cycle": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "degree": 6,
+          "coefficients_sha256_low_to_high_ascii_csv": "47dce29655acde394ebdae1f00f287fffe45ba1aa53a643335d4a4249020989b",
+          "cycle_fixing_one_point": {
+            "prime": 19,
+            "cycle": [
+              1,
+              5
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 59,
+            "cycle": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "degree": 12,
+          "coefficients_sha256_low_to_high_ascii_csv": "1544b52d0b8328d1b71bda2df6c71eadd6a5e46b3fc7f858e4403c71f42da0db",
+          "cycle_fixing_one_point": {
+            "prime": 47,
+            "cycle": [
+              1,
+              11
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 29,
+            "cycle": [
+              2,
+              5,
+              5
+            ]
+          }
+        },
+        {
+          "degree": 12,
+          "coefficients_sha256_low_to_high_ascii_csv": "0589cc1a5be758dd888c7f4d656ceacfdf1df6477055b44f79f8277752306cca",
+          "cycle_fixing_one_point": {
+            "prime": 71,
+            "cycle": [
+              1,
+              11
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 137,
+            "cycle": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "factors": [
+        {
+          "degree": 60,
+          "coefficients_sha256_low_to_high_ascii_csv": "8a6dd2298844873c754e09f5e175578f2669eae91f0edac677658e809dc1e1d8",
+          "cycle_fixing_one_point": {
+            "prime": 131,
+            "cycle": [
+              1,
+              59
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 277,
+            "cycle": [
+              1,
+              1,
+              2,
+              13,
+              43
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "factors": [
+        {
+          "degree": 16,
+          "coefficients_sha256_low_to_high_ascii_csv": "7e7292793f18543bd2ba475379f14292289ba74dc32308415909fcc0935ad055",
+          "cycle_fixing_one_point": {
+            "prime": 107,
+            "cycle": [
+              1,
+              15
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 23,
+            "cycle": [
+              2,
+              5,
+              9
+            ]
+          }
+        },
+        {
+          "degree": 16,
+          "coefficients_sha256_low_to_high_ascii_csv": "f7b2c7d9e2e7258d173da596be233ab5d27180206dbc2e7ff2e83d3efdca5ed9",
+          "cycle_fixing_one_point": {
+            "prime": 113,
+            "cycle": [
+              1,
+              15
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 29,
+            "cycle": [
+              2,
+              3,
+              11
+            ]
+          }
+        },
+        {
+          "degree": 16,
+          "coefficients_sha256_low_to_high_ascii_csv": "3b41ef07bb142f2a5746a3d58a335919e0b79b8d952aaae673b89cc5f1e2f9f3",
+          "cycle_fixing_one_point": {
+            "prime": 257,
+            "cycle": [
+              1,
+              15
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 17,
+            "cycle": [
+              2,
+              3,
+              11
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "factors": [
+        {
+          "degree": 84,
+          "coefficients_sha256_low_to_high_ascii_csv": "c6e1c43bf702fad1fde1bae41d38f97564bda92c82687317ef81142cbef82972",
+          "cycle_fixing_one_point": {
+            "prime": 149,
+            "cycle": [
+              1,
+              83
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 97,
+            "cycle": [
+              1,
+              1,
+              1,
+              2,
+              79
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "factors": [
+        {
+          "degree": 12,
+          "coefficients_sha256_low_to_high_ascii_csv": "8a9dc75499feb92a0e737a44b84adce1e72b0ddfbb22b00846702b1e2db37b43",
+          "cycle_fixing_one_point": {
+            "prime": 19,
+            "cycle": [
+              1,
+              11
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 53,
+            "cycle": [
+              1,
+              2,
+              9
+            ]
+          }
+        },
+        {
+          "degree": 12,
+          "coefficients_sha256_low_to_high_ascii_csv": "3d92e42f4de2c0cbff0422011577cfd60eaa798664d4e02234b2ae9488f6c791",
+          "cycle_fixing_one_point": {
+            "prime": 13,
+            "cycle": [
+              1,
+              11
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 23,
+            "cycle": [
+              1,
+              2,
+              9
+            ]
+          }
+        },
+        {
+          "degree": 24,
+          "coefficients_sha256_low_to_high_ascii_csv": "75d4c2fe70f7f2d819baa2c2a886fa52661258cd6d804c31de1e397624b03670",
+          "cycle_fixing_one_point": {
+            "prime": 29,
+            "cycle": [
+              1,
+              23
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 97,
+            "cycle": [
+              1,
+              2,
+              21
+            ]
+          }
+        },
+        {
+          "degree": 24,
+          "coefficients_sha256_low_to_high_ascii_csv": "d0f3da91aae62b63f354591904392e125a458b9a7458d326680117d2bd775212",
+          "cycle_fixing_one_point": {
+            "prime": 173,
+            "cycle": [
+              1,
+              23
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 23,
+            "cycle": [
+              2,
+              5,
+              17
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "factors": [
+        {
+          "degree": 96,
+          "coefficients_sha256_low_to_high_ascii_csv": "cea1f5afd626041aba708e713ea0e3f46394c15215ef1e926c5d4a90255c4499",
+          "cycle_fixing_one_point": {
+            "prime": 2347,
+            "cycle": [
+              1,
+              95
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 29,
+            "cycle": [
+              2,
+              19,
+              75
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "factors": [
+        {
+          "degree": 32,
+          "coefficients_sha256_low_to_high_ascii_csv": "962c8d22a0f695be47d72957bda89a1c8bfe6bb1d943eda6dcf54276191f7bb8",
+          "cycle_fixing_one_point": {
+            "prime": 89,
+            "cycle": [
+              1,
+              31
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 181,
+            "cycle": [
+              1,
+              2,
+              29
+            ]
+          }
+        },
+        {
+          "degree": 32,
+          "coefficients_sha256_low_to_high_ascii_csv": "68574924903529c36e1c7b91fddcf7064230079eabd42adec0de2bb61b135a0f",
+          "cycle_fixing_one_point": {
+            "prime": 29,
+            "cycle": [
+              1,
+              31
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 43,
+            "cycle": [
+              2,
+              7,
+              23
+            ]
+          }
+        },
+        {
+          "degree": 32,
+          "coefficients_sha256_low_to_high_ascii_csv": "359fc7c10b1b78e96b5e073bc7acd1d5447ab3eee14b3941a38296462a9e12c5",
+          "cycle_fixing_one_point": {
+            "prime": 131,
+            "cycle": [
+              1,
+              31
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 37,
+            "cycle": [
+              2,
+              3,
+              5,
+              5,
+              17
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "factors": [
+        {
+          "degree": 144,
+          "coefficients_sha256_low_to_high_ascii_csv": "374e5a333f5d1923c534b2e22ea8b54914fcea1698773c6394c0346d54ed6d70",
+          "cycle_fixing_one_point": {
+            "prime": 1087,
+            "cycle": [
+              1,
+              143
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 101,
+            "cycle": [
+              2,
+              3,
+              5,
+              41,
+              93
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "factors": [
+        {
+          "degree": 18,
+          "coefficients_sha256_low_to_high_ascii_csv": "8c20c41ea9bec018366bb781b0e84ed2ea2ee8ab75d22e0e32fce21930c14f78",
+          "cycle_fixing_one_point": {
+            "prime": 19,
+            "cycle": [
+              1,
+              17
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 71,
+            "cycle": [
+              2,
+              3,
+              13
+            ]
+          }
+        },
+        {
+          "degree": 18,
+          "coefficients_sha256_low_to_high_ascii_csv": "2f1e1d7259c2f617375f2aa0ab3e8ac431501b2c095f1aed7e830a920400300f",
+          "cycle_fixing_one_point": {
+            "prime": 41,
+            "cycle": [
+              1,
+              17
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 79,
+            "cycle": [
+              2,
+              5,
+              11
+            ]
+          }
+        },
+        {
+          "degree": 36,
+          "coefficients_sha256_low_to_high_ascii_csv": "995322fce2e2c32124571dd5c682349f686b67dc5a860974e361b155ebe6bb3f",
+          "cycle_fixing_one_point": {
+            "prime": 29,
+            "cycle": [
+              1,
+              35
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 97,
+            "cycle": [
+              1,
+              2,
+              5,
+              5,
+              23
+            ]
+          }
+        },
+        {
+          "degree": 36,
+          "coefficients_sha256_low_to_high_ascii_csv": "85b4e40f4386a8103cbff521bd8ae1a8e1f9de6912f8e48d571cc72e90967fec",
+          "cycle_fixing_one_point": {
+            "prime": 379,
+            "cycle": [
+              1,
+              35
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 13,
+            "cycle": [
+              2,
+              11,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "factors": [
+        {
+          "degree": 180,
+          "coefficients_sha256_low_to_high_ascii_csv": "f8ae7a7839d5477a41da3b3a291316559fa4d4aaa1198554166aa36eb0e1e0ad",
+          "cycle_fixing_one_point": {
+            "prime": 2539,
+            "cycle": [
+              1,
+              179
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 73,
+            "cycle": [
+              1,
+              1,
+              1,
+              2,
+              19,
+              39,
+              117
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "factors": [
+        {
+          "degree": 48,
+          "coefficients_sha256_low_to_high_ascii_csv": "55caf45e448991abfc8035a468e875511ee1c6dfb4794b5a1b4f02f59ad93fbe",
+          "cycle_fixing_one_point": {
+            "prime": 71,
+            "cycle": [
+              1,
+              47
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 11,
+            "cycle": [
+              2,
+              9,
+              37
+            ]
+          }
+        },
+        {
+          "degree": 48,
+          "coefficients_sha256_low_to_high_ascii_csv": "ddf7fd9fb6df90fb7f4a61aaccfe9ef6bf8330bc8a9ab3c1bc695a400fded18a",
+          "cycle_fixing_one_point": {
+            "prime": 67,
+            "cycle": [
+              1,
+              47
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 31,
+            "cycle": [
+              1,
+              1,
+              2,
+              5,
+              39
+            ]
+          }
+        },
+        {
+          "degree": 48,
+          "coefficients_sha256_low_to_high_ascii_csv": "86c354a30c6d65fc24e7fa68805511f212e5fc88354b1ecc8a9f50047f5a9b0c",
+          "cycle_fixing_one_point": {
+            "prime": 97,
+            "cycle": [
+              1,
+              47
+            ]
+          },
+          "power_is_a_transposition": {
+            "prime": 47,
+            "cycle": [
+              1,
+              2,
+              3,
+              3,
+              7,
+              7,
+              25
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "number_nonlinear": 39,
+  "joint_splitting_degree_decimal_digits": 1563,
+  "independence_of_discriminant_characters": [
+    {
+      "prime": 17,
+      "sign_vector_hex_factor_zero_low_bit": "0x3db03f26d2"
+    },
+    {
+      "prime": 29,
+      "sign_vector_hex_factor_zero_low_bit": "0x60ccbeb59e"
+    },
+    {
+      "prime": 31,
+      "sign_vector_hex_factor_zero_low_bit": "0x3230b03eec"
+    },
+    {
+      "prime": 37,
+      "sign_vector_hex_factor_zero_low_bit": "0x56fca5896d"
+    },
+    {
+      "prime": 43,
+      "sign_vector_hex_factor_zero_low_bit": "0xa7c133a91"
+    },
+    {
+      "prime": 53,
+      "sign_vector_hex_factor_zero_low_bit": "0x77bfe04a8d"
+    },
+    {
+      "prime": 73,
+      "sign_vector_hex_factor_zero_low_bit": "0x3d7edd693b"
+    },
+    {
+      "prime": 79,
+      "sign_vector_hex_factor_zero_low_bit": "0x6981c6a215"
+    },
+    {
+      "prime": 83,
+      "sign_vector_hex_factor_zero_low_bit": "0x4850fc40f1"
+    },
+    {
+      "prime": 89,
+      "sign_vector_hex_factor_zero_low_bit": "0x3c2098f620"
+    },
+    {
+      "prime": 101,
+      "sign_vector_hex_factor_zero_low_bit": "0x15e1bd681e"
+    },
+    {
+      "prime": 103,
+      "sign_vector_hex_factor_zero_low_bit": "0x18d7f2707"
+    },
+    {
+      "prime": 107,
+      "sign_vector_hex_factor_zero_low_bit": "0x523a70d858"
+    },
+    {
+      "prime": 109,
+      "sign_vector_hex_factor_zero_low_bit": "0x5395beb136"
+    },
+    {
+      "prime": 127,
+      "sign_vector_hex_factor_zero_low_bit": "0x31ccd9a45e"
+    },
+    {
+      "prime": 131,
+      "sign_vector_hex_factor_zero_low_bit": "0x3410080c93"
+    },
+    {
+      "prime": 149,
+      "sign_vector_hex_factor_zero_low_bit": "0x4d23ce1577"
+    },
+    {
+      "prime": 151,
+      "sign_vector_hex_factor_zero_low_bit": "0xe8b3cce75"
+    },
+    {
+      "prime": 157,
+      "sign_vector_hex_factor_zero_low_bit": "0x19091dab4c"
+    },
+    {
+      "prime": 163,
+      "sign_vector_hex_factor_zero_low_bit": "0x6c844dfde0"
+    },
+    {
+      "prime": 167,
+      "sign_vector_hex_factor_zero_low_bit": "0x64b05e83e"
+    },
+    {
+      "prime": 179,
+      "sign_vector_hex_factor_zero_low_bit": "0x5f372f0742"
+    },
+    {
+      "prime": 181,
+      "sign_vector_hex_factor_zero_low_bit": "0x4f6fc53f0f"
+    },
+    {
+      "prime": 191,
+      "sign_vector_hex_factor_zero_low_bit": "0x2ffacf9844"
+    },
+    {
+      "prime": 193,
+      "sign_vector_hex_factor_zero_low_bit": "0x6f0b49b57b"
+    },
+    {
+      "prime": 197,
+      "sign_vector_hex_factor_zero_low_bit": "0x5676b7fa74"
+    },
+    {
+      "prime": 211,
+      "sign_vector_hex_factor_zero_low_bit": "0x720e0ae55a"
+    },
+    {
+      "prime": 223,
+      "sign_vector_hex_factor_zero_low_bit": "0x36d15619e7"
+    },
+    {
+      "prime": 229,
+      "sign_vector_hex_factor_zero_low_bit": "0x423fec1367"
+    },
+    {
+      "prime": 233,
+      "sign_vector_hex_factor_zero_low_bit": "0xbc36c615b"
+    },
+    {
+      "prime": 239,
+      "sign_vector_hex_factor_zero_low_bit": "0x4a9a1c713d"
+    },
+    {
+      "prime": 241,
+      "sign_vector_hex_factor_zero_low_bit": "0x7473e00cf8"
+    },
+    {
+      "prime": 251,
+      "sign_vector_hex_factor_zero_low_bit": "0x2a1a4b6543"
+    },
+    {
+      "prime": 257,
+      "sign_vector_hex_factor_zero_low_bit": "0x1fcd6dee03"
+    },
+    {
+      "prime": 263,
+      "sign_vector_hex_factor_zero_low_bit": "0x4613318016"
+    },
+    {
+      "prime": 269,
+      "sign_vector_hex_factor_zero_low_bit": "0x14b0b9814e"
+    },
+    {
+      "prime": 271,
+      "sign_vector_hex_factor_zero_low_bit": "0x62db9a1d3d"
+    },
+    {
+      "prime": 281,
+      "sign_vector_hex_factor_zero_low_bit": "0x2aeda59570"
+    },
+    {
+      "prime": 283,
+      "sign_vector_hex_factor_zero_low_bit": "0x28b366dbd0"
+    }
+  ]
+}

@@ -102,3 +102,5 @@ python enclose_rank_four.py
 ```
 
 The seven additional states of the rank-eleven connection and the signed physical contour and regulator comparison remain open.
+
+**Subsequent development.** The [marked-connection monograph](../marked-period-monograph/README.md) now determines the seven-state quotient and the full eleven-state differential Galois group, and extends the integral comparison above to all index-$m$ Kummer markings. The loaded contour and twisted regulator comparison remain separate questions.

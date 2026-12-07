@@ -1,0 +1,784 @@
+{
+  "source_SHA256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "common_denominator": "s**4*(s - 9)*(s - 4)*(s - 1)*(s + 1)*(s + 4)**2*(s + 9)*(s + 12)**2*(s + 16)",
+  "primes": [
+    {
+      "p": 29,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        2,
+        2
+      ],
+      "regular_rational_points": 20,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        10,
+        18,
+        26
+      ]
+    },
+    {
+      "p": 31,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        3,
+        8
+      ],
+      "regular_rational_points": 22,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        11,
+        20,
+        29
+      ]
+    },
+    {
+      "p": 37,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        2,
+        2
+      ],
+      "regular_rational_points": 28,
+      "pointwise_exceptions": [
+        {
+          "s": 18,
+          "ranks": [
+            11,
+            7,
+            3,
+            0,
+            0
+          ]
+        }
+      ],
+      "prime_to_poles_content_of_cube": "(s-18)^37",
+      "independent_raw_Taylor_points": [
+        2,
+        13,
+        18,
+        23,
+        35
+      ]
+    },
+    {
+      "p": 41,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        2,
+        3
+      ],
+      "regular_rational_points": 32,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        14,
+        24,
+        38
+      ]
+    },
+    {
+      "p": 43,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        11,
+        4
+      ],
+      "regular_rational_points": 34,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        15,
+        26,
+        41
+      ]
+    },
+    {
+      "p": 47,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        3,
+        8
+      ],
+      "regular_rational_points": 38,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        16,
+        28,
+        44
+      ]
+    },
+    {
+      "p": 53,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        2,
+        2
+      ],
+      "regular_rational_points": 44,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        18,
+        32,
+        50
+      ]
+    },
+    {
+      "p": 59,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        3,
+        5
+      ],
+      "regular_rational_points": 50,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        20,
+        36,
+        56
+      ]
+    },
+    {
+      "p": 61,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        2,
+        2
+      ],
+      "regular_rational_points": 52,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        21,
+        38,
+        59
+      ]
+    },
+    {
+      "p": 67,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        2,
+        2
+      ],
+      "regular_rational_points": 58,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        23,
+        42,
+        65
+      ]
+    },
+    {
+      "p": 71,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        2,
+        8
+      ],
+      "regular_rational_points": 62,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        24,
+        44,
+        68
+      ]
+    },
+    {
+      "p": 73,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        3,
+        2
+      ],
+      "regular_rational_points": 64,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        25,
+        46,
+        71
+      ]
+    },
+    {
+      "p": 79,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        2,
+        3
+      ],
+      "regular_rational_points": 70,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        27,
+        50,
+        77
+      ]
+    },
+    {
+      "p": 83,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        2,
+        3
+      ],
+      "regular_rational_points": 74,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        28,
+        52,
+        80
+      ]
+    },
+    {
+      "p": 89,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        3,
+        2
+      ],
+      "regular_rational_points": 80,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        30,
+        56,
+        86
+      ]
+    },
+    {
+      "p": 97,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        3,
+        2
+      ],
+      "regular_rational_points": 88,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        33,
+        62,
+        95
+      ]
+    },
+    {
+      "p": 101,
+      "generic_ranks": [
+        11,
+        7,
+        3,
+        1,
+        0
+      ],
+      "generic_jordan_partition": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "rank_seven_and_four_generic_ranks": [
+        [
+          7,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "maximal_minors_certifying_constant_geometric_ranks_7_and_3": [
+        8,
+        2
+      ],
+      "regular_rational_points": 92,
+      "pointwise_exceptions": [],
+      "prime_to_poles_content_of_cube": "1",
+      "independent_raw_Taylor_points": [
+        2,
+        34,
+        64,
+        98
+      ]
+    }
+  ],
+  "regular_rational_points_total": 908
+}

@@ -1,0 +1,66 @@
+\section{The connection, its marking and the questions}
+\label{sec:intro}
+An elliptic Picard--Fuchs equation describes closed cycles. The extra information in a marked integral lies in its endpoint: carrying the endpoint around the parameter line can add an absolute period. A logarithm in the integrand changes the problem a second time, because the integrand itself changes on a sheet change. The eleven-dimensional example considered here contains both mechanisms, together with two other elliptic planes coupled to the marked one. We determine which couplings are intrinsic, what group acts on the resulting periods, and which arithmetic properties can be seen directly on the marked section.
+
+Our input is the rational connection recovered from the Annular Periods project \cite{archive}. The complete array $B_{11}$ has 121 entries in $\mathbb Q(s)$. The numerical size of an entry is a poor guide to its mathematical role: a rational change of basis mixes simple elliptic planes into most rows. We use the original coordinate order and a single fixed input file throughout. The finite punctures are
+\[
+ \mathcal D_{\rm fin}=\{0,1,-1,4,-4,9,-9,-12,-16\}.
+\]
+A coordinate-dependent apparent singularity can occur in a scalar calculation. We distinguish such points by their local monodromy. The parameter of the one-variable connection is $s$. The deformation parameter $k$ used later varies the entire K3 surface. The weight $z$ changes the Abel integrand on a fixed $s$-family.
+
+\subsection{Principal results}
+\begin{enumerate}
+\item The semisimplification has three independent elliptic planes, two copies of one sign character, two further sign characters and a trivial line. Nine adjacent coupling spaces generate the entire unipotent radical by matrix multiplication. Its dimension is $39$, its center has dimension four, and the full Picard--Vessiot field has transcendence degree $48$. The rank-seven quotient itself has connected group of dimension $20$. A single solution with nonzero positive-sunrise projection has eleven algebraically independent coordinates.
+\item One original output coordinate gives a cyclic operator of order eleven. Its leading coefficient has degree $107$ and contains an irreducible apparent factor of degree $88$. Exact logarithmic Frobenius recursions give all ten local types. The natural parabolic cohomology has dimension one and the endomorphism local system has dimension $112$ in parabolic degree one. A generator of the former gives a terminal rank-twelve locally split extension of Galois dimension $51$.
+\item In the marked four states, changing the first Kummer generator by an index $m$ has exact arithmetic index $12288m^3$ and principal level $\operatorname{lcm}(4m,16)$. The full integral lattice of parabolic extension classes depends on $m$ modulo four. The smallest marking that repairs local integral splitting also makes the physical class primitive.
+\item An exponential weight deforms the ordinary and logarithmic Abel integrals simultaneously. A single telescoper controls every logarithmic moment, including moving-endpoint terms. Its marked moment of degree $n$ has exact scalar order $n+1+2(\lfloor n/2\rfloor+1)$. A composition-factor obstruction separates the higher moments from the original eleven-state system even where the two ranks coincide.
+\item The associated rational elliptic surface and two elliptic K3 surfaces admit saturated Mordell--Weil calculations. The K3 surfaces have Picard number nineteen and transcendental lattices $\langle 2,4,-4\rangle$ and $\langle4,8,-8\rangle$. Only the latter is Kummer. Its period is described by an isogenous pair of elliptic curves with $j$-invariants $-2848\pm544\sqrt{-3}$. A one-parameter deformation calculates that pair algebraically. The repeated character in the seven-state quotient leads to a separate Picard-rank-twenty K3: its algebraic section class and the two independent forcing columns of the original equation give a basis of a three-dimensional parabolic space.
+\item On the real physical interval, torsion of the marked algebraic point is prescribed by one strictly monotone period coordinate. The only torsion parameters there of degree at most four are a quartic of order three and a quadratic of order four. Division polynomials determine the higher torsion divisors. The complete eleven-state curvature has generic Jordan partition $(4,3,2,2)$ at every prime from $29$ through $101$, with a single exceptional geometric specialization across their regular bases.
+\end{enumerate}
+
+\subsection{Normalization of the marked four states}
+Take positive real radicals for $s>4$, stems in the upper half-plane, positive meridians, and right monodromy on fundamental solution columns. Put $S=s(s+12)$, $m_E=1-64/S$, $w=\sqrt{s^2-16}$ and $z_0=(s+w)/4$. In formulas for elliptic integrals we use the parameter convention $K(m)=\int_0^{\pi/2}(1-m\sin^2\theta)^{-1/2}d\theta$ \cite{dlmf}. In the character-first frame the first two columns project to $(c_1,c_5L)^t,(0,16\pi i c_5)^t$ where $L=8(\log z_0-w/s)$. The elliptic frame is derived from $K(m_E),iK(1-m_E)$. The splitting at zero is the unique one for which the mixed columns there vanish. With $\kappa=2\pi/\sqrt3$ the comparison inherited from the archived four-state proof is
+\[
+ (a,b,c,d,e,f,g)=\kappa(-1,0,4,-1,-4,-6,-16).
+\]
+For each meridian its two mixed columns in these units are
+\[
+\begin{array}{c|cc}
+ &\text{first}&\text{second}\\\hline
+4&(0,-1)^t&(-4,0)^t\\
+0&(0,0)^t&(0,0)^t\\
+-4&(0,2)^t&(0,4)^t\\
+-12&(1,-1)^t&(4,-4)^t\\
+-16&(3,-6)^t&(8,-16)^t\\
+\infty&(2,-4)^t&(0,-8)^t .
+\end{array}
+\]
+These data are inputs to the integral chapters. Their construction is concrete. In the polynomial curve $Y^2=X(X-S)(X-S+64)$ put $u=X-S$, $T^2=X$, $q^2=u(u+64)$, $Y=Tq$. Then $(u+32+q)/32$ is invertible on the appropriate open curve, and its logarithmic derivative is $du/q$. At the marked point it equals $-z_0^2$ on the chosen sheet. Weighted and ordinary integrals of $du/(2Tq)$ consequently continue by the same braid words, with an additional affine transformation of the logarithm. Writing $A=0,B=S,C=S-64$, their sheet matrices on $(\xi,\ell\xi/(\pi i))^t$ are
+\[
+ R_A=-I,\quad R_B=\begin{pmatrix}-1&0\\2&1\end{pmatrix},\quad
+ R_C=\begin{pmatrix}-1&0\\0&1\end{pmatrix},\quad R_P=I .
+\]
+An adjacent crossing with old right label $j$ replaces the two distinguished arc vectors by the action of
+$\left(\begin{smallmatrix}I-R_j&R_j\\I&0\end{smallmatrix}\right)$.
+The five finite words and the inverse product at infinity give the table. The archived fourth-state comparison uses the evaluated logarithmic half-period $\pi iK(m_E)/\sqrt S$. Part~\ref{part:moments} recovers this identity as the first odd coefficient of a meromorphic weight family and verifies the signed ordinary forcing against the original matrix.
+
+The term \emph{physical chamber} denotes $s>4$ with that specified branch. Exact connection results concern the recovered rational system and these marked cycles. The further identification with the originally selected threshold integral retains the signed-contour hypothesis in the November manuscript. The monodromy of an abstract solution and activation by a particular loaded contour are separate mathematical statements.
+
+\subsection{Coordinates and coefficient fields}
+Several related curves occur in the construction. The genus-one sign cover trivializing all finite characters has equation $y^2=x^3-16x$. It is a cover of the \emph{parameter} line. The moving elliptic fibers $Y^2=X(X-S)(X-S+64)$ are curves over that line. The quadratic parameter cover defined by $u^2=-3s(s+4)$, used to make $P$ a section, is a rational curve. Its elliptic surface and the quadratic twist over the original line are two different K3 surfaces. Finally the two elliptic curves with explicitly computed $j$-invariants occur as isogeny factors of a Kummer presentation of the former K3 surface. These are distinct roles for an elliptic curve.
+
+\begin{center}\small
+\begin{tabular}{lp{.70\linewidth}}
+\toprule
+Parameter or object & Meaning in the formulas\\
+\midrule
+$s$ and $S=s(s+12)$ & Original connection coordinate and the spectral Legendre coordinate. A generic statement in $S$ pulls back through $dS/ds=2(s+6)$.\\
+$m_E=1-64/S$ & Legendre elliptic-integral parameter, also written $m$ in the Abel and surface calculations.\\
+$m\in\mathbb Z_{>0}$ & Index of the first Kummer basis element in the integral marking chapters.\\
+$z$ & Complex spectral weight for $e^{z\ell}$; its Taylor coefficients are logarithmic moments. The new constant quotient coordinate in the rank-twelve construction is local to that section.\\
+$k$ & Parameter deforming the entire elliptic K3 surface. The recovered marked surface occurs at $k=-3$.\\
+$P,M,E$ & Positive sunrise, reflected sunrise and marked elliptic graded planes in the group calculation. The symbol $P$ on a cubic instead denotes its marked algebraic point.\\
+\bottomrule
+\end{tabular}
+\end{center}
+Geometric Picard and Mordell--Weil ranks refer to an algebraically closed constant field of characteristic zero unless a finite field is specified. The order and differential degree of a branch concern functions over the indicated base field. The degree of an algebraic specialization concerns its minimal polynomial over $\mathbb Q$. Integral comparison units for mixed meridian columns are fixed once by $\kappa$.

@@ -1,0 +1,380 @@
+{
+  "spectral_operator": "(S*(S-64)*Y')'+(1/4-epsilon)*Y",
+  "checks": [
+    {
+      "p": 3,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 3,
+      "entry_monomial_counts": [
+        4,
+        5,
+        9,
+        4
+      ],
+      "matrix_sha256": "44fd62b183a361c6aa0a38f61f6358ace4ad7138249b91afe86a2e3bbe7ca832",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 5,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 5,
+      "entry_monomial_counts": [
+        10,
+        10,
+        19,
+        10
+      ],
+      "matrix_sha256": "f32035866b8781283f88f1231ef948ee1bfc6253a60211619bd5462eefac05a1",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 7,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 7,
+      "entry_monomial_counts": [
+        18,
+        17,
+        27,
+        18
+      ],
+      "matrix_sha256": "d7fa52ed5242ff02e18913f45b2fc2bc7810478b5f4ed2b4a84e5b007ef09460",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 11,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 11,
+      "entry_monomial_counts": [
+        44,
+        40,
+        57,
+        44
+      ],
+      "matrix_sha256": "1007815ce012349a18895e248aa48693875d821d753d62f0632be32a7f3d8bde",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 13,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 13,
+      "entry_monomial_counts": [
+        62,
+        60,
+        77,
+        62
+      ],
+      "matrix_sha256": "345b4287c7022102d5ae68d9cbb273f20915bd6432c9f8e6835a95ecb11502c6",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 17,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 17,
+      "entry_monomial_counts": [
+        106,
+        96,
+        123,
+        106
+      ],
+      "matrix_sha256": "0e9eae6513a5719794a21b27b0c95bec68ee5c5017bed2cf194d3bff4ac61abb",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 19,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 19,
+      "entry_monomial_counts": [
+        129,
+        128,
+        155,
+        129
+      ],
+      "matrix_sha256": "b7954b8461dc2537281ecf1c8847c536bcc4a8dfcb0378eb388f3eaac9a12441",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 23,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 23,
+      "entry_monomial_counts": [
+        192,
+        186,
+        219,
+        192
+      ],
+      "matrix_sha256": "fa8d3196eb6b737666e552cba17e21a00ea318b23288368215441c3f9702d813",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 29,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 29,
+      "entry_monomial_counts": [
+        310,
+        294,
+        341,
+        310
+      ],
+      "matrix_sha256": "5754632d3cf45252b2174baf1c376b6096ef33bf8ff6846fbb4b1c4142c09008",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 31,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 31,
+      "entry_monomial_counts": [
+        350,
+        337,
+        385,
+        350
+      ],
+      "matrix_sha256": "c0a754f47bb6829125271119939c75c36e8d863bef946060d6514d19263fd6f3",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 37,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 37,
+      "entry_monomial_counts": [
+        506,
+        487,
+        546,
+        506
+      ],
+      "matrix_sha256": "8e4843a7c773584cfaa5a31aa3558ef46b38f863a3fd2f779aa5d08c9f4c7d88",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 41,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 41,
+      "entry_monomial_counts": [
+        623,
+        608,
+        665,
+        623
+      ],
+      "matrix_sha256": "8dc46337a26cba7c774abf6a4123af260f4a0d7e2c576effbc9890ac1781f02c",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 43,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 43,
+      "entry_monomial_counts": [
+        685,
+        653,
+        724,
+        685
+      ],
+      "matrix_sha256": "80ec75bd1f76b69a677f39c485d4c2cdbc5e88f62c1eafb0626596fae68a9066",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 47,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 47,
+      "entry_monomial_counts": [
+        811,
+        798,
+        869,
+        811
+      ],
+      "matrix_sha256": "d6ea05063bec889761cf444f83e875e8396ac9136feb4d02465c2e5eceaef46d",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 53,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 53,
+      "entry_monomial_counts": [
+        1039,
+        1011,
+        1090,
+        1039
+      ],
+      "matrix_sha256": "ef31857c7bfea0c6b034b02d06e247bdd6b5a5f54cae485ae61296d0d1baae8e",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 59,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 59,
+      "entry_monomial_counts": [
+        1287,
+        1251,
+        1354,
+        1287
+      ],
+      "matrix_sha256": "8332987aafdea460618e220c93c3a6692fa88b9506af1ce0d10e019cd4888a02",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 61,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 61,
+      "entry_monomial_counts": [
+        1378,
+        1343,
+        1440,
+        1378
+      ],
+      "matrix_sha256": "64b4b1a7b2e4ac5c0da463b1f1ba2cffac97e3512aad181c40ffd45f33db4715",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 67,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 67,
+      "entry_monomial_counts": [
+        1660,
+        1636,
+        1727,
+        1660
+      ],
+      "matrix_sha256": "c2f73572905df955204415d94c4b9ca407c518c5279caba8944e74de5126a7ca",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 71,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 71,
+      "entry_monomial_counts": [
+        1863,
+        1834,
+        1941,
+        1863
+      ],
+      "matrix_sha256": "ffcc07fca9ac78aecb5a537ec284b53f72a9a5268c646a65e31e75ce453d024b",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 73,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 73,
+      "entry_monomial_counts": [
+        1979,
+        1939,
+        2042,
+        1979
+      ],
+      "matrix_sha256": "92812b83cc942e03d4ff8c9c118a2849d3be9590a3ad6cad513fee9d7e5d7830",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 79,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 79,
+      "entry_monomial_counts": [
+        2314,
+        2275,
+        2394,
+        2314
+      ],
+      "matrix_sha256": "3173bd1de8a628015fa023199da4b1cd131e9f59a66d65127731d43d51fbf21b",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 83,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 83,
+      "entry_monomial_counts": [
+        2557,
+        2512,
+        2644,
+        2557
+      ],
+      "matrix_sha256": "0cca6225fb59354c2b8ae2d27f152ea2f952c3a584f16bd654e6a7276ba90754",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 89,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 89,
+      "entry_monomial_counts": [
+        2936,
+        2890,
+        3032,
+        2936
+      ],
+      "matrix_sha256": "89f6649338027d613934568bccfa7497e59c0357d9a9bb3b38c0dc2791cc5a2f",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 97,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 97,
+      "entry_monomial_counts": [
+        3498,
+        3444,
+        3595,
+        3498
+      ],
+      "matrix_sha256": "69cff1642d2cd32ad63cbad23a3a94a6cfbb5377f2b8aa35109f1b28e3ef6ad4",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    },
+    {
+      "p": 101,
+      "coefficient_ring": "F_p[S,epsilon]",
+      "cleared_denominator_power": 101,
+      "entry_monomial_counts": [
+        3779,
+        3748,
+        3893,
+        3779
+      ],
+      "matrix_sha256": "fe99c573981ed94ef42c71c84e5faf7986fc3d2a3a95a93361bb62ac99f7ab62",
+      "trace_zero": true,
+      "square_equals_full_symbolic_formula": true,
+      "signed_direct_covariant_iterate_agrees": true
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+\section{The singular K3 of the repeated character}
+\label{sec:eta-k3}
+The repeated character $\eta=s^{-1/2}$ in the rank-seven quotient selects a
+second quadratic base change of the elliptic surface. It identifies both
+independent arrows from $\eta$ to $E$ in a three-dimensional parabolic
+cohomology space.
+
+\begin{theorem}
+On the cover $w^2=s$, the elliptic surface
+$Y^2=X(X-S)(X-S+64)$ is a K3 surface of Picard number $20$ and
+Néron--Severi discriminant $-48$. Besides the invariant section $G$ it
+has the anti-invariant section
+\[
+ R=(-4(s+16),2i w(s+16)(s+8)).
+\]
+Over $\mathbb C(w)$ its Mordell--Weil group has torsion $E[2]$ and free
+basis $G,H$, where
+\[
+ H=\bigl(w(w-2i)^2(w+4i),-16iw(w-2i)(w+4i)\bigr),
+ \qquad 2H=G+R+T_S,\quad T_S=(S,0).
+\]
+Its height Gram matrix is
+$\left(\begin{smallmatrix}1/2&1/4\\1/4&7/8\end{smallmatrix}\right)$.
+\end{theorem}
+\begin{proof}
+The two ramified multiplicative fibers at zero and infinity become $I_4$
+and $I_8$. The other fibers are six of type $I_2$, giving Euler number
+$24$ and trivial lattice rank $18$. The base is rational, so the minimal
+surface is K3 by the canonical bundle formula. For the proposed section
+$X_R-S=-(s+8)^2$ and $X_R-S+64=-s(s+16)$ verify the cubic. It meets the
+node at each of the two preimages of $-16$ and nowhere else. At infinity
+in the minimal affine chart $X/w^4,Y/w^6$ it specializes to $(0,0)$
+where the colliding roots are at $1$. It is disjoint from the zero section.
+The height formula gives $4-2(1/2)=3$. The height of $G$ doubles to $1/2$,
+and $G,R$ are orthogonal by the deck involution. Shioda--Tate and
+the K3 bound $\rho\leq20$ give equality and Mordell--Weil rank two.
+
+The fiber components have 2-primary order, excluding odd torsion by
+the height formula. Halving any nonzero two-torsion would require
+$S$ or $S-64$ to be a square, which their simple zeros at unramified
+places exclude. The discriminant of the lattice using $G,R$ and full
+torsion has absolute value
+$4\cdot8\cdot 2^6 (3/2)/4^2=192$. Only powers of two can divide its index.
+For the two independent squareclasses of the full two-descent map write
+$b=s+12$, $c=s+16$, $e=s-4$. The classes of $G,R,T_S,T_{S-64}$
+in the first two factors are
+\[
+ (bc,b),\quad(c,1),\quad(b,b),\quad(ec,1).
+\]
+The simple zeros of $b,c,e$ are distinct and unramified. Thus these
+columns have rank three, and the only dependence is $G+R+T_S$. In
+particular neither $G$ nor $R$ is divisible by two modulo torsion.
+They are primitive in the free lattice on their respective rational
+eigenlines. For every section $V$, the sum $V+\iota V$ and the
+difference $V-\iota V$ belong to the corresponding eigenlines modulo
+torsion. Hence twice $V$ is already in the stated sublattice. There
+is precisely one mixed half-class, so the index is two. Direct tangent and chord addition verifies that the displayed $H$ represents it. Dividing
+the signed lattice discriminant by four and taking the height of
+the displayed half gives the assertions.
+\end{proof}
+
+\begin{theorem}[The two extension classes of the repeated character]
+The two independent $\eta\to E$ columns of the restored eleven-state
+connection, together with the anti-invariant Abel integral of $R$,
+are a basis over $\mathbb C$ of $H^1_{\rm par}(E\otimes\eta)$.
+In particular the plane supplied by the two original columns is
+complementary to the line supplied by all anti-invariant Mordell--Weil
+sections of this surface.
+\end{theorem}
+\begin{proof}
+Write $I_R=\int_O^R dX/(2Y)$. At its endpoint $u=X-S=-(s+8)^2$,
+the moving-endpoint formula in Section~\ref{sec:exponential-abel}
+gives $i D I_R=g\eta$ with
+\[
+ g=-\frac{s^2+42s-144}{8(s+6)^3}.
+\]
+Indeed $q^2=u(u+64)$, $T^2=X$, $Y=qT$ give twice the ordinate times
+the unweighted forcing as
+\[
+ -\frac{q^2}{2X}+k^{-1}\left[
+ u''+M u'-\left(\frac{1}{2X}+\frac{u+32}{q^2}\right)(u')^2
+ -\frac{S'u'}{X}\right].
+\]
+Here $M$ is the first-derivative coefficient in the pulled-back
+$D=k^{-1}(\partial_s^2+M\partial_s)+1/4$.
+In the frame $U=sE_1$ and $E_2$ used for scalar elimination, represent
+this class by the forcing vector $(0,gk/(s b_E))^{\mathsf T}$ in the
+original elliptic pair, where $b_E=128(s+6)/[S(S-64)]$.
+Apply the exhaustive rational relation test to this column and both
+original columns simultaneously. For the rational vector solving
+$H'+H(-1/(2s))-B_EH=\sum_{j=1}^3c_j C_j$, the only positive pole
+bounds are two at zero and one at each of $-12,-6$. The growth bound
+at infinity is two. Clearing the denominators gives an integer matrix
+of size $50\times17$ and rank $17$. The source supplement computes
+these three columns directly from the original matrix. Thus their
+classes in ordinary differential cohomology are independent.
+
+At zero and infinity the different local signs give local splitting
+for all three. At the three other elliptic cusps $4,-12,-16$, the
+monodromy of the whole eleven-state module has unipotent rank one,
+already attained on the elliptic submodule. Its two original
+$\eta\to E$ extensions must split locally there: a nonsplit extension
+of a trivial character into the unipotent plane increases the rank
+of $M-I$. At $\pm1,\pm9$ the rank-one variation already acts on a
+sunrise subquotient, accounting for the full rank of $M-I$; at $-4$
+the finite monodromy is semisimple. Equivalently the rational
+$\eta\to E$ columns have no intrinsic singularity at those sites.
+The section forcing $g$ is analytic at every nonramified elliptic
+cusp and has a local analytic primitive there by the zero-exponent
+Frobenius recurrence. At the ordinary point $s=-6$ the Abel integral
+is locally analytic on the smooth surface. The character twist
+of the elliptic plane has no invariant vector or covector, fixed
+dimension zero at zero and infinity, and fixed dimension one at the
+three remaining cusps. Its parabolic dimension is
+$2(5-2)-3=3$. The upper bound and the independence certificate
+prove the claimed basis. The previous theorem identifies the
+anti-invariant Mordell--Weil space as the line of $R$, and the
+elliptic logarithm is additive modulo periods.
+\end{proof}
+
+\begin{corollary}
+No nonzero complex linear combination of the two repeated-character
+arrows becomes a linear combination of Abel extension classes of
+algebraic sections after further finite extension of $\mathbb C(w)$.
+\end{corollary}
+\begin{proof}
+Pass to a finite Galois closure of the coefficient extension. For a
+section $V$ over that extension, the sum of the conjugate Abel integrals
+is a local elliptic logarithm of the trace section $\sum_\sigma\sigma V$
+by the group law, modulo homogeneous periods. Rational gauge terms
+descend by field trace as well. A class obtained by restriction from
+$\mathbb C(w)$ is unchanged under normalized trace, since trace after
+restriction multiplies by the degree. Thus such a representation would
+express the original class by a complex linear combination of sections
+over $\mathbb C(w)$. Taking the anti-invariant part for $w\mapsto-w$
+projects their contributions to the line of $R$. The complement theorem
+excludes this for every nonzero combination.
+\end{proof}

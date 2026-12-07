@@ -1,0 +1,43 @@
+{
+  "source_sha256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "MW_heights": [
+    "1/2",
+    "3"
+  ],
+  "saturation_index": 2,
+  "NS_discriminant": -48,
+  "two_descent_kernel": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "i_times_Abel_forcing_divided_by_eta": "-(s**2 + 42*s - 144)/(8*(s + 6)**3)",
+  "original_scalar_forcings": [
+    "(25*s**5 + 450*s**4 + 1168*s**3 - 14528*s**2 - 94720*s + 70656)/(1024*(s + 6)**3)",
+    "(3*s**6 - 2*s**5 - 720*s**4 + 28512*s**3 + 294144*s**2 + 276480*s + 1548288)/(2048*s*(s + 6)**3*(s + 12)**2)"
+  ],
+  "simultaneous_rational_relation_test": {
+    "pole_bounds": {
+      "4": 0,
+      "-16": 0,
+      "-6": 1,
+      "-12": 1,
+      "0": 2
+    },
+    "growth": 2,
+    "rows": 50,
+    "columns": 17,
+    "rank": 17,
+    "solutions": []
+  },
+  "parabolic_dimension": 3
+}

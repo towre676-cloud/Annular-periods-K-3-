@@ -1,0 +1,52 @@
+\section{Labeled two-torsion and the Galois groups of the division loci}\label{sec:specialgalois}
+Write $T_0=(0,0)$, $T_A=(S,0)$ and $T_B=(S-64,0)$. Every smooth marked point of even order $n$ specifies a label $T=[n/2]P$. The sign of $P$ has no effect on the label, and the three labels are rational over the $s$-line.
+
+\begin{proposition}\label{prop:torsionlabels}
+For every even $n\ge4$ other than $6$, each of the three labeled exact-order divisors on the $s$-line has degree $J_2(n)/6$. At order six their degrees in the order $T_0,T_A,T_B$ are $3,4,4$. At order two the smooth locus consists only of $s=-4$, with label $T_B$.
+\end{proposition}
+\begin{proof}
+On the conic base write $I_T(m)=(mP\cdot T)$. For even $m$, $mP$ meets the identity components of all bad fibers, so the total local correction for $mP-T$ equals that for the torsion section $T$, namely four. The height formula gives $I_T(m)=m^2$. For odd $m$, the component of $mP$ agrees with that of $P$. At $s=0,-12$ the colliding roots are $0,S$, at $s=4,-16$ they are $0,S-64$, and at infinity they are $S,S-64$. At every multiplicative fiber the sections associated to the colliding roots meet the unique component of order two, and the third meets the identity component. Combining this with the components of $P$ found above gives total corrections $2,4,4$ for $mP-T_0,mP-T_A,mP-T_B$. Thus $I_{T_0}(m)=m^2-1$ for odd $m$, while $I_{T_A}(m)=I_{T_B}(m)=m^2$.
+
+For $m=2^a r$ with $r$ odd, the exact order $2m$ of a point with label $T$ is isolated by $\sum_{e\mid r}\mu(e)I_T(m/e)$. Indeed a solution of $[m]P=T$ has order $2^{a+1}d$ with $d\mid r$, and multiplying a nonzero two-torsion point by an odd number preserves it. Local intersection multiplicities persist by the characteristic-zero formal group. For $m>1$ the sum is $J_2(2m)/3$ on the entire conic for each label. At $m=1$ the smooth order-two section equals $T_B$ at $-4$, while its order-two value on the singular fiber at zero has label $T_A$ by the computed degrees. At $m=3$, the two points over infinity have $3P=T_0$ because the unique nontrivial torus two-torsion point is the simple root on the nodal cubic. Removing these simple intersections and passing to the unramified sign quotient at orders exceeding two gives the result.
+\end{proof}
+
+For a finite set of orders the splitting fields can also be determined. Let $\mathcal T_n(s)$ be the primitive integer polynomial of smooth exact-order parameters used in the division-polynomial computation. In the table, exponents count irreducible factors of the specified degree.
+
+\begin{theorem}\label{thm:torsiongalois}
+For $2\leq n\leq20$, every irreducible factor of $\mathcal T_n$ of degree $d$ has symmetric Galois group $S_d$ over $\mathbb Q$. The splitting fields of the thirty-nine nonlinear factors are jointly linearly disjoint over $\mathbb Q$. The factor degrees are as follows.
+\[
+\begin{array}{c|rrrrrrrrrr}
+ n&2&3&4&5&6&7&8&9&10&11\\ \hline
+ d&1&4&1^2,2^2&12&2^2,3,4&24&8^3&36&6^2,12^2&60\\[2pt]
+ n&12&13&14&15&16&17&18&19&20&\\ \hline
+ d&16^3&84&12^2,24^2&96&32^3&144&18^2,36^2&180&48^3&
+\end{array}
+\]
+The joint splitting field has degree $\prod d!$, where the product runs over all factors with repetitions. This integer has $1563$ decimal digits.
+\end{theorem}
+\begin{proof}
+The accompanying exact certificate constructs $\mathcal T_n$ from the evaluated division-polynomial recursions, removes singular and lower-order divisors, and factors over $\mathbb Z$. Squarefreeness and reconstruction are checked separately. For each irreducible factor of degree $d\ge3$ the certificate finds two squarefree modular reductions with the same degree. One factors with degrees $1,d-1$. The other has one quadratic factor, with all other degrees odd. By the Frobenius factorization theorem the Galois group contains a $(d-1)$-cycle and an element a power of which is a transposition. Indeed, raising the latter to the least common multiple of its odd cycle lengths kills precisely those cycles. Irreducibility gives transitivity, and the stabilizer of the point fixed by the $(d-1)$-cycle is transitive on the other points. Consequently the group is doubly transitive; conjugating the transposition produces all transpositions. The largest primes needed for the two respective tests are $2539$ and $277$. For example, the degree-twelve order-five factor gives cycle types $(1,11)$ at $17$ and $(1,2,9)$ at $11$. The linear and quadratic factors are immediate.
+
+For the simultaneous assertion, order the nonlinear factors by increasing $n$, then by degree, then lexicographically by their coefficient vectors starting at the constant term. For each good odd prime $q$ form the row in $\mathbf F_2^{39}$ with a $1$ in coordinate $i$ exactly when the discriminant of factor $i$ is a quadratic nonresidue at $q$. The certificate finds thirty-nine independent rows with $q\le283$. A squareclass relation between discriminants would annihilate every such row. Thus their discriminant squareclasses are independent, and the compositum of the sign quadratic subfields has group $(\mathbb Z/2)^{39}$.
+
+Induct on the factors. An intersection of the next symmetric splitting field with the compositum of its predecessors is Galois over $\mathbb Q$. If nontrivial, its Galois group is a nontrivial quotient of $S_d$. Every such quotient has a quotient of order two; its composite quotient map from $S_d$ is the sign character. This follows from the normal subgroups of $S_d$, including $S_4/V_4\simeq S_3$ for $d=4$. The quadratic subfield of the next factor would then belong to the predecessor compositum. By induction, the latter has direct-product group and all its quadratic characters are products of predecessor sign characters. This contradicts the discriminant independence. The induction proves joint linear disjointness.
+\end{proof}
+
+\begin{corollary}
+For $5\le n\le20$ with $n\ne6$, none of the real chamber parameters of exact order $n$ is expressible by radicals over $\mathbb Q$.
+\end{corollary}
+\begin{proof}
+The chamber theorem gives a parameter for every fraction $k/n$ strictly between $1/6$ and $1/2$ in lowest terms. Every irreducible factor for these orders has degree at least six. Its normal closure has nonsolvable symmetric Galois group.
+\end{proof}
+
+\begin{corollary}\label{cor:torsionchebotarev}
+For a prime $q$ outside a finite set, let $R_n(q)$ count finite smooth $s\in\mathbf F_q$ for which the marked point has geometric exact order $n$. As $q$ varies, the joint distribution in natural prime density of the $R_n$, $2\le n\le20$, has probability generating function
+\[
+ \prod_{n=2}^{20}\ \prod_{d\text{ in row }n}
+ \left(\sum_{j=0}^d\frac{(z_n-1)^j}{j!}\right).
+\]
+In particular the counts for distinct orders are independent in this distribution. The total count has mean $42$ and variance $39$. The density of primes with at least one order-$n$ parameter is $1-\prod_{d\text{ in row }n}(!d)/d!$, where $!d=d!\sum_{j=0}^d(-1)^j/j!$ is the derangement number.
+\end{corollary}
+\begin{proof}
+Exclude primes dividing the orders, the leading coefficients, discriminants, bad-fiber resultants, and pairwise resultants of distinct factors, as well as primes of bad reduction of the model. Exact-order roots of the division polynomials then reduce faithfully and remain distinct. For a factor of degree $d$ the number of roots over $\mathbf F_q$ equals the number $X$ of fixed points of its Frobenius permutation. By Chebotarev's density theorem, each tuple of conjugacy classes has density its relative cardinality in the direct product. For a uniform permutation on $d$ letters the falling factorial moment $\mathbb E[X(X-1)\cdots(X-j+1)]$ equals one for $0\le j\le d$, by counting ordered tuples of fixed points. Expanding $z^X$ about $z=1$ gives the required factor. Each contributes mean one; each nonlinear factor contributes variance one, and a linear one contributes zero.
+\end{proof}

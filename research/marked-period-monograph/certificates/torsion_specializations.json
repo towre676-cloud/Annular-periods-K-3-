@@ -1,0 +1,426 @@
+[
+  {
+    "order": 2,
+    "degree": 1,
+    "squarefree": true,
+    "physical_numerators": [],
+    "physical_count_by_exact_Sturm": 0,
+    "primitive_polynomial_in_s_low_to_high": [
+      "4",
+      "1"
+    ],
+    "irreducible_factor_degrees_over_Q": [
+      1
+    ],
+    "factors_degree_at_most_four_low_to_high": [
+      [
+        "4",
+        "1"
+      ]
+    ]
+  },
+  {
+    "order": 3,
+    "degree": 4,
+    "squarefree": true,
+    "physical_numerators": [
+      1
+    ],
+    "physical_count_by_exact_Sturm": 1,
+    "primitive_polynomial_in_s_low_to_high": [
+      "-72",
+      "-48",
+      "-20",
+      "2",
+      "1"
+    ],
+    "irreducible_factor_degrees_over_Q": [
+      4
+    ],
+    "factors_degree_at_most_four_low_to_high": [
+      [
+        "-72",
+        "-48",
+        "-20",
+        "2",
+        "1"
+      ]
+    ]
+  },
+  {
+    "order": 4,
+    "degree": 6,
+    "squarefree": true,
+    "physical_numerators": [
+      1
+    ],
+    "physical_count_by_exact_Sturm": 1,
+    "primitive_polynomial_in_s_low_to_high": [
+      "3456",
+      "1152",
+      "-528",
+      "-320",
+      "-72",
+      "0",
+      "1"
+    ],
+    "irreducible_factor_degrees_over_Q": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "factors_degree_at_most_four_low_to_high": [
+      [
+        "-2",
+        "1"
+      ],
+      [
+        "6",
+        "1"
+      ],
+      [
+        "12",
+        "4",
+        "1"
+      ],
+      [
+        "-24",
+        "-8",
+        "1"
+      ]
+    ]
+  },
+  {
+    "order": 5,
+    "degree": 12,
+    "squarefree": true,
+    "physical_numerators": [
+      1,
+      2
+    ],
+    "physical_count_by_exact_Sturm": 2,
+    "primitive_polynomial_in_s_low_to_high": [
+      "2985984",
+      "5971968",
+      "6469632",
+      "1963008",
+      "179712",
+      "308736",
+      "187264",
+      "25152",
+      "-7248",
+      "-3040",
+      "-408",
+      "-12",
+      "1"
+    ],
+    "irreducible_factor_degrees_over_Q": [
+      12
+    ],
+    "factors_degree_at_most_four_low_to_high": []
+  },
+  {
+    "order": 6,
+    "degree": 11,
+    "squarefree": true,
+    "physical_numerators": [],
+    "physical_count_by_exact_Sturm": 0,
+    "primitive_polynomial_in_s_low_to_high": [
+      "746496",
+      "165888",
+      "-732672",
+      "-449280",
+      "-94656",
+      "-11392",
+      "-160",
+      "1936",
+      "948",
+      "200",
+      "22",
+      "1"
+    ],
+    "irreducible_factor_degrees_over_Q": [
+      2,
+      2,
+      3,
+      4
+    ],
+    "factors_degree_at_most_four_low_to_high": [
+      [
+        "12",
+        "-2",
+        "1"
+      ],
+      [
+        "12",
+        "10",
+        "1"
+      ],
+      [
+        "-12",
+        "8",
+        "6",
+        "1"
+      ],
+      [
+        "-432",
+        "-96",
+        "28",
+        "8",
+        "1"
+      ]
+    ]
+  },
+  {
+    "order": 7,
+    "degree": 24,
+    "squarefree": true,
+    "physical_numerators": [
+      2,
+      3
+    ],
+    "physical_count_by_exact_Sturm": 2,
+    "primitive_polynomial_in_s_low_to_high": [
+      "8916100448256",
+      "35664401793024",
+      "74300837068800",
+      "71163690614784",
+      "52010585948160",
+      "46933362081792",
+      "35431638368256",
+      "14669255540736",
+      "1276711206912",
+      "-1623550722048",
+      "-721913610240",
+      "-49588420608",
+      "53758074880",
+      "21013708800",
+      "3245223936",
+      "-110041088",
+      "-201109248",
+      "-58176000",
+      "-8390784",
+      "-244800",
+      "132048",
+      "25312",
+      "2136",
+      "84",
+      "1"
+    ],
+    "irreducible_factor_degrees_over_Q": [
+      24
+    ],
+    "factors_degree_at_most_four_low_to_high": []
+  },
+  {
+    "order": 8,
+    "degree": 24,
+    "squarefree": true,
+    "physical_numerators": [
+      3
+    ],
+    "physical_count_by_exact_Sturm": 1,
+    "primitive_polynomial_in_s_low_to_high": [
+      "-17832200896512",
+      "-23776267862016",
+      "30711012655104",
+      "109304786976768",
+      "138963204440064",
+      "103140569382912",
+      "53473670332416",
+      "20810731880448",
+      "4914706710528",
+      "-197529698304",
+      "-519394295808",
+      "-103357022208",
+      "13653409792",
+      "5421072384",
+      "-1230225408",
+      "-830732288",
+      "-162825984",
+      "-5492736",
+      "5438976",
+      "1737216",
+      "293664",
+      "30976",
+      "2016",
+      "72",
+      "1"
+    ],
+    "irreducible_factor_degrees_over_Q": [
+      8,
+      8,
+      8
+    ],
+    "factors_degree_at_most_four_low_to_high": []
+  },
+  {
+    "order": 9,
+    "degree": 36,
+    "squarefree": true,
+    "physical_numerators": [
+      2,
+      4
+    ],
+    "physical_count_by_exact_Sturm": 2,
+    "irreducible_factor_degrees_over_Q": [
+      36
+    ],
+    "factors_degree_at_most_four_low_to_high": []
+  },
+  {
+    "order": 10,
+    "degree": 36,
+    "squarefree": true,
+    "physical_numerators": [
+      3
+    ],
+    "physical_count_by_exact_Sturm": 1,
+    "irreducible_factor_degrees_over_Q": [
+      6,
+      6,
+      12,
+      12
+    ],
+    "factors_degree_at_most_four_low_to_high": []
+  },
+  {
+    "order": 11,
+    "degree": 60,
+    "squarefree": true,
+    "physical_numerators": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "physical_count_by_exact_Sturm": 4
+  },
+  {
+    "order": 12,
+    "degree": 48,
+    "squarefree": true,
+    "physical_numerators": [
+      5
+    ],
+    "physical_count_by_exact_Sturm": 1,
+    "irreducible_factor_degrees_over_Q": [
+      16,
+      16,
+      16
+    ],
+    "factors_degree_at_most_four_low_to_high": []
+  },
+  {
+    "order": 13,
+    "degree": 84,
+    "squarefree": true,
+    "physical_numerators": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "physical_count_by_exact_Sturm": null
+  },
+  {
+    "order": 14,
+    "degree": 72,
+    "squarefree": true,
+    "physical_numerators": [
+      3,
+      5
+    ],
+    "physical_count_by_exact_Sturm": null,
+    "irreducible_factor_degrees_over_Q": [
+      12,
+      12,
+      24,
+      24
+    ],
+    "factors_degree_at_most_four_low_to_high": []
+  },
+  {
+    "order": 15,
+    "degree": 96,
+    "squarefree": true,
+    "physical_numerators": [
+      4,
+      7
+    ],
+    "physical_count_by_exact_Sturm": null
+  },
+  {
+    "order": 16,
+    "degree": 96,
+    "squarefree": true,
+    "physical_numerators": [
+      3,
+      5,
+      7
+    ],
+    "physical_count_by_exact_Sturm": null,
+    "irreducible_factor_degrees_over_Q": [
+      32,
+      32,
+      32
+    ],
+    "factors_degree_at_most_four_low_to_high": []
+  },
+  {
+    "order": 17,
+    "degree": 144,
+    "squarefree": true,
+    "physical_numerators": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "physical_count_by_exact_Sturm": null
+  },
+  {
+    "order": 18,
+    "degree": 108,
+    "squarefree": true,
+    "physical_numerators": [
+      5,
+      7
+    ],
+    "physical_count_by_exact_Sturm": null,
+    "irreducible_factor_degrees_over_Q": [
+      18,
+      18,
+      36,
+      36
+    ],
+    "factors_degree_at_most_four_low_to_high": []
+  },
+  {
+    "order": 19,
+    "degree": 180,
+    "squarefree": true,
+    "physical_numerators": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "physical_count_by_exact_Sturm": null
+  },
+  {
+    "order": 20,
+    "degree": 144,
+    "squarefree": true,
+    "physical_numerators": [
+      7,
+      9
+    ],
+    "physical_count_by_exact_Sturm": null
+  }
+]

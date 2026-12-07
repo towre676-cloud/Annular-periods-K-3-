@@ -1,0 +1,50 @@
+\section{An exact curvature polynomial at every spectral weight}
+\label{sec:spectral}
+A closed formula in the weight strengthens the generic statement for the absolute expansions. In this section the base coordinate is $S$. At a ramification point of a subsequent pullback the distinction between $\partial_S$ and $\partial_s$ is essential.
+
+\begin{theorem}[Spectral curvature identity]
+Let $p$ be odd, $Q=S(S-64)$, and let $\Psi$ be the $p$-curvature for $\partial_S$ of the trace-zero companion system
+\[
+ y'=v/Q,\qquad v'=(z^2-1/4)y .
+\]
+Over $\mathbb F_p(z,S)$,
+\[
+ \boxed{\quad \Psi^2=\frac{(z^p-z)^2}{Q^p}I_2 .\quad}
+\]
+Equivalently, with $\epsilon=z^2$ the numerator is $\epsilon(\epsilon^{(p-1)/2}-1)^2$.
+\end{theorem}
+\begin{proof}
+The determinant module is trivial, hence $\operatorname{tr}\Psi=0$. Horizontality of $p$-curvature gives $\partial_S\det\Psi=0$, so $\det\Psi\in\mathbb F_p(z)(S^p)$. In particular its poles in $S$ have orders divisible by $p$. The given companion gauge is logarithmic at $0$ and $64$ with nilpotent residue. For a local coordinate $t$ there the specialization of $\Psi(t\partial_t)$ is $R^p-R$, where $R$ is the residue for the chosen connection convention. Its determinant vanishes. By $p$-linearity the pole of $\det\Psi(\partial_t)$ has order strictly less than $2p$, hence at most $p$. There are no finite poles elsewhere.
+
+At infinity let $t=1/S$ and use the pair $(y,v/S)$. This is a logarithmic gauge with residue eigenvalues, up to simultaneous sign according to convention, $1/2+z,1/2-z$. For example the $t\partial_t$ horizontal equation has limiting matrix $\left(\begin{smallmatrix}0&-1\\1/4-z^2&1\end{smallmatrix}\right)$. The determinant of $R^p-R$ is therefore $-(z^p-z)^2$. Since $\partial_S=-t(t\partial_t)$, the determinant has leading term $-(z^p-z)^2t^{2p}$. Multiplication by $Q^p$ gives a rational function with no poles, including infinity, whose value there is $-(z^p-z)^2$. It is constant in $S$. Cayley--Hamilton now gives the stated matrix identity, independently of the sign convention for $\Psi$. The companion verifier also checks both covariant recursions in the full bivariate polynomial ring at every odd prime through $101$.
+\end{proof}
+
+\begin{corollary}[Every smooth geometric fiber of every absolute expansion]
+For every odd prime and every $a\ge1$, the curvature on the absolute system over $\mathbb F_p[\epsilon]/(\epsilon^a)$ considered as a $2a$-dimensional system has a single Jordan block of size $2a$ at every geometric $S$ with $S(S-64)\ne0$. Under $S=s(s+12)$ the same holds where $S'(s)\ne0$ and $Q\ne0$. At a smooth ramification point it vanishes for the pulled-back derivation $\partial_s$.
+\end{corollary}
+\begin{proof}
+At each smooth $S$ the square of the matrix is $\epsilon$ times a unit in the formal power series ring in $\epsilon$. Its constant term $\Psi(0)$ cannot vanish, since then the square would be divisible by $\epsilon^2$. This argument may be made before truncating, including when $a=1$. Thus $\Psi^{2a}=0$ while $\Psi^{2a-1}$ equals a unit times $\epsilon^{a-1}\Psi$ and is nonzero. The underlying rank is $2a$. Finally pullback multiplies curvature evaluated on the base derivations by $(dS/ds)^p$.
+\end{proof}
+
+\begin{corollary}[Arithmetic of a fixed weight]
+For algebraic $z$, the spectral equation at weight $z$ is globally nilpotent if and only if $z\in\mathbb Q$. The same criterion holds for the full three-state moving-endpoint system containing that spectral plane.
+\end{corollary}
+\begin{proof}
+For $z\in\mathbb Q$, reduction away from its denominator gives $z^p=z$ and the square of the absolute curvature is zero. The third state $\exp(zt_P)$ is algebraic for such a weight because $e^{t_P}$ is algebraic. Its curvature therefore vanishes away from finitely many primes, and extension preserves nilpotence. If $z$ is algebraic and irrational, choose its Galois closure and an automorphism $\sigma$ with $\sigma z\ne z$. Chebotarev gives infinitely many unramified primes and choices of places with this Frobenius element. Removing the finitely many primes dividing a denominator or $\sigma z-z$ gives $z^p\ne z$ at those places. The determinant formula now excludes nilpotence. This argument uses the full differential module at a specialized weight; a particular scalar solution can have smaller order.
+\end{proof}
+
+\begin{proposition}[Marked expansion bounds]
+Fix $n$ and work in the algebraic coefficient frame for the marked moments. At all sufficiently large good primes their minimal system has generic nilpotence index $n+2$ if $n$ is even. For odd $n$ it is either $n+1$ or $n+2$.
+\end{proposition}
+\begin{proof}
+Use the three-state coefficient package over $T=\overline{\mathbb F}_p[z]/(z^{n+1})$ of Section~\ref{sec:jets}, at the generic point. In absolute-first order its curvature is $\left(\begin{smallmatrix}A&C\\0&b\end{smallmatrix}\right)$. Its diagonal pieces satisfy $A^2=z^2u I$ for a unit $u$ and $b=O(z)$, since the marked source specializes to the trivial character at $z=0$. From the square-zero rank-three computation in Section~\ref{sec:moment-curvature} one gets $A(0)C(0)=0$. Thus for every $h\ge0$, $A^h C=O(z^h)$: use $A^2=z^2u I$ for even $h$ and $AC=O(z)$ for odd $h$. The off-diagonal block of the $j$th power is $\sum_{h=0}^{j-1}A^h C b^{j-1-h}$ and is $O(z^{j-1})$. The two diagonal blocks of the $(n+2)$nd power also vanish in $T$. A characteristic-zero subquotient construction spreads out for fixed $n$ away from finitely many primes, so this bounds the minimal marked system. Its absolute subquotient has index $2\lfloor n/2\rfloor+2$ by the preceding corollary. Together the bounds give the result.
+\end{proof}
+
+\subsection{Semisimple and nilpotent weights in finite characteristic}
+The identity classifies the spectral fibers at each odd prime more precisely. For $z\in\overline{\mathbb F}_p\setminus\mathbb F_p$ the two eigenvalues are distinct over the algebraic closure at every regular $S$. For $z\in\mathbb F_p$, at every regular $S$ there is one nonzero nilpotent block. To see the second assertion, choose the representative $0\le m<p$ of $z-1/2$. In coordinates $x=1-S/32$, $(y,(x^2-1)y')$, the degree-raising operator of Section~\ref{sec:jets} has matrix
+\[
+ \begin{pmatrix}(j+1)x&1\\(j+1)^2(x^2-1)&(j+1)x\end{pmatrix}
+\]
+from degree $j$ to degree $j+1$. Its determinant is $(j+1)^2$. For $j=0,\ldots,m-1$ all these are invertible even after evaluating $x$. At degree zero the companion system has one constant coordinate and the primitive of $dS/[S(S-64)]$. The $(p-1)$st derivative of $1/[S(S-64)]$ is $-1/[S(S-64)]^p$ by partial fractions and Wilson's theorem. It is nonzero everywhere on the regular locus. Thus the two alternatives are exhausted uniformly over the full geometric weight and base loci.
+
+For a number-field weight with separable minimal polynomial, let $G_z$ denote the Galois group of its splitting field, acting on its distinct roots. Away from the finite exceptional primes of this polynomial, the density of rational primes with at least one nilpotent place for that weight is the proportion of elements of $G_z$ fixing at least one root. The density with nilpotence at all places above the prime is $1/|G_z|$. Indeed the first condition is existence of a degree-one root factor and the second is complete splitting. Apply Chebotarev to the faithful permutation action on the conjugates. For an irrational quadratic weight the two behaviors each occur on a set of primes of density one half.

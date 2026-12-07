@@ -1,0 +1,273 @@
+{
+  "method": "constructive proof, with exact example polynomials over the indicated prime fields",
+  "rows": [
+    {
+      "prime": 3,
+      "degree_H": 1,
+      "degree_V": 0,
+      "V_coeff_low_to_high": [
+        1
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 5,
+      "degree_H": 2,
+      "degree_V": 1,
+      "V_coeff_low_to_high": [
+        3,
+        1
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 7,
+      "degree_H": 3,
+      "degree_V": 2,
+      "V_coeff_low_to_high": [
+        1,
+        0,
+        2
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 11,
+      "degree_H": 5,
+      "degree_V": 4,
+      "V_coeff_low_to_high": [
+        9,
+        2,
+        6,
+        3,
+        3
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 13,
+      "degree_H": 6,
+      "degree_V": 5,
+      "V_coeff_low_to_high": [
+        1,
+        7,
+        0,
+        5,
+        4,
+        3
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 17,
+      "degree_H": 8,
+      "degree_V": 7,
+      "V_coeff_low_to_high": [
+        16,
+        0,
+        6,
+        3,
+        15,
+        6,
+        9,
+        4
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 19,
+      "degree_H": 9,
+      "degree_V": 8,
+      "V_coeff_low_to_high": [
+        12,
+        17,
+        18,
+        0,
+        3,
+        15,
+        8,
+        11,
+        5
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 23,
+      "degree_H": 11,
+      "degree_V": 10,
+      "V_coeff_low_to_high": [
+        22,
+        11,
+        20,
+        21,
+        16,
+        5,
+        14,
+        12,
+        9,
+        14,
+        6
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 29,
+      "degree_H": 14,
+      "degree_V": 13,
+      "V_coeff_low_to_high": [
+        25,
+        21,
+        3,
+        9,
+        8,
+        23,
+        4,
+        3,
+        16,
+        2,
+        20,
+        11,
+        20,
+        7
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 31,
+      "degree_H": 15,
+      "degree_V": 14,
+      "V_coeff_low_to_high": [
+        24,
+        29,
+        2,
+        24,
+        20,
+        0,
+        13,
+        19,
+        7,
+        10,
+        12,
+        4,
+        20,
+        13,
+        8
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 37,
+      "degree_H": 18,
+      "degree_V": 17,
+      "V_coeff_low_to_high": [
+        33,
+        27,
+        34,
+        21,
+        0,
+        32,
+        0,
+        14,
+        13,
+        29,
+        14,
+        33,
+        7,
+        17,
+        34,
+        0,
+        14,
+        9
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 41,
+      "degree_H": 20,
+      "degree_V": 19,
+      "V_coeff_low_to_high": [
+        31,
+        8,
+        1,
+        2,
+        2,
+        18,
+        19,
+        12,
+        39,
+        12,
+        33,
+        9,
+        1,
+        8,
+        27,
+        32,
+        0,
+        14,
+        4,
+        10
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 43,
+      "degree_H": 21,
+      "degree_V": 20,
+      "V_coeff_low_to_high": [
+        14,
+        14,
+        27,
+        16,
+        33,
+        15,
+        18,
+        0,
+        17,
+        1,
+        34,
+        10,
+        20,
+        18,
+        36,
+        38,
+        9,
+        3,
+        24,
+        22,
+        11
+      ],
+      "all_polynomial_identities": true
+    },
+    {
+      "prime": 47,
+      "degree_H": 23,
+      "degree_V": 22,
+      "V_coeff_low_to_high": [
+        35,
+        32,
+        11,
+        7,
+        6,
+        15,
+        12,
+        19,
+        36,
+        2,
+        2,
+        3,
+        10,
+        29,
+        33,
+        33,
+        10,
+        3,
+        18,
+        33,
+        19,
+        2,
+        12
+      ],
+      "all_polynomial_identities": true
+    }
+  ]
+}

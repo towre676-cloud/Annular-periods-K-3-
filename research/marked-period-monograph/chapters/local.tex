@@ -1,0 +1,73 @@
+\section{A scalar operator and the complete local monodromy}
+\label{sec:scalar}
+Let $y=Y_9$ in the original zero-indexed source. This coordinate is nonzero on the marked elliptic plane. The preceding representation argument gives a structural reason that it is cyclic. An independent polynomial calculation supplies the operator itself and all its singular data.
+
+\begin{theorem}
+The scalar component $y$ has a primitive polynomial operator $L=\sum_{i=0}^{11}p_i(s)\partial_s^i$, with positive leading coefficient normalization. The degrees of its coefficients in increasing derivative order are
+\[
+ 94,95,98,99,100,101,102,103,104,105,106,107 .
+\]
+There is a primitive integral polynomial $A_{88}$, irreducible over $\mathbb Q$ of degree $88$, such that
+\[
+ p_{11}=4s^9(s^2-1)(s^2-81)(s+4)(s+16)(s-4)^2(s+12)^2 A_{88}(s).
+\]
+Its roots are simple apparent singularities, with exponents $0,1,\dots,9,11$. The other nine finite roots and infinity are all intrinsic singularities of the first-order system.
+\end{theorem}
+\begin{proof}
+Construct $R_0=e_9^t$ as a row in zero-based indexing and $R_{i+1}=R_i'+R_i B_{11}$. The rows express $y^{(i)}=R_iY$. Give each row a primitive common denominator and compute the unique dependency among the first twelve rows by fraction-free elimination of the transposed polynomial numerators. The determinant of the first eleven rows is nonzero. Its numerator in lowest terms is a constant times $A_{88}$, to the first power. Multiplying the dependency by its row denominators and dividing by its polynomial content gives the displayed degrees and factorization. The integer coefficient arrays of all twelve polynomials are printed in the machine supplement, with ascending powers of $s$. The independent check $\sum_i p_iR_i=0$ is an identity of rational rows. The operator calculation verifies exact divisions and factors the leading coefficient over $\mathbb Z$.
+
+At a zero of $A_{88}$ the first-order matrix is holomorphic, so the full scalar solution space consists of holomorphic germs. An adapted basis has strictly increasing vanishing orders $n_0<\cdots<n_{10}$. Their Wronskian vanishes simply, hence $\sum_j(n_j-j)=1$. The only possible orders are $0,1,\ldots,9,11$. At the remaining points the following local computation finds nonidentity monodromy. The scalar equation has regular singularities everywhere.
+\end{proof}
+
+\begin{center}
+\begin{tabular}{lclrr}
+\toprule
+$s$ & $+1$ Jordan sizes & $-1$ Jordan sizes & $\dim V^{T}$ & $\dim Z_{\rm End}(T)$\\
+\midrule
+$0$ & $3,2,1^2$ & $1^4$ & 4 & 37\\
+$1,-1,9,-9$ & $2,1^9$ & --- & 10 &101\\
+$4$ & $2,1^8$ & $1$ & 9 &83\\
+$-4$ & $1^{10}$ & $1$ & 10 &101\\
+$-12,-16$ & $2,1^9$ & --- &10 &101\\
+$\infty$ & $4,2,2,1$ & $1^2$ &4&31\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $1^j$ denotes $j$ separate unit blocks. For example the minus eigenspace at zero has no logarithmic chain, despite its four distinct resonant scalar exponents. At infinity the longest Jordan chain has length four. Multiplicity in the indicial polynomial alone does not give these facts.
+
+\paragraph{Calculation of the local types.}
+For a finite place write $x=s-a$, set $d=\min_j(\operatorname{ord}_a(p_j)-j)$, and let $C_{jk}=[x^{d+k+j}]p_j(a+x)$. For each fractional residue of the indicial roots take its least exponent $r$. Substitute
+\[
+ y=x^r\sum_{n\ge0}x^n f_n(t),\qquad t=\log x,\qquad \deg f_n\le h .
+\]
+For each $n$ one obtains
+\[
+ \sum_{u=0}^{n}\sum_{j=0}^{11} C_{j,n-u}\,(r+u+\partial_t)_{\underline j} f_u=0 .
+\]
+At infinity $x=1/s$, use $d=\min_j(j-\deg p_j)$, $C_{jk}=[s^{j-d-k}]p_j(s)$ and $(-r-u-\partial_t)_{\underline j}$. In both cases the highest derivative coefficient attains the minimum, checking the Fuchs criterion. After the largest resonant exponent the diagonal polynomial operator on $f_n$ has nonzero constant term and is invertible at every bounded logarithmic degree. Thus a finite matrix through that final resonance determines exactly the dimension of the solution space with $\deg_t\le h$. Frobenius convergence for a regular singular point makes this the local analytic logarithm filtration. Its dimensions are the nullities of the successive powers of the logarithm of the unipotent part on the specified eigenspace. At zero the plus nullities are $4,6,7$, and at infinity they are $4,7,8,9$. The full rational exponents and the nullities at every puncture are supplied in the supplement. As an independent global check the true-puncture exponents sum to $352$. Including the 88 apparent contributions of $56$ each gives $5280=(98-2)11\cdot10/2$, as required by Fuchs' relation.
+
+\input{chapters/direct_local}
+
+\begin{corollary}[Parabolic cohomology of the eleven states]
+On the sphere with the ten intrinsic punctures one has
+\[
+ \dim H^1_{\rm par}(V)=1,\qquad \dim H^1_{\rm par}(\operatorname{End}V)=112 .
+\]
+On the degree-eight connectedizing elliptic cover the corresponding dimensions are $84$ and $1546$. It has sixty punctures of nontrivial pulled-back monodromy.
+\end{corollary}
+\begin{proof}
+For a local system $W$ of rank $b$, extension by local invariants onto a complete curve of genus $g$ gives Euler characteristic $(2-2g-r)b+\sum_i\dim W^{T_i}$. Parabolic duality identifies the contributions in degrees zero and two with the global invariants of $W$ and $W^*$ \cite{dw}. For $V$ both vanish. For $\operatorname{End}V$ they are each one by the group calculation. For blocks of lengths $a,b$ with the same eigenvalue the commuting rectangular space has dimension $\min(a,b)$, while different eigenvalues contribute zero. The local table thus gives sums of fixed dimensions $87$ and $858$ in the two cases. Substitution gives $88-87=1$ and $2+968-858=112$.
+
+On the elliptic cover the four ramified punctures have local operators $T^2$, each at four points. At $-4$ this is the identity and the four points are filled. Each of six other original punctures has eight preimages. Adding the codimensions of the invariant subspaces on genus one gives $84$ for $V$. For the endomorphism system use the union of the two lists of block sizes at a ramified place, since the two eigenvalues now agree. Adding their codimensions and the two global invariant contributions gives $1546$. The calculation also identifies a single parabolic direction for further extensions of the full eleven-state system by a trivial quotient over the original base.
+\end{proof}
+
+\subsection{Eight character twists and the effect of the base}
+There is a simple formula for all the twisted cohomology dimensions at once. For $i,j,k\in\{0,1\}$ write $\chi=\eta^i c_1^j c_5^k$ and $\epsilon\equiv i+j+k\pmod2$, $\epsilon\in\{0,1\}$. Then
+\begin{align*}
+ \dim H^1_{\rm par}(V\otimes\chi)&=1+2i+8j+9k,\\
+ \dim H^1_{\rm par}(\operatorname{End}V\otimes\chi)
+   &=110+5\epsilon+15i+65j+81k+2\,\mathbf1_{\chi=1}.
+\end{align*}
+The sign flips at $0,\infty,4,-4$ according to $\epsilon,i,j,k$. On $V$, substituting the negative fixed space for the positive one changes the respective codimensions by $0,2,8,9$. On endomorphisms the negative fixed space consists of intertwining maps between the two different signs. Its dimension is twice the sum of the pairwise minima of the positive and negative Jordan block sizes, giving the four differences $5,15,65,81$. No character twist of $V$ has a global invariant vector or covector. For endomorphisms the scalar centralizer on the connected cover gives global invariants only for the trivial character. This proves both formulas directly. Their sums recover the dimensions $84$ and $1546$ upstairs, as also follows from decomposing the pushforward under the eight deck characters.
+
+This computation explains a change in the extension problem after base change. Over the connectedizing elliptic curve the middle extension of $V$ has Euler characteristic $-84$. Adjoining a trivial quotient by an everywhere locally split extension preserves this number, since the trivial system on the compact elliptic base has Euler characteristic zero. Thus every such step has at least $84$ dimensions of parabolic first cohomology, and a new nonsplit step exists at every subsequent stage. Over the punctured sphere the trivial system contributes two to the Euler characteristic. The rank-twelve construction below makes the contrast quantitative, for precisely the original base and original coefficient category.

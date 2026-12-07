@@ -1,0 +1,536 @@
+\section{The signed scalar comparison on the marked cubic}
+\label{sec:signed-scalar-audit}
+
+Put $S=s(s+12)$, $m=1-64/S$, and
+$f_E=\sqrt{1-m}/s$. Choose every positive real radical at $s>4$.
+On $y^2=x(x-1)(x-m)$ the marked point and its branch are
+\[
+ x_P=-\frac{3(s-4)}{s+12},\qquad
+ y_P=\frac{4i\sqrt3(s-4)\sqrt{s+4}}{(s+12)^{3/2}}.
+\]
+The Abel integral $J=\int_O^P dx/y$ is taken on the incoming negative real ray
+with positive imaginary ordinate. Adding a closed cycle changes it by a homogeneous
+period. The factor of two in passing to the half-differential is essential.
+
+\begin{proposition}
+For the positive-character solution $y_5=f_5=\sqrt{s/(s+4)^3}$ of the restored
+connection, its first elliptic component admits the particular value
+\[
+ E_1=\frac{f_E}{8i\sqrt3}J.
+\]
+\end{proposition}
+\begin{proof}
+Apply the gauge with rows $(-s/4,0)$ and $(s(4-s)/128,1/s)$ to rows $9,10$
+of the source matrix, with the character input in column $5$ (zero-based indices).
+Divide the two resulting elliptic coordinates by $f_E$ and eliminate the second.
+For $Z=E_1/f_E$ this gives $Z''+pZ'+qZ=T$, where
+\begin{align*}
+ p&=\frac{s^2+12s+136}{(s-4)(s+6)(s+16)},&
+ q&=-\frac{64(s+6)^2}{s^2(s-4)(s+12)^2(s+16)},\\
+ T&=-\frac{s^3+20s^2+32s-192}
+ {2s(s-4)(s+6)(s+16)\sqrt{s+12}(s+4)^{3/2}} .
+\end{align*}
+For an independent geometric calculation write
+$L_m=m(1-m)\partial_m^2+(1-2m)\partial_m-1/4$, $\omega=1/y$, and
+$b=x(x-1)/(2(x-m))$. At fixed $x$ one has $L_m\omega=\partial_x(b\omega)$.
+The endpoint at $O$ contributes zero since $b\omega=O(|x|^{-1/2})$ on the ray.
+Writing $\mathcal L=\partial_s^2+p\partial_s+q$, the chain rule gives
+\[
+ \frac{\mathcal LJ}{\omega(P)}=
+ \left[\frac{(m')^2}{m(1-m)}b+2x_P'm'\frac{\omega_m}{\omega}
+ +(x_P')^2\frac{\omega_x}{\omega}+x_P''+p x_P'\right]_{x=x_P}.
+\]
+The right side simplifies to
+\[
+ N=\frac{48(s^3+20s^2+32s-192)}{s(s+4)(s+6)(s+12)^2(s+16)}.
+\]
+All the identities so far are rational after logarithmic differentiation of
+the radicals. The ratio $N^2/(y_P^2T^2)$ equals $-192$. At $s=8$ we have
+$N>0$, $T<0$ and $y_P\in i\mathbb R_{>0}$, so $N/(y_PT)=8i\sqrt3$
+there and hence throughout the chosen germ. The factor $s+6$ in $p$ arises
+in pulling back by $m(s)$ at its critical point. Continuation from a regular
+disk gives the meromorphic identity across the apparent scalar singularity.
+\end{proof}
+
+\section{An exponential deformation of the logarithmic Abel integral}
+\label{sec:exponential-abel}
+
+The logarithm on the two-sheeted cover furnishes a parameter whose derivatives
+recover all its integral moments. The first two moments already occur in the
+restored physical connection. We will compute the exact scalar orders at every
+higher degree and test their compatibility with its unused quotient.
+
+Use $u=X-S$ in the polynomial cubic $Y^2=X(X-S)(X-S+64)$, and put
+\[
+ T^2=u+S,\qquad q^2=u(u+64),\qquad
+ r=\frac{u+32+q}{32},\qquad \ell=\log(-r),\qquad
+ \xi=\rho\,du=\frac{du}{2qT}.
+\]
+For the incoming ray $u<-S$ take $T\in i\mathbb R_{>0}$ and $q<0$.
+The two endpoints are $A$, at $u=-S$, and $P$, at $\eta=u=-4s^2$.
+Along this ray $\ell$ is real and $\ell_u=1/q$. Set
+\[
+ \Phi_j(z,s)=\int_{O_+}^{j}e^{z\ell}\xi,\qquad
+ F_n=\partial_z^n\Phi_P(0,s),\qquad H_n=\partial_z^n\Phi_A(0,s)
+ \quad(j=A,P).
+\]
+Here $O_+$ is the incoming infinity selected by these branches.
+In the Legendre coordinate the polynomial-sheet ordinate at $P$ has the
+opposite sign to $y_P$ above. Thus $J=-2\sqrt S\,F_0$.
+This recovers $sE_1/8=(i\sqrt3/12)F_0$, the polynomial-frame normalization.
+The integral converges for $\Re z<1/2$. On compact subsets of this half-plane,
+all parameter derivatives are dominated at infinity by an integrable
+power times a fixed power of $\log|u|$. At $A$, the local coordinate $T$
+gives $\xi=dT/q$ and makes the endpoint regular.
+
+\begin{theorem}[A telescoper at arbitrary complex weight]
+Write
+\[
+ D=S(S-64)\partial_S^2+(2S-64)\partial_S+\tfrac14,\qquad
+ h=-\frac{u(u+64)}{2(u+S)}.
+\]
+Holding $u$ fixed when applying $D$, one has the relative differential identity
+\[
+ (D-z^2)(e^{z\ell}\rho)
+   =\partial_u\left[e^{z\ell}\left(h\rho-\frac{z}{2T}\right)\right].
+ \tag{\ref{sec:exponential-abel}.1}
+\]
+\end{theorem}
+\begin{proof}
+The logarithmic derivatives are $\rho_S/\rho=-1/(2T^2)$ and
+$\rho_u/\rho=-1/(2T^2)-(u+32)/q^2$. Substitution gives
+$D\rho=\partial_u(h\rho)$. In differentiating the stated boundary expression,
+the coefficient of $z$ vanishes since $h\rho/q=-1/(4T^3)$ and
+$\partial_u[-1/(2T)]=1/(4T^3)$. The coefficient of $z^2$ is $-\rho$.
+\end{proof}
+
+For differentiating the marked endpoint, use the pullback of $D$ to the $s$-line,
+denoted by the same letter. With $\partial=d/ds$,
+\[
+ k=\frac{(S')^2}{S(S-64)},\qquad
+ M=\frac{(2S-64)S'}{S(S-64)}-\frac{S''}{S'},\qquad
+ D=k^{-1}(\partial^2+M\partial)+\tfrac14.
+\]
+Define the functions on the indicated finite radical cover
+\begin{align*}
+ A_0&=\frac{\rho(P)}{k}\,
+ \frac{48(s^3+20s^2+32s-192)}
+ {(s+4)(s+6)(s+12)(s+16)},\\
+ B_0&=\frac{1}{2k T(P)}\,
+ \frac{48(s^2+9s-12)}{s(s-4)(s+4)(s+12)(s+16)}.
+\end{align*}
+Here $A_0$ is an algebraic forcing coefficient, distinct from the endpoint $A$.
+
+\begin{proposition}[Moving and fixed endpoint recurrences]
+For $t_P=\ell(P)=2\log((s+\sqrt{s^2-16})/4)$,
+\[
+ (D-z^2)\Phi_P=e^{zt_P}(A_0+z B_0),\qquad (D-z^2)\Phi_A=0.
+\]
+Consequently, with negative subscripts interpreted as zero and all terms
+multiplied by a zero integer omitted,
+\begin{align*}
+ D H_n&=n(n-1)H_{n-2},\\
+ D F_n&=n(n-1)F_{n-2}+A_0 t_P^n+n B_0 t_P^{n-1}.
+\end{align*}
+\end{proposition}
+\begin{proof}
+For a general variable endpoint $u=\eta(s)$ whose lift is regular, the
+complete unweighted forcing $D\Phi_\eta(0)$ is
+\[
+ \frac{\rho(\eta)}{k}\left[
+ kh+2S'\eta'\frac{\rho_S}{\rho}
+ +(\eta')^2\frac{\rho_u}{\rho}+\eta''+M\eta'\right]_{u=\eta}.
+\]
+The weighted calculation changes this expression by an overall
+$e^{z\ell(\eta)}$ and adds to its bracketed forcing, after restoring the
+prefactors, the term
+\[
+ \frac{z e^{z\ell(\eta)}}{2kT(\eta)}
+ \left(\frac{(\eta')^2}{q(\eta)^2}-k\right).
+\]
+The second derivative of the moving endpoint contributes the first summand
+in parentheses. The telescoper supplies the second. The boundary term at
+infinity vanishes when $\Re z<1/2$. At $P$, direct substitution gives the
+two rational expressions above.
+At $A$, set $\eta=\varepsilon-S$ with fixed negative $\varepsilon$.
+The parenthesis is $O(\varepsilon)$ and $T=\sqrt{\varepsilon}$.
+The unweighted integral tends to its homogeneous half period.
+In the coordinate $T$ the integrand $e^{z\ell}dT/q$ and its first two
+parameter derivatives are holomorphic near the endpoint on regular
+parameter discs. Passage to the limit gives the asserted absolute equation.
+Differentiation in $z$ proves the recurrences.
+\end{proof}
+
+\section{Euler integrals, residues, and the odd half-period identity}
+\label{sec:moment-euler}
+For $s>4$ use
+\[
+ c=S/32-1,\quad t_0=\operatorname{arcosh}c,\quad h_0=e^{-t_0},
+ \quad t_P=\operatorname{arcosh}(s^2/8-1)>t_0.
+\]
+The first equality $t_P=2\operatorname{arcosh}(s/4)$ fixes its sign.
+For $j=A,P$ let $t_j=t_0,t_P$, respectively. Then
+\[
+ \Phi_j(z,s)=\frac{i}{8\sqrt2}
+ \int_{t_j}^{\infty}\frac{e^{zt}}{\sqrt{\cosh t-c}}\,dt.
+ \tag{\ref{sec:moment-euler}.1}
+\]
+Indeed $u=-32(\cosh t+1)$, $q=-32\sinh t$, $\ell=t$ and
+$T=i\sqrt{32}\sqrt{\cosh t-c}$. The reversal of limits fixes the factor $+i$.
+With $d=1/2-z$, $v_j=e^{t_0-t_j}$, the change of variable $y=e^{t_0-t}$
+gives
+\[
+ \Phi_j=\frac{i}{8}h_0^d\int_0^{v_j}
+ \frac{y^{d-1}\,dy}{\sqrt{(1-y)(1-h_0^2 y)}}.
+\]
+The standard Euler integral now gives two explicit evaluations,
+\begin{align*}
+ \Phi_A&=\frac{i}{8}h_0^d
+ B(d,\tfrac12)\,{}_2F_1(\tfrac12,d;d+\tfrac12;h_0^2),\\
+ \Phi_P&=\frac{i}{8d}e^{-dt_P}
+ F_1(d;\tfrac12,\tfrac12;d+1;v_P,h_0^2v_P).
+\end{align*}
+Here $F_1$ is Appell's first hypergeometric function. The Euler formulas
+also specify the branches used in these expressions.
+
+\begin{theorem}[Poles and residues in the weight]
+For each fixed $s>4$, $\Phi_A$ and $\Phi_P$ extend meromorphically to the
+entire $z$-plane. Their poles are simple, at $z=j+1/2$ for integers $j\ge0$,
+with respective common residue
+\[
+ -\frac{i}{8}P_j(c),
+\]
+where $P_j$ is the Legendre polynomial. The difference $\Phi_P-\Phi_A$ is entire.
+\end{theorem}
+\begin{proof}
+At large $t$ use the convergent generating function
+$(1-2c y+y^2)^{-1/2}=\sum_{j\ge0}P_j(c)y^j$, with $y=e^{-t}$.
+Subtracting any fixed number of terms from the integrand of
+(\ref{sec:moment-euler}.1) continues the integral across that many poles.
+Its finite-endpoint portion is entire in $z$. Termwise integration for
+$t_P>t_0$ gives the absolutely convergent representation
+\[
+ \Phi_P=\frac{i}{8}\sum_{j\ge0}
+ \frac{P_j(c)e^{-(j+d)t_P}}{j+d}.
+\]
+Positivity and nonvanishing follow by multiplying the two binomial
+series for $(1-h_0 y)^{-1/2}(1-y/h_0)^{-1/2}$.
+For $z$ real with $d>0$ the absolute remainder after the terms $j<N$ is at most
+\[
+ \frac{e^{-d t_P}}{8(N+d)}
+ \frac{e^{-N(t_P-t_0)}}{1-e^{-(t_P-t_0)}}.
+\]
+Indeed $0<P_j(c)\le e^{jt_0}$, since the coefficient convolution of the two
+binomial series without their powers of $h_0$ equals one. Subtraction of
+the two finite-ended arcs leaves a compact integral, entire in the weight.
+\end{proof}
+
+\begin{theorem}[All odd logarithmic half periods]
+For $|\Re z|<1/2$, with meromorphic continuation in $z$, one has
+\[
+ \Phi_A(z,s)-\Phi_A(-z,s)=
+ \frac{i\pi}{8}\tan(\pi z)\,
+ {}_2F_1\!\left(\tfrac12-z,\tfrac12+z;1;1-S/64\right).
+\]
+\end{theorem}
+\begin{proof}
+The difference solves $(D-z^2)u=0$. Both exponents of this equation at
+$S=64$ are zero. Its bounded solution is a multiple of the displayed
+hypergeometric solution normalized to one there, by its Frobenius
+recurrence and the repeated zero exponent. As $t_0\downarrow0$, the
+difference integral tends to
+\[
+ \frac{i}{8}\int_0^\infty\frac{\sinh(zt)}{\sinh(t/2)}\,dt
+ =\frac{i}{8}\sum_{j\ge0}
+ \left(\frac{1}{j+1/2-z}-\frac{1}{j+1/2+z}\right)
+ =\frac{i\pi}{8}\tan(\pi z).
+\]
+For dominated convergence translate $t=t_0+x$; near $x=0$ the integrand
+is bounded by a constant times $1+x^{-1/2}$, and its large-$x$ tail decreases
+exponentially on compact subsets of the indicated strip. The series follows
+by geometric expansion, and the last equality follows from the partial
+fraction expansion of the cotangent or the digamma reflection formula.
+\end{proof}
+
+The coefficient of $z$ recovers $H_1=\pi iK(m)/\sqrt S$ by Pfaff's
+transformation. The cubic coefficient gives, on writing
+$G(z)={}_2F_1(1/2-z,1/2+z;1;1-S/64)$,
+\[
+ H_3=\frac{i\pi^4}{8}G(0)+\frac{3i\pi^2}{16}G''(0).
+\]
+The nearest pole at $z=1/2$ has residue $-i/8$ at either endpoint.
+For every fixed $1/2<R<3/2$, Cauchy's estimate on the pole-subtracted
+function therefore yields
+$\partial_z^n\Phi_j(0)=n!\{i2^n/4+O_{s,R}(R^{-n})\}$.
+The residue sequence and the moment growth follow from the same analytic
+continuation.
+
+\section{Minimal scalar equations at every logarithmic degree}
+\label{sec:moment-orders}
+
+Let $K$ be the function field of a connected finite cover of the $s$-line
+containing the algebraic branches in $A_0,B_0,t_P'$ and in the four-state
+frame. Enlarge the puncture set to obtain a smooth unramified base.
+The constant field is $\mathbb C$. A scalar order means the least order
+of a homogeneous linear differential equation over $K$ annihilating the
+given multivalued function. The following results continue to hold after
+any further finite algebraic extension of $K$.
+
+\begin{theorem}[Absolute cyclicity and invariant subspaces]
+For $a\ge1$ let $V_a=\ker D^a$, analytically continued on the base. It
+has dimension $2a$. Its only monodromy-invariant complex subspaces are
+$V_0=0,V_1,\ldots,V_a$. In particular the scalar order of $H_n$ is
+$2\lfloor n/2\rfloor+2$.
+\end{theorem}
+\begin{proof}
+The map $D$ sends $V_a$ onto $V_{a-1}$ with kernel $V_1$, by local
+existence for the inhomogeneous scalar equation at a regular point.
+The local system $V_1$ has irreducible elliptic monodromy on every finite
+base cover. Indeed, the two distinct elliptic parabolic fixed lines at $4$
+and $-12$ are preserved respectively by powers of those meridians, yielding
+two nontrivial unipotents with distinct fixed lines. Multiplying by the
+finite algebraic period-frame factors leaves this irreducibility unchanged.
+It follows successively that all composition factors of $V_a$ have dimension
+two and every invariant subspace has even dimension.
+
+At $S=\infty$, the Euler formula and $h_0\sim16/S$ give a convergent local
+expression for $\Phi_A$ equal to $S^{z-1/2}$ times an analytic function of
+$(S^{-1},z)$ which is nonzero at $(0,0)$. The leading coefficient at $z=0$
+is $i\pi/2$. Thus $H_n$ has a nonzero top logarithm $(\log S)^n$ times an
+algebraic power. A positive power of the meridian removes the sign and
+translates this logarithm by a nonzero constant, also on a ramified finite
+base. In particular a single meridian acting on $H_{2a-1}\in V_a$
+produces $2a$ independent successive finite differences. The meridian
+therefore has a single unipotent Jordan block on $V_a$. Such a block has
+only one invariant subspace of each dimension, as follows by identifying
+it with multiplication by $1+t$ on $\mathbb C[t]/(t^{2a})$.
+The subspaces $V_j$ already exhibit every possible even dimension.
+Finally, for $a=\lfloor n/2\rfloor+1$ the recurrence gives
+$D^{a-1}H_n=n!H_{n\bmod2}\ne0$; nonvanishing at $s>4$ follows from the
+positive real integrand after division by $i$. Hence the orbit of $H_n$
+spans $V_a$. An order-$d$ rational equation has a continuation span of
+dimension at most $d$, while $D^a$ supplies order $2a$.
+\end{proof}
+
+\begin{theorem}[Exact order of the marked moments]
+Write $a=\lfloor n/2\rfloor+1$. The marked moment $F_n$ has scalar order
+\[
+ \boxed{2a+n+1}.
+\]
+The first six orders, beginning at $n=0$, are $3,4,7,8,11,12$.
+For the whole weight family over $K(z)$ the exact order is three.
+\end{theorem}
+\begin{proof}
+Repeated use of the marked recurrence gives $D^a F_n=Q_n(t_P)$ for some
+$Q_n\in K[t]$. Its coefficient of $t^n$ is $D^{a-1}A_0$. Indeed every
+differentiation of $t_P$ lowers the degree, and the $F_{n-2}$ contribution
+has terminal degree at most $n-2$. This leading coefficient is nonzero for
+every $n$. The explicit $A_0$ is a nonzero algebraic function, and an
+algebraic element in $\ker D^j$ would become a one-dimensional invariant
+line after passage to a finite cover. The absolute theorem excludes such
+a line. This also covers the case $a=1$ directly.
+
+The polynomial $Q_n(t_P)$ has scalar order $n+1$. Its derivatives belong to
+the $K$-space generated by $1,t_P,\ldots,t_P^n$. For the lower bound, the
+nonconstant algebraic function $e^{t_P}$ has a zero or pole on the complete
+cover, hence has a loop translating $t_P$ by a nonzero multiple of $2\pi i$.
+This proves transcendence of $t_P$ over $K$ and yields $n+1$ independent
+finite differences of $Q_n(t_P)$, whose distinct degrees have nonzero leading
+coefficients. Composing a rational annihilator of $Q_n(t_P)$ with $D^a$
+gives the upper bound for $F_n$.
+
+For the remaining lower bound use the restored meridians in their marked
+character-first frame. The commutator $\gamma=[M_{-12},M_0]$ is a pure
+translation
+\[
+ \gamma=\begin{pmatrix}I_2&0\\ X&I_2\end{pmatrix},\qquad
+ X=\begin{pmatrix}2&8\\-2&-8\end{pmatrix}.
+\]
+The matrix is written in the integral comparison basis. The second column
+translates the unweighted Abel lift by a nonzero elliptic period. The first
+column translates the logarithmically weighted lift by a nonzero elliptic
+period. Subtracting the homogeneous weighted half period $H_1$ in that
+lift has no effect for this loop, since the elliptic block is the identity.
+A positive power closes every finite coefficient cover and still has two
+nonzero columns. Its Kummer block is the identity, fixing the algebraic
+sheets and $t_P$ on this cover. Write $\Delta=\gamma^j-I$ for such a power.
+The marked recurrence gives
+\[
+ \Delta F_n\in V_a,\qquad D^{a-1}\Delta F_n=n!\Delta F_{n\bmod2}\ne0.
+\]
+The invariant-subspace theorem now places all of $V_a$ in the continuation
+span of $F_n$. Meanwhile applying the rational operator $D^a$ to this span
+gives the span of the translates of $Q_n(t_P)$, of dimension $n+1$.
+Rank-nullity proves the lower bound $2a+n+1$.
+
+Finally, at arbitrary weight set $C=A_0+z B_0$. A third-order operator over
+$K(z)$ is
+\[
+ \left[\partial-z t_P'-C'/C\right](D-z^2).
+\]
+If an order at most two annihilated $\Phi_P$ over $K(z)$, multiply through
+by a common denominator in $z$ and divide out the common power of $z$ in
+all its coefficients. Its nonzero reduction at $z=0$ would annihilate the
+analytic specialization $F_0$, contradicting its exact order three. This
+is a statement with $z$ an indeterminate; special constant values can
+require a separate specialization argument.
+\end{proof}
+
+\begin{corollary}[An obstruction in the original eleven-state connection]
+For every $n\ge2$ the minimal system of the marked moment $F_n$ cannot
+occur as a subquotient of the restored rank-eleven connection on any common
+finite algebraic coefficient cover.
+\end{corollary}
+\begin{proof}
+With indices starting at zero, the rows
+$J=(0,2,3,4,6,7,8)$ have zero entries in the columns $(1,5,9,10)$ and
+define the rank-seven quotient. The monic least common denominator of
+its $7\times7$ rational connection is
+$s^2(s-1)(s+1)(s-9)(s+9)$. It therefore extends holomorphically at
+$s=-12$ and has trivial local monodromy there, as do all its subquotients.
+In contrast the marked elliptic constituent at $-12$ has matrix
+$\left(\begin{smallmatrix}3&2\\-2&-1\end{smallmatrix}\right)$,
+a nonidentity unipotent of infinite order on every finite base cover.
+The rank-four submodule has one copy of the marked elliptic constituent
+and two rank-one character constituents. Thus the full eleven-state
+system has exactly one copy. The continuation span of $F_n$ contains
+$V_a$ with $a\ge2$ elliptic constituents. Multiplicity in a composition
+series cannot increase under passage to a subquotient. In particular
+the numerical rank seven shared by $F_2$ and the complementary quotient
+does not identify their differential equations.
+\end{proof}
+
+\section{Integral braid formulas for every polynomial weight}
+Put $d=\ell/(2\pi i)$ and form the column with entries
+$\binom{d}{j}\xi$ for $0\le j\le N$. In the distinguished-arc
+convention, the sheet actions at $A,B,C,P$ multiply this column by
+integer matrices. At $A$ the action is $-I$. At the marked endpoint
+$P$ it is $I$. At $B$ and $C$ it respectively sends a polynomial $f(d)$
+times $\xi$ to $-f(-1-d)\xi$ and $-f(-d)\xi$. For the $j$th rows these
+reflections have coefficients
+\[
+ (R_B)_{jk}=-(-1)^j\binom{j}{k},\qquad
+ (R_C)_{jk}=-(-1)^j\binom{j-1}{j-k}\quad(j\ge1,\ 0\le k\le j).
+\]
+The diagonal at $j=k=0$ is $-1$ for both reflections; entries above
+the diagonal are zero. The formulas follow from Vandermonde's identity.
+Their product $R_C R_B$ replaces $d$ by $d+1$. Pascal's identity makes
+this matrix lower bidiagonal with unit diagonal and first subdiagonal.
+
+At an adjacent positive half twist with old right label $j$, the block
+on the two ordered arc vectors is
+$\left(\begin{smallmatrix}I-R_j&R_j\\I&0\end{smallmatrix}\right)$.
+This follows by deforming the old left arc around the old right label;
+the vanishing small arc contributes zero because the integrands are
+locally integrable at finite branch values. These formulas give
+compatible integral braid actions at all finite degrees on the free
+module of distinguished arc symbols. Determining a discrete Betti lattice
+after evaluating every higher period requires control of the periods'
+relations. The rank-three and rank-four identifications provide that
+comparison in degrees zero and one.
+
+\section{Good-prime curvature of the marked extensions}
+\label{sec:moment-curvature}
+For all sufficiently large primes of good reduction the rank-three
+connection has generic $p$-curvature of nilpotence index two. The
+rank-four connection has nilpotence index at most three. Here the generic
+calculation takes place over the differential function field in
+characteristic $p$; a specialization at a regular point can lower the
+rank. We give a construction which exhibits the single logarithm that
+accounts for the rank-three bound.
+
+\begin{proof}
+Work over characteristic $p>2$, write $h=(p-1)/2$ and
+$f=x(x-1)(x-m)$. On $y^2=f$ let
+$f^h=\sum c_j(m)x^j$, and set $H=c_{p-1}$. Up to $(-1)^h$ this is
+the nonzero Hasse polynomial $\sum_{j=0}^h\binom hj^2m^j$.
+Its coefficient recurrence gives $L_m H=0$; its value at zero is a
+unit. Put
+\[
+ U=\sum_{j\ne p-1}\frac{c_j(m)x^{j+1}}{j+1},\qquad
+ g=\frac{x(x-1)}{2(x-m)} .
+\]
+All denominators in $U$ are units since $\deg_x f^h=3h<2p-1$.
+The cubic telescoper gives $L_m f^h=\partial_x(gf^h)$ after multiplying
+by the horizontal element $y^p$. Consequently
+$\partial_x(L_m U-gf^h)=0$. This polynomial has zero constant term and
+degree less than $2p$. Its sole possible power is $x^p$, and its
+coefficient equals $-[x^p](g f^h)$ because $U$ omits that power.
+The latter coefficient has $m$-degree at most $h-1$, from
+$g f^h=x^{h+1}(x-1)^{h+1}(x-m)^{h-1}/2$. On polynomials of degree at most
+$h-1$, the operator $L_m$ is triangular with nonzero diagonal
+$-(j+1/2)^2$. There is a unique polynomial $V$, of degree at most
+$h-1$, with $L_m V=[x^p](gf^h)$.
+
+In a formal logarithmic extension put
+\[
+ G=y^{-p}\left(U+x^p V+x^p H\log x\right).
+\]
+Direct differentiation gives $\partial_xG=1/y$ and $L_mG=g/y$.
+Specializing to the marked point and using the moving-endpoint rule
+therefore produces a lift of the reduced original scalar equation.
+Its nonalgebraic part is $C H(m)\log x_P$ with the horizontal factor
+$C=(x_P/y_P)^p$. Constant factors and rational gauge changes recover
+the original coordinates. In the companion realization the logarithmic
+coefficient vector is a horizontal Hasse period. The $p$-curvature
+on this extension maps its new generator into that line: equivalently,
+subtract the rational part of $G(P)$ by a shear. In the resulting
+basis the off-diagonal coupling of the new constant character is a
+scalar multiple of the horizontal Hasse vector, which is annihilated
+by $p$-curvature. All assertions can be made on the separable finite
+cover trivializing the algebraic characters; the identities descend.
+
+For the elliptic block the same Hasse vector spans a horizontal line.
+The determinant module has a horizontal rational Wronskian proportional
+to $1/[m(1-m)]$, so the rank-one quotient is also trivial and the image
+of $p$-curvature is in the Hasse line. This proves square-zero curvature
+for the complete rank-three block. The curvature on the elliptic block
+is generically nonzero. Reduction of order would require a rational
+primitive of $dm/[m(1-m)H(m)^2]$ for a second independent horizontal
+solution when curvature vanishes (Cartier descent, or the direct
+rank-one extension criterion). That form has nonzero residue at $m=0$;
+the derivative of a rational function has zero residue. On fixed
+finite covers the residue remains nonzero for all sufficiently large
+good primes, since ramification indices are then prime to $p$. Finally
+the fourth state adds an algebraic character quotient whose curvature
+vanishes. Its $p$-curvature maps into the rank-three submodule, on
+which its square vanishes. This proves the cube-zero bound.
+\end{proof}
+
+\section{A reproducible weight-family specialization}
+At $s=8$ one has $S=160$, $c=4$, $h_0=4-\sqrt{15}$ and
+$g=e^{-t_P}=7-4\sqrt3$. The following values have been rounded for display.
+The listed scalar orders follow from the preceding proof for the full
+functions on the family.
+\[
+\begin{array}{c|r|r|r}
+ n & H_n\text{ order} & F_n\text{ order} & F_n(8)/i\\ \hline
+0&2&3&0.07593669169\\
+1&2&4&0.33913791223\\
+2&4&7&1.80194583300\\
+3&4&8&11.79528634078\\
+4&6&11&96.15292305502\\
+5&6&12&962.60949872111
+\end{array}
+\]
+A 720-bit ball calculation used the first 190 terms of the Legendre
+expansion. Integration of each $t^n e^{-a t}$ term from $t_P$ to infinity
+gives $e^{-a t_P} C_n(a)$, where
+$C_n(a)=\sum_{r=0}^n n!\,t_P^{n-r}/[(n-r)!a^{r+1}]$.
+All omitted terms in $F_n/i$ are positive and their sum is at most
+\[
+ \frac{g^{1/2}(g/h_0)^{190}}{8(1-g/h_0)}\, C_n(190+1/2).
+\]
+The resulting ball radius is below $2^{-135}$ for each $n=0,\ldots,5$.
+For $z=-1/4,0,1/4$, the complex-weight integral evaluated on the real
+slice and divided by $i$ gives, respectively,
+$0.02717101961$, $0.07593669169$, $0.27905182654$ at $P$, and
+$0.06404127590$, $0.14052524497$, $0.39239527422$ at $A$.
+Independent complex ball quadrature of the Euler integrals gives
+overlapping enclosures with real radii below $2^{-175}$. To regularize
+the integration on $[0,1]$ one can use $y=(g/h_0)v^4$ for $P$ and
+$y=(1-v^2)^4$ for $A$. At those three weights all remaining endpoint
+powers are nonnegative integers. The radius of the independently evaluated
+odd reflection defect at $z=1/4$ is below $2^{-600}$ and the ball contains
+zero. These bounds concern the stated evaluations and the fixed value
+$s=8$.

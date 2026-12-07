@@ -1,0 +1,294 @@
+\section{The integral lattice of all parabolic extensions}
+\label{sec:integral-parabolic}
+
+The known mixed columns specify one physical extension. We compute the surrounding
+group of integral extension classes and the effect of changing the Kummer lattice
+by an arbitrary index. In particular the index-two repair has an effect on which
+elliptic--character classes admit a lift.
+
+Let $H=\mathbb Z^2$ be the marked absolute elliptic lattice, and put
+$K_m=\mathbb Z(m e_1)\oplus\mathbb Z e_2$ in the marked Kummer lattice, $m\geq1$.
+Write $E_i$ and $K_{m,i}$ for the two diagonal meridians, in the order
+$4,0,-4,-12,-16,\infty$. The coefficient module is
+$L_m=\operatorname{Hom}(K_m,H)$ with action
+$g_i(S)=E_i S K_{m,i}^{-1}$.
+We use the integral parabolic group
+\[
+ H^1_{\rm par}(L_m)=
+ \ker\bigl(H^1(U,L_m)\longrightarrow
+                       \textstyle\bigoplus_i H^1(\langle \gamma_i\rangle,L_m)\bigr),
+\]
+where $\gamma_i$ denotes the corresponding peripheral loop in $\pi_1(U)$.
+Thus a mixed block $X_i$ is locally split exactly when
+$X_i=E_i S_i-S_i K_{m,i}$ for an integral $S_i$. At the zero-meridian
+$K_{m,0}=-I$ and $\det(E_0+I)=4$. A single integral change of lift
+therefore puts each parabolic class uniquely in the form $X_0=0$.
+This gives a torsion-free model of the group as a lattice of mixed columns.
+
+\begin{theorem}[All Kummer indices]
+\label{thm:all-kummer-indices}
+Use the seven meridian parameters with $a=(X_4)_{21}$,
+$(b,c)^t=X_{-4}e_2$, $(d,e)$ the bottom row of $X_{-12}$ and
+$(f,g)$ the bottom row of $X_{-16}$, in the $K_m$ basis. Set
+\[
+ A=a/2,\quad D=d/2,\quad F=f/4,\qquad
+ B=b/2,\quad C=e/2,\quad G=g/4,\quad Z=(c-e)/4.
+\]
+All seven coordinates are integers. In these coordinates $H^1_{\rm par}(L_m)$
+is the following subgroup of $\mathbb Z^7$:
+\[
+ \begin{cases}
+ G\equiv Z\pmod2,&m\text{ odd},\\
+ \mathbb Z^7,&m\equiv2\pmod4,\\
+ A\equiv D\pmod2,&4\mid m .
+ \end{cases}
+\]
+The middle case allows every integral seven-tuple. The pure $\chi_5$ parabolic
+group is freely parametrized by $(B,C,G,Z)$.
+\end{theorem}
+
+\begin{proof}
+At $4$ write $v=(X_4)_{11}$. For the finite punctures the local image conditions
+over $\mathbb Q$ and the global product relation force the columns
+\[
+ \begin{array}{c|c|c}
+     &X_i e_1&X_i e_2\\ \hline
+ 4&(v,a)&(b-e+g/2,0)\\
+ 0&(0,0)&(0,0)\\
+ -4&(mb/2,mc/2)&(b,c)\\
+ -12&(-d,d)&(-e,e)\\
+ -16&(-f/2,f)&(-g/2,g)
+ \end{array}
+\]
+where the ordered pairs are columns. Here the first basis vector means the
+generator $m e_1$ of $K_m$. To see where the first entries at $4$ come from,
+temporarily give both of them independent names. Invert the ordered product of
+the five finite block meridians. Its second mixed column has first entry zero
+precisely when $(X_4)_{12}=b-e+g/2$. Its remaining mixed entries can be written
+in terms of $k=2b+c-e+g$. At infinity
+\[
+ E_\infty=\begin{pmatrix}1&0\\-4&1\end{pmatrix},\qquad
+ K_{m,\infty}=\begin{pmatrix}1&0\\-m&1\end{pmatrix},
+\]
+so the first entry of its first mixed column must equal $-mk/4$.
+This determines $v$ and gives
+\[
+ v=d-f/2+m(-c-3e+g)/4,\quad
+ X_\infty=\begin{pmatrix}-mk/4&0\\
+ a+mb+mc/2-d+f&k\end{pmatrix}.
+\]
+Conversely these assignments meet the rational local conditions and the product
+relation, so the seven parameters are independent over $\mathbb Q$.
+
+At $-4$ the image of the local Sylvester map consists exactly of
+$(m h,2h)$ with $h\in\mathbb Z^2$, so $b,c$ are even. At $-12$ its
+columns lie in $2\mathbb Z(-1,1)^t$ and at $-16$ they lie in
+$2\mathbb Z(-1,2)^t$, imposing $2\mid d,e$ and $4\mid f,g$.
+The infinity equation for $S=(s_{ij})$ is
+\[
+ E_\infty S-SK_{m,\infty}=
+ \begin{pmatrix}m s_{12}&0\\-4s_{11}+m s_{22}&-4s_{12}\end{pmatrix}.
+\]
+Hence $4\mid k$, giving $c\equiv e\pmod4$. Its bottom-left entry is
+required to be divisible by $\gcd(4,m)$, and this is sufficient.
+At $4$ the images of $E_4+I$ and $E_4-I$ are
+$2\mathbb Z^2$ and $2\mathbb Z e_1$, respectively. The second column already
+obeys its condition. The first requires $a,v$ even. Replacing the parameters
+by the seven integer coordinates gives
+\[
+ v=2D-2F+m(-2C-Z+G),\qquad
+ (X_\infty)_{21}=2A-2D+4F+m(2B+C+2Z).
+\]
+The two residual tests are exactly the stated alternatives. The same local
+calculation on the second column alone has no residual test on $(B,C,G,Z)$.
+\end{proof}
+
+\begin{corollary}[The restriction map and the physical divisor]
+The restriction $H^1_{\rm par}(L_m)\to H^1_{\rm par}(H\otimes\chi_5)$
+has cokernel $\mathbb Z/2$ for odd $m$ and is surjective for even $m$.
+Its kernel has rank three. The image of the natural first-character group
+$H^1_{\rm par}(H\otimes\chi_1)$ has index two in that kernel when
+$4\nmid m$, and index one when $4\mid m$. Pullback from $K_1$ to
+$K_m$ has index $m^3$ if $m$ is odd or divisible by four, and $2m^3$
+if $m\equiv2\pmod4$.
+\end{corollary}
+\begin{proof}
+Restriction forgets $(A,D,F)$. For the first character alone the
+infinity equation gives $A\equiv D\pmod2$, since the term $m s_{22}$
+is absent. Pullback scales $(A,D,F)$ by $m$ and fixes the last four
+coordinates, giving determinant $m^3$ between the ambient coordinate
+spaces. Their lattice indices are those of Theorem~\ref{thm:all-kummer-indices}.
+\end{proof}
+
+The physical class has coordinates
+\[
+ (-m/2,-m/2,-3m/2,0,-2,-4,2).
+\]
+It is integrally parabolic precisely for even $m$, is primitive for
+$m\equiv2\pmod4$, and is exactly twice a primitive class for $4\mid m$.
+In the last case its half obeys $A=D$ and has $C=-1$. This classification
+exhibits an infinite family of integral lattices carrying the same rational
+four-state local system.
+
+\section{Intersection forms and the K3 period lattice}
+\label{sec:parabolic-intersection}
+
+For the twisted elliptic character $H\otimes\chi_i$ put
+$W=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$,
+and let $g_i$ denote its integral rank-two action. If $u$ is a parabolic
+cocycle, write $u_i=X_i\chi_i^{-1}$ for its usual cocycle entries and
+write $u_i=(g_i-I)h_i$. Set $P_i=g_1\cdots g_{i-1}$ and
+$U_i=\sum_{j<i}P_j u_j$. In one choice of the common orientation,
+the pairing with another cocycle $z$ has the form
+\begin{equation}
+ \mathcal B(u,z)=\sum_i U_i^t W P_i z_i-\sum_i h_i^t W z_i .
+ \label{eq:relative-bar-cup}
+\end{equation}
+Indeed, the group bar chain $\sum_i[g_1\cdots g_{i-1}\mid g_i]$
+has boundary the sum of the six oriented peripheral chains. Evaluation of
+the equivariant cup product gives the first sum, and the relative boundary
+correction gives the second. If $h_i$ changes by a fixed vector its pairing
+with $(g_i-I)z'_i$ is zero. If $u$ is a global coboundary with primitive
+$h$, the first sum reduces to $\sum h^tWz_i$, using
+$\sum P_i z_i=0$. The formula therefore descends to parabolic cohomology.
+The two alternating signs, from degree one and from the fiber form, give
+a symmetric pairing.
+
+\begin{proposition}[Explicit character lattices]
+In the integral basis $(B,C,G,Z)$ of Theorem~\ref{thm:all-kummer-indices},
+the $\chi_5$ Gram matrix is
+\[
+ Q_5=\begin{pmatrix}
+ -2&4&-2&0\\4&8&-2&8\\-2&-2&0&-4\\0&8&-4&4
+ \end{pmatrix}.
+\]
+It is integrally isometric to $\langle-2,2,-2,4\rangle$. In the
+$\chi_1$ basis $(D,F,(A-D)/2)$, the Gram matrix is
+\[
+ Q_1=\begin{pmatrix}0&2&0\\2&-2&0\\0&0&-4\end{pmatrix}
+ \simeq\langle-2,2,-4\rangle .
+\]
+The two discriminant groups are
+$(\mathbb Z/2)^3\oplus\mathbb Z/4$ and
+$(\mathbb Z/2)^2\oplus\mathbb Z/4$.
+\end{proposition}
+\begin{proof}
+Insert the mixed columns of each coordinate vector in
+\eqref{eq:relative-bar-cup}. The integral change taking $Q_5$ to the
+displayed diagonal form has columns
+$(-1,0,0,0),(1,0,-1,0),(-1,1,3,0),(0,-2,-4,1)$.
+For $Q_1$ use columns $(0,-1,0),(-1,-1,0),(0,0,1)$.
+Both changes have determinant of absolute value one.
+\end{proof}
+
+The invariant pairing obtained on $L_m$ by evaluating both maps at
+$e_2$ induces $Q_5$ after restriction. Its radical on parabolic cohomology
+is exactly the rank-three restriction kernel. Its nondegenerate quotient has
+absolute discriminant $128$ for odd $m$ and $32$ for even $m$. These are
+the discriminants of the corresponding sublattices of the $\chi_5$ group.
+
+\begin{theorem}[Transcendental lattice of the character twist]
+\label{thm:trans-lattice}
+For the $\chi_5$ quadratic twist of the polynomial elliptic surface over
+the original $s$-line, assume its geometric Picard number is $19$, as established
+by the reduction calculation for this twist. Its transcendental lattice is
+\[
+     T\simeq\langle 2,4,-4\rangle .
+\]
+Inside the rank-four parabolic lattice the direct sum of the algebraic line
+and its integral orthogonal complement has index two.
+\end{theorem}
+\begin{proof}
+The primitive physical half-class is $v=(0,-1,-2,1)$ in $(B,C,G,Z)$.
+Its square is $4$ and $v^t Q_5=(0,4,-2,4)$. In the geometric Abel normalization
+the full absolute periods are twice $(K,iK_c)$, while the physical mixed
+columns in units of $2\pi/\sqrt3$ are $-2$ times the Abel displacements in
+the half-period basis. Twisting by the sign of the marked point changes
+the relative generator into a single-valued section and the homogeneous
+blocks into $E_i\chi_i$. Thus its ordinary Abel cocycle represents
+$-[X_{\rm phys}]/4$ rationally. The subtraction of the zero-meridian
+lift is a rational coboundary in the full-period basis. Consequently
+$v$ spans the algebraic line determined by the section (with this
+choice of signs, $v$ is the class of its negative double).
+
+For a relatively minimal elliptic surface with section, the parabolic
+lattice modulo torsion identifies with the orthogonal complement of
+the section and the fiber components in $H^2$. In particular its
+transcendental lattice is the orthogonal complement of the algebraic
+parabolic part inside the integral parabolic lattice
+[Doran--Kostiuk, \emph{Geometric Variations of Local Systems and Elliptic
+Surfaces}, Prop.~2, arXiv:1911.00402]. For this K3 the trivial
+lattice has rank $18$ and the algebraic parabolic part has rank one.
+The intersection form is the negative of the above bar convention:
+a nonzero algebraic parabolic class has negative square by the Hodge
+index theorem, and $v^2=4$ fixes the sign. A basis of $v^\perp$
+in the four coordinates is
+\[
+ (1,0,0,0),\qquad (0,-1,-2,0),\qquad (0,0,2,1).
+\]
+It has Gram matrix
+$\left(\begin{smallmatrix}-2&0&-4\\0&0&4\\-4&4&-12\end{smallmatrix}\right)$
+for $\mathcal B$. Adding a multiple of the first vector splits off
+$\langle-2\rangle$ and leaves $\left(\begin{smallmatrix}0&4\\4&-4\end{smallmatrix}\right)$,
+which diagonalizes integrally to $\langle4,-4\rangle$. Reversing
+sign gives the claimed surface lattice. Adjoining $v$ to the three
+basis vectors has determinant of absolute value two.
+\end{proof}
+
+\subsection{Arithmetic of the ambient period domain}
+
+\begin{proposition}
+The effective orientation-preserving arithmetic group of the full
+lattice $T$ on its type-IV domain is the Fricke extension
+$\Gamma^0(2)^+$, where $\Gamma^0(2)$ means even upper-right entry.
+It has one cusp and every primitive isotropic vector of $T$ has
+divisibility four.
+\end{proposition}
+\begin{proof}
+Model the ternary lattice with the traceless matrices
+\[
+ X=\begin{pmatrix}x&2u\\v&-x\end{pmatrix},
+ \quad u=y+z,\ v=y-z,\qquad
+ -2\det X=2x^2+4y^2-4z^2.
+\]
+Over $\mathbb Q$, conjugation identifies
+$\operatorname{PGL}_2$ with the special orthogonal group of the split
+ternary form. The integral normalizer preserves the unital order
+generated by the lattice, which is
+\[
+ R=\left\{\begin{pmatrix}a&2u\\v&d\end{pmatrix}:
+             a\equiv d\pmod2,\quad u\equiv v\pmod2\right\}.
+\]
+Indeed, adjoining $I$ to the traceless lattice gives these generators
+additively, and direct multiplication gives closure. The traceless
+part of $R$ recovers the original lattice. The only $R$-stable
+lattices in $\mathbb Q^2$ up to homothety are
+$\Lambda_0=\mathbb Z^2$ and $\Lambda_1=2\mathbb Ze_1+\mathbb Z e_2$.
+To see this, normalize a stable lattice to a primitive sublattice of
+$\mathbb Z^2$. At an odd prime the reduction of $R$ is the full matrix
+ring and fixes no line. Thus the index is a power of two. At two,
+the reduction of $R$ on $\Lambda_0$ fixes only the line $\bar e_2$.
+A proper stable sublattice is therefore contained in $\Lambda_1$.
+On $\Lambda_1/2\Lambda_1$ the only stable line is generated by the image
+of $2e_1$. A further proper sublattice would lie inside $2\Lambda_0$,
+contradicting primitivity.
+
+A normalizing element therefore fixes or swaps the two lattice classes.
+The orientation-preserving stabilizer of the ordered pair in this
+conjugation model consists of matrices in $\operatorname{SL}_2(\mathbb Z)$
+with even upper-right entry, up to sign. Direct multiplication gives
+preservation of $R$ by these matrices. The element
+$\left(\begin{smallmatrix}0&2\\-1&0\end{smallmatrix}\right)$ swaps the two
+classes and normalizes $R$. This identifies the group in positive
+determinant; quotienting the full domain-preserving orthogonal group by
+the ineffective scalar $-I$ yields the same action. The two cusp orbits
+of $\Gamma^0(2)$ are exchanged by this Fricke element. They may also be
+seen by completing a primitive vector to an integral basis with
+prescribed top-right parity. For a primitive isotropic $(x,y,z)$,
+$x^2=2(z^2-y^2)$ forces $x$ even and $y,z$ odd, and then $4\mid x$.
+The divisibility equals $\gcd(2x,4y,4z)=4$.
+\end{proof}
+
+This group describes the arithmetic symmetries of the period lattice.
+Determining a period point, or the image of a separately specified
+deforming family in this group, requires additional data.

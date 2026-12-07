@@ -1,0 +1,152 @@
+\section{A Kummer partner, two elliptic quotients and a genus-two curve}
+\label{sec:kummer-partner}
+
+Let $X$ denote the K3 surface on the double cover $u^2=-3s(s+4)$ and
+$Y$ the K3 of the quadratic twist over the original line. The following
+results concern these smooth complex surfaces and their integral Hodge
+structures. They do not require an algebraic equation for the period point.
+
+\begin{theorem}
+There is a rational map $X\dashrightarrow Y$ of degree two, and
+\[
+ T(Y)=\langle 2,4,-4\rangle,\qquad
+ T(X)\simeq T(Y)(2)=\langle 4,8,-8\rangle
+\]
+as integral Hodge lattices in the latter identification. The surface $X$
+is Kummer. The twist $Y$ is not Kummer and admits a Shioda--Inose
+structure with associated Kummer surface isomorphic to $X$.
+\end{theorem}
+\begin{proof}
+The involution $(s,u,X_E,Y_E)\mapsto(s,-u,X_E,-Y_E)$ has invariant
+function field equal to the field of the twist, as seen from
+$X_d=u^2X_E$, $Y_d=u^3Y_E$. The resulting rational map pulls back
+$T(Y)(2)$ to a sublattice of $T(X)$; exceptional classes in a resolution
+are algebraic, and the intersection pairing on pullbacks multiplies by
+the degree. The source and target lattices have rank three and absolute
+determinant $2^3\cdot32=256$ and $256$, respectively. Their index is one.
+
+Use the wedge pairing on $\bigwedge^2\mathbb Z^4\simeq U^3$, normalized
+by $e_{1234}=1$, and write $e_{ij}=e_i\wedge e_j$. A primitive embedding
+of $T(Y)$ has basis
+\[
+ t_1=e_{12}+e_{34},\quad t_2=e_{13}-2e_{24},\quad
+ t_3=e_{14}-2e_{23}.
+\]
+The three vectors have the displayed diagonal Gram matrix. Each is
+primitive in its own pair of complementary coordinate summands.
+Morrison's Kummer and Shioda--Inose criteria (\emph{On K3 surfaces
+with large Picard number}, Invent. Math. 75 (1984), Prop.~4.3,
+Cor.~4.4, Thm.~6.3) give a Kummer structure on $X$ and a Shioda--Inose
+structure on $Y$. A Kummer transcendental lattice is a doubling of
+an even abelian-surface lattice, which excludes $Y$ since
+$T(Y)(1/2)$ contains a vector of square one. The Kummer surface of the
+Shioda--Inose structure and $X$ have Hodge-isometric transcendental
+lattices, and K3 surfaces of Picard number at least twelve with this
+property are isomorphic (Huybrechts, \emph{Lectures on K3 Surfaces},
+Ch.~14, Cor.~3.10).
+\end{proof}
+
+\begin{theorem}
+A complex abelian surface $A$ with $X\cong\operatorname{Km}(A)$ can be
+chosen with
+\[
+ T(A)=\langle2,4,-4\rangle,\qquad
+ \operatorname{NS}(A)=\langle-2,-4,4\rangle .
+\]
+It is isogenous to the square of a non-CM elliptic curve. The least degree
+of an isogeny from a product of elliptic curves onto this $A$ is eight.
+There is a principal polarization on $A$ for which its theta curve has
+exactly four optimal elliptic quotients of degree four, up to target
+isomorphism and translation, and has no elliptic quotient of smaller degree.
+\end{theorem}
+\begin{proof}
+Transport the period $\omega=xt_1+yt_2+zt_3$ of $Y$ through the primitive
+embedding. Then $x^2+2y^2-2z^2=0$, and $x\ne0$ since a line with $x=0$
+is real isotropic. Scale $x=-4$ and put
+\[
+ \tau=-(y+z)/2,\qquad \tau'=(z-y)/2=-2/\tau .
+\]
+Simultaneously negating $t_2,t_3$ if necessary takes $\tau$ into the
+upper half-plane. The two linear forms
+\[
+ f_1=e_1+2e_2+\tau(e_3+e_4),\qquad
+ f_2=e_1-2e_2+\tau'(e_4-e_3)
+\]
+satisfy $f_1\wedge f_2=\omega$. Their period columns give a lattice
+$\Lambda$ in $\mathbb C^2$, with generators
+\[ (1,1),\quad (2,-2),\quad (\tau,-\tau'),\quad(\tau,\tau'). \]
+Let $A=\mathbb C^2/\Lambda$. The inclusion into the product period
+lattice of $E_\tau\times E_{\tau'}$, with
+$E_z=\mathbb C/(\mathbb Z+z\mathbb Z)$, has Smith factors $1,1,2,4$.
+It follows that $A$ is projective. The two factors are 2-isogenous,
+as $E_{\tau'}$ is isomorphic to $E_{\tau/2}$. Its integral
+$(1,1)$-lattice is the orthogonal complement of $T(Y)$ because the
+geometric Picard number of $Y$ is nineteen. Its basis is
+\[
+ \delta_1=e_{12}-e_{34},\qquad \delta_2=e_{13}+2e_{24},\qquad
+ \delta_3=e_{14}+2e_{23}.
+\]
+Hence $T(A)$ and $\operatorname{NS}(A)$ have the asserted forms. The
+rank-three N\'eron--Severi group excludes CM for $E_\tau$, since the
+square of a CM elliptic curve has Picard number four. The Kummer
+construction and the high-rank Torelli consequence used above give
+$\operatorname{Km}(A)\cong X$.
+
+An elliptic subgroup corresponds bijectively to a primitive isotropic
+N\'eron--Severi class on the positive boundary of the ample cone (Kani,
+\emph{Elliptic curves on abelian surfaces}, Manuscripta Math. 84 (1994),
+Thm.~1.1). Its coordinates $(a,b,c)$ satisfy $a^2=2(c^2-b^2)$, forcing
+$b,c$ odd and $4\mid a$. Consequently all pairwise intersections of
+elliptic classes are divisible by eight. The vectors $(0,1,1),(0,-1,1)$
+are on the same boundary component and intersect in eight. Their signs
+may be chosen so they give elliptic subgroups. Addition from their product
+has degree eight, the intersection number. Any isogeny from a product
+factors through addition from its two image subgroups, which establishes
+minimality and excludes a product decomposition of $A$.
+
+Choose signs of the positive cone so that $L=(1,0,1)$ is ample. More
+explicitly one of $L,-L$ is ample: $L^2=2$, and the positive cone of an
+abelian surface has no negative curve walls. This gives a principal
+polarization. Its theta divisor is a smooth curve of genus two since the
+principally polarized surface is indecomposable. Identify $A$ with its
+Jacobian. For an elliptic subgroup $F$, restriction of $A\to A/F$ to
+theta gives an optimal elliptic quotient of degree $L\cdot F$; every
+optimal quotient arises in this way. Since $L\cdot F=-2a+4c$, the degree
+is a positive multiple of four. In degree four the intersection and
+isotropy equations reduce to $a=2c-2$, $(c-2)^2+b^2=2$. Their four
+solutions are
+\[
+ (0,1,1),\quad (0,-1,1),\quad (4,1,3),\quad (4,-1,3).
+\]
+The complementary involution $F\mapsto 4L-F$ pairs them into two
+$(4,4)$-splittings. A nonoptimal quotient factors through an optimal one
+and thus cannot have smaller degree.
+\end{proof}
+
+\begin{proposition}
+The endomorphism order of this marked abelian surface, in a rational
+square-product basis, is
+\[
+ \operatorname{End}(A)=
+ \left\{\begin{pmatrix}a&b\\c&d\end{pmatrix}\in M_2(\mathbb Z):
+               a\equiv d,\ c\equiv2b\pmod4\right\}.
+\]
+It has index sixteen in $M_2(\mathbb Z)$. The Kummer surface consequently
+has an automorphism of dynamical degree $3+2\sqrt2$ and topological
+entropy $\log(3+2\sqrt2)$.
+\end{proposition}
+\begin{proof}
+Multiply the second complex coordinate by $\tau$. The period lattice
+then lies in the square-product lattice and consists of
+$(h+i\tau,j+k\tau)$ with $h\equiv k$, $j\equiv2i\pmod4$.
+Since $E_\tau$ is non-CM, all rational endomorphisms are two-by-two
+rational scalar matrices. Projection to the coefficient pair $(i,k)$
+is onto $\mathbb Z^2$, so a matrix preserving the period lattice is
+integral. Substitution of the congruences gives exactly the displayed
+restrictions. The unit $M=\left(\begin{smallmatrix}1&1\\2&1\end{smallmatrix}\right)$
+commutes with negation, hence acts on the minimal Kummer resolution.
+The eigenvalues on the complex tangent space are $1\pm\sqrt2$.
+Their exterior products on $H^2(A)$ have spectral radius
+$(1+\sqrt2)^2$, and the sixteen exceptional classes are merely
+permuted. The asserted entropy follows by the Gromov--Yomdin theorem.
+\end{proof}

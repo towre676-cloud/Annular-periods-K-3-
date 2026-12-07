@@ -1,0 +1,123 @@
+\section{Gluing the seven-state quotient to the marked four states}
+\label{sec:gluing-full}
+
+Write $P,M$ for the positive and reflected sunrise factors of the rank-seven
+quotient, $E$ for the marked Legendre factor, and $\eta=s^{-1/2}$ for the
+character occurring twice in the quotient. Denote the trivial line by $1$
+and the two marked Kummer characters by $c_1=f_1$, $c_5=f_5$. The multiplicity
+space at the vertex $\eta$ has dimension two; its two basis vectors carry
+the same character. In this section an arrow $A\to B$ is a matrix block
+mapping source coordinates in $A$ to target coordinates in $B$.
+
+\begin{theorem}[The full connected group]
+For the exact eleven-state rational differential system, the connected
+differential Galois group has dimension $48$. Its reductive quotient is
+$SL_2^3$, acting in the standard representations on $P,M,E$. Its unipotent
+radical consists of all strictly block-triangular matrices, added to the
+identity, supported on the transitive closure of the following arrows:
+\[
+ \begin{gathered}
+ P\longrightarrow M,\qquad M\longrightarrow\eta^{\oplus2},\qquad
+ P\longrightarrow1,\qquad P\longrightarrow c_1,\qquad
+ M\longrightarrow c_5,\\
+ c_1\longrightarrow c_5,\qquad
+ \eta^{\oplus2}\longrightarrow E,\qquad
+ 1\longrightarrow E,\qquad c_5\longrightarrow E.
+ \end{gathered}
+\]
+Its dimension is $39$.
+\end{theorem}
+
+\begin{proof}
+Start with the rank-seven frame of the preceding construction, multiplying
+its second and fourth rows by $1/[(s-1)(s-9)]$ and $1/[(s+1)(s+9)]$.
+Subtract $(s+9)/60$ times its fourth row from its seventh. Write $N$ for
+the resulting quotient matrix. Independently use the character coordinates
+$1,5$ and the two elliptic rows in the gauge with rows $(-s/4,0)$ and
+$(s(4-s)/128,1/s)$ in source indices $9,10$. Write $T$ for this marked
+four-state diagonal block and $C$ for its forcing from the quotient.
+The full matrix in quotient-first order is
+$\left(\begin{smallmatrix}N&0\\C&T\end{smallmatrix}\right)$.
+In the second target coordinate subtract $h$ times the seventh quotient
+coordinate, where
+\[
+ h=-\frac{5s+4}{s(s+4)} .
+\]
+Equivalently set $H_{2,7}=h$ in a zero $4\times7$ matrix $H$ (one-based
+indices) and replace $C$ by $C-H'-HN+TH$. This kills the coupling of the
+trivial line into $c_5$, while accounting for the induced change to its
+coupling into $E$. Direct rational multiplication checks every zero needed
+for the asserted transitive-closure support. This proves the ambient
+upper bound, independently of the lower bound.
+
+The first-adjacent inputs from the seven-state quotient and the marked
+four states supply $P\to M$, $M\to\eta^{\oplus2}$, $P\to1$, $c_1\to c_5$
+and $c_5\to E$. The following complementary tests solve
+$H'+HA-BH=\sum_j t_j C_j$ over $\mathbb C(s)$, including the unknown scalar
+coefficients $t_j$. The matrices displayed in the table are the integer
+coefficient systems after exhaustively bounding the poles and growth of $H$.
+Their kernels are zero. The equal-character case has two forcing columns.
+\[
+\begin{array}{c|c|l|r|r|r}
+ A\to B&\#C_j&\text{positive pole bounds for }H&
+ \text{growth at infinity}&\text{rows}&\text{rank = columns}\\ \hline
+ P\to c_1&1&0:1&1&20&7\\
+ M\to c_5&1&0:1,\ -4:1&0&24&7\\
+ \eta^{\oplus2}\to E&2&0:2,\ -12:1&2&40&14\\
+ 1\to E&1&0:2,\ -4:1,\ -12:1&2&50&15
+\end{array}
+\]
+For instance, prior to the final subtraction the forcing on the trivial
+line into $c_5$ is $2(7s+12)/[s^2(s+4)^2]$. One checks
+$h'-b_5h=2(7s+12)/[s^2(s+4)^2]$ with $b_5=(2-s)/[s(s+4)]$.
+Omitting this subtraction changes the last complemented extension test.
+Every nonzero combination in the repeated-character row of the table
+remains nonsplit. A splitting after a finite algebraic extension would
+give a rational one by normalized trace.
+
+Here is how the adjacent rank tests detect independent directions in the
+unipotent radical. Let $U$ be the full block group supported on the
+indicated strict order, and let $U_j$ be its filtration by powers of the
+strict-block algebra, so $U_1/U_2$ is the direct sum of its nine cover-arrow
+spaces. Taking just the endpoint blocks of any cover arrow is a representation:
+in matrix multiplication there is no intermediate permitted vertex. Its
+two-step subquotient has precisely the corresponding checked rational
+off-diagonal. For the repeated vertex use both equal-character copies at
+once. Nonvanishing of an extension forces a nonzero projection of the Galois
+unipotent radical onto its arrow space. Indeed a vanishing projection
+would leave a representation of the reductive quotient, and complete
+reducibility in characteristic zero would supply a splitting. For a
+multiplicity space, a proper coefficient subspace would give a nonzero
+constant linear combination with vanishing projection and the same
+contradiction.
+
+Under the full reductive quotient the three elliptic factors are independent.
+The three sign characters $\eta,c_1,c_5$ are independent: their square
+classes are represented by $s$, $(s-4)s$, $(s+4)s$, and valuation at
+$4,-4,0$ successively detects their coefficients modulo two. Since the
+elliptic semisimple projection has full connected image, these finite
+signs are available independently in the full diagonal quotient.
+The unipotent radical is normal in the full group, including components.
+Consequently its image in $U_1/U_2$ is a reductive subrepresentation.
+The nine arrow types are pairwise nonisomorphic in this representation
+after the two stated multiplicities are grouped. For example $P^*$
+and $P^*\otimes c_1$ have the same connected elliptic type but different
+finite characters. Each single arrow type is irreducible, and the two
+repeated types have full multiplicity by the joint tests. The image on
+$U_1/U_2$ is therefore the full direct sum.
+
+Finally, commutators of adjacent independent blocks give matrix
+compositions along each directed path, with all elementary matrices
+available at the first step. On the associated graded this supplies every
+permitted block: choose one intermediate basis vector and compose two
+elementary maps of prescribed endpoint coordinates. Iterating along a
+longest path gives the block in its actual filtration degree. Equivalently,
+a nilpotent Lie algebra is generated by any lifts of generators of its
+abelianization. Thus the radical Lie algebra fills the strict-block
+algebra. The nine cover arrows have dimension $23$ in total. The
+additional five blocks $P\to\eta^{\oplus2}$, $P\to c_5$, $P\to E$,
+$M\to E$, and $c_1\to E$ have dimensions $4,2,4,4,2$, respectively.
+The radical has dimension $39$. Adding the nine reductive dimensions
+proves the claim. The same identity component is obtained after every
+finite algebraic base extension.
+\end{proof}

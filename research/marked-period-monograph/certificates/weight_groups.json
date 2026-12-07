@@ -1,0 +1,103 @@
+{
+  "truncated_ring_examples": [
+    {
+      "n": 0,
+      "absolute_order": 2,
+      "marked_order": 3,
+      "absolute_single": 2,
+      "absolute_continued": 3,
+      "marked_single": 2,
+      "marked_continued": 5
+    },
+    {
+      "n": 1,
+      "absolute_order": 2,
+      "marked_order": 4,
+      "absolute_single": 2,
+      "absolute_continued": 3,
+      "marked_single": 3,
+      "marked_continued": 8
+    },
+    {
+      "n": 2,
+      "absolute_order": 4,
+      "marked_order": 7,
+      "absolute_single": 4,
+      "absolute_continued": 6,
+      "marked_single": 5,
+      "marked_continued": 13
+    },
+    {
+      "n": 3,
+      "absolute_order": 4,
+      "marked_order": 8,
+      "absolute_single": 4,
+      "absolute_continued": 6,
+      "marked_single": 5,
+      "marked_continued": 15
+    },
+    {
+      "n": 4,
+      "absolute_order": 6,
+      "marked_order": 11,
+      "absolute_single": 6,
+      "absolute_continued": 9,
+      "marked_single": 7,
+      "marked_continued": 20
+    },
+    {
+      "n": 5,
+      "absolute_order": 6,
+      "marked_order": 12,
+      "absolute_single": 6,
+      "absolute_continued": 9,
+      "marked_single": 7,
+      "marked_continued": 22
+    },
+    {
+      "n": 6,
+      "absolute_order": 8,
+      "marked_order": 15,
+      "absolute_single": 8,
+      "absolute_continued": 12,
+      "marked_single": 9,
+      "marked_continued": 27
+    },
+    {
+      "n": 7,
+      "absolute_order": 8,
+      "marked_order": 16,
+      "absolute_single": 8,
+      "absolute_continued": 12,
+      "marked_single": 9,
+      "marked_continued": 29
+    },
+    {
+      "n": 8,
+      "absolute_order": 10,
+      "marked_order": 19,
+      "absolute_single": 10,
+      "absolute_continued": 15,
+      "marked_single": 11,
+      "marked_continued": 34
+    },
+    {
+      "n": 9,
+      "absolute_order": 10,
+      "marked_order": 20,
+      "absolute_single": 10,
+      "absolute_continued": 15,
+      "marked_single": 11,
+      "marked_continued": 36
+    },
+    {
+      "n": 10,
+      "absolute_order": 12,
+      "marked_order": 23,
+      "absolute_single": 12,
+      "absolute_continued": 18,
+      "marked_single": 13,
+      "marked_continued": 41
+    }
+  ]
+}

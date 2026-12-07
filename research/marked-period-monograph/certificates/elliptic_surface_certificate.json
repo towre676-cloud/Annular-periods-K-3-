@@ -1,0 +1,100 @@
+{
+  "two_prime_reductions": [
+    {
+      "prime": 7,
+      "point_counts": [
+        152,
+        3384
+      ],
+      "known_normalized_traces": [
+        15,
+        19
+      ],
+      "residual_traces": [
+        -3,
+        51
+      ],
+      "residual_linear_eigenvalue": 7,
+      "residual_quadratic_trace": -10,
+      "residual_quadratic_determinant": 49,
+      "geometric_Picard_rank_mod_p": 20,
+      "Neron_Severi_discriminant_squareclass_mod_p": -6
+    },
+    {
+      "prime": 11,
+      "point_counts": [
+        240,
+        17016
+      ],
+      "known_normalized_traces": [
+        11,
+        19
+      ],
+      "residual_traces": [
+        -3,
+        75
+      ],
+      "residual_linear_eigenvalue": 11,
+      "residual_quadratic_trace": -14,
+      "residual_quadratic_determinant": 121,
+      "geometric_Picard_rank_mod_p": 20,
+      "Neron_Severi_discriminant_squareclass_mod_p": -2
+    }
+  ],
+  "elliptic_surfaces": {
+    "geometric_Mordell_Weil_rank_base": 1,
+    "geometric_Mordell_Weil_rank_cover": 2,
+    "geometric_Mordell_Weil_rank_twist": 1,
+    "torsion_invariants": [
+      2,
+      2
+    ],
+    "cover_height_matrix": [
+      [
+        "1/2",
+        "0"
+      ],
+      [
+        "0",
+        "2"
+      ]
+    ],
+    "cover_Neron_Severi_discriminant": 256,
+    "twist_Neron_Severi_discriminant": 32,
+    "geometric_Picard_rank_cover_and_twist": 19,
+    "saturation_parity_matrix": [
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "primitive_denominator_polynomial_n3": "v**8 + 4*v**6 + 22*v**4 + 180*v**2 + 81",
+    "multiplicity_at_infinite_s_in_D6": 1,
+    "nodal_torus_traces": {
+      "at_4_for_2P": "434/25",
+      "at_-12_for_P": "14/9",
+      "at_-16_for_P": "34/15",
+      "at_infinity_for_P": "1"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+\begin{corollary}
+Among Kummer automorphisms induced by group automorphisms and translations
+of the abelian surface $A$ above, the smallest positive entropy is
+$\log(3+2\sqrt2)$. For the automorphism induced by
+$M=\left(\begin{smallmatrix}1&1\\2&1\end{smallmatrix}\right)$ the
+characteristic polynomial on $H^2(\operatorname{Km}(A),\mathbb Q)$ is
+\[
+ (u^2-6u+1)(u-1)^{10}(u+1)^{10}.
+\]
+Its only periodic irreducible curves are the sixteen exceptional curves.
+\end{corollary}
+\begin{proof}
+The linear part of an abelian-surface automorphism is a unit of the
+endomorphism order. A unit has determinant $\pm1$, hence both diagonal
+entries are odd and congruent modulo four. Its trace is therefore $2$
+modulo four. For determinant $-1$ the smallest hyperbolic absolute
+trace is two, and for determinant $+1$ it is at least six. The entropy
+on the Kummer resolution is twice the logarithm of the spectral radius
+of the linear part, since resolving the nodes adds a finite permutation
+of cohomology classes. The given matrix attains the lower bound.
+Translations descending to Kummer preserve this computation.
+
+In the marked homology basis the action of $M$ is
+\[
+ \begin{pmatrix}1&0&2&0\\0&1&0&-1\\1&0&1&0\\0&-2&0&1\end{pmatrix}.
+\]
+Modulo two it is an involution whose fixed subspace has dimension two.
+It fixes four nodes and exchanges the other twelve in six pairs.
+The resulting exceptional permutation polynomial is
+$(u-1)^{10}(u+1)^6$. The abelian exterior-square polynomial is
+$(u^2-6u+1)(u+1)^4$, giving the claimed product.
+
+A periodic curve off the exceptional locus would lift to a periodic
+irreducible curve on $A$ after taking an iterate. Its self-intersection
+is nonnegative by adjunction and the absence of rational curves on
+an abelian variety. A positive square would give an ample invariant
+class, whose stabilizer among group automorphisms is finite, in
+contradiction to the hyperbolic eigenvalue. A zero square would give
+a translate of an elliptic subgroup. Under a rational isogeny
+$A\sim E_\tau^2$ such a subgroup gives a rational line in the
+two-dimensional multiplicity space since $E_\tau$ is non-CM.
+No such line is an eigenspace of a positive power of $M$: its two
+distinct eigenspaces have irrational slopes $\pm\sqrt2$.
+This exhausts periodic irreducible curves.
+\end{proof}

@@ -1,0 +1,178 @@
+{
+  "source_sha256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "indices_zero_based": {
+    "quotient": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "submodule": [
+      1,
+      5,
+      9,
+      10
+    ]
+  },
+  "subtracted_interblock_shear": {
+    "row": 1,
+    "column": 6,
+    "value": "(-5*s - 4)/(s*(s + 4))"
+  },
+  "hasse_arrows": [
+    [
+      "P",
+      "M"
+    ],
+    [
+      "M",
+      "eta"
+    ],
+    [
+      "P",
+      "one"
+    ],
+    [
+      "P",
+      "c1"
+    ],
+    [
+      "M",
+      "c5"
+    ],
+    [
+      "c1",
+      "c5"
+    ],
+    [
+      "eta",
+      "E"
+    ],
+    [
+      "one",
+      "E"
+    ],
+    [
+      "c5",
+      "E"
+    ]
+  ],
+  "all_permitted_arrows": [
+    [
+      "M",
+      "E"
+    ],
+    [
+      "M",
+      "c5"
+    ],
+    [
+      "M",
+      "eta"
+    ],
+    [
+      "P",
+      "E"
+    ],
+    [
+      "P",
+      "M"
+    ],
+    [
+      "P",
+      "c1"
+    ],
+    [
+      "P",
+      "c5"
+    ],
+    [
+      "P",
+      "eta"
+    ],
+    [
+      "P",
+      "one"
+    ],
+    [
+      "c1",
+      "E"
+    ],
+    [
+      "c1",
+      "c5"
+    ],
+    [
+      "c5",
+      "E"
+    ],
+    [
+      "eta",
+      "E"
+    ],
+    [
+      "one",
+      "E"
+    ]
+  ],
+  "primitive_extensions": {
+    "P_to_c1": {
+      "pole_bounds": {
+        "9": 0,
+        "4": 0,
+        "1": 0,
+        "0": 1
+      },
+      "growth": 1,
+      "rows": 20,
+      "columns": 7,
+      "rank": 7,
+      "solutions": []
+    },
+    "M_to_c5": {
+      "pole_bounds": {
+        "-1": 0,
+        "-9": 0,
+        "0": 1,
+        "-4": 1
+      },
+      "growth": 0,
+      "rows": 24,
+      "columns": 7,
+      "rank": 7,
+      "solutions": []
+    },
+    "eta_to_E": {
+      "pole_bounds": {
+        "4": 0,
+        "-16": 0,
+        "-12": 1,
+        "0": 2
+      },
+      "growth": 2,
+      "rows": 40,
+      "columns": 14,
+      "rank": 14,
+      "solutions": []
+    },
+    "one_to_E": {
+      "pole_bounds": {
+        "4": 0,
+        "-16": 0,
+        "-4": 1,
+        "-12": 1,
+        "0": 2
+      },
+      "growth": 2,
+      "rows": 50,
+      "columns": 15,
+      "rank": 15,
+      "solutions": []
+    }
+  },
+  "ambient_unipotent_dimension": 39,
+  "connected_dimension": 48
+}

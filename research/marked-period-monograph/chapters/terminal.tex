@@ -1,0 +1,178 @@
+\section{A Mordell--Weil class inside rank eleven and the parabolic rank-twelve extension}
+\label{sec:rank-twelve}
+
+Set $t=s+6$, $S=s(s+12)$ and $D=S(S-64)\partial_S^2+(2S-64)\partial_S+1/4$,
+pulled back to the $s$-line. Write $E$ for the two elliptic states in the frame
+of Section~\ref{sec:gluing-full}. The scalar $U=sE_1$ has homogeneous
+operator $D$. The two formulas
+\[
+ D=\tfrac14(\theta+1)^2-34t^{-2}\theta^2+900t^{-4}\theta(\theta-2),
+ \qquad \theta=t\partial_t,
+ \qquad k=\frac{4t^2}{S(S-64)}
+\]
+will give local recurrences at infinity and at the scalar apparent point $t=0$.
+
+\begin{proposition}\label{prop:mw-forcing}
+On the polynomial cubic $Y^2=X(X-S)(X-S+64)$ put
+$Q=(t^2,60t)$ and $G=((s+12)(s+16),16(s+12)(s+16))$.
+Then $Q=2G$. With the seventh, trivial quotient coordinate equal to one and the
+other six quotient coordinates zero, the resulting forcing on $E$ permits
+\[
+ U=v(s)+\tfrac12\int_O^Q\frac{dX}{2Y},\qquad
+ v(s)=-\frac{110}{3(s+12)}-\frac{27s^2+77s}{320}+\frac{305}{96},
+\]
+modulo a homogeneous period solution, with a compatible local choice of integral.
+The extension on these three coordinates represents the nonzero rational
+parabolic cohomology line of $E$.
+\end{proposition}
+
+\begin{proof}
+In the variable $u=X-S$, the point $Q$ has $u=36$, $q=60$, $T=t$ in the
+notation $q^2=u(u+64)$ and $T^2=u+S$. The endpoint primitive
+$-q/(4T^3)$ in the unweighted telescoper gives
+$D\int_O^Q dX/(2Y)=-15/t^3$. The tangent slope at $G$ is $s+22$,
+and the group law gives $(x(2G),y(2G))=(t^2,60t)$.
+
+For comparison with the eleven rational equations take the sheared trivial
+line and set both character coordinates to zero in the frame of
+Section~\ref{sec:gluing-full}. Eliminating $E_2$ gives
+\begin{align*}
+ DU={}&-\frac{243s^2}{1280}-\frac{241s}{160}
+ +\frac{9281}{960}-\frac{2255}{54(s+12)}
+ -\frac{1760}{9(s+12)^2}\\
+ &+\frac{67027}{4320t}-\frac{77705}{48t^3}
+ =Dv-\frac{15}{2t^3}.
+\end{align*}
+This identifies the claimed signed multiple. Elliptic addition identifies
+half the logarithm of $2G$ with the logarithm of $G$, up to homogeneous
+period solutions.
+
+For a direct nonvanishing test, $Dw=-15/t^3$ has no rational solution.
+At the four finite cusps $s=0,-12,4,-16$, the two indicial exponents
+for the scalar period are zero. A pole of $w$ of order $n>0$ creates
+a pole of order $n+1$ in $Dw$, with nonzero coefficient. At $t=0$ the
+lowest term attached to $t^j$ is $900j(j-2)t^{j-4}$, which rules out
+a pole there. An ordinary point cannot support a pole either. For a
+nonzero polynomial of degree $j\geq0$, the leading term of $Dw$ is
+$(j+1)^2/4$ times the leading term of $w$. This excludes every polynomial.
+
+The forcing is analytic at each of the four finite cusps, where the
+power-series recurrence for an analytic primitive divides by a nonzero
+multiple of $(n+1)^2$ at step $n\geq0$. At infinity the forcing is
+$O(t^{-3})$, so a Laurent series starting in degree $-3$ avoids the
+double exponent $-1$. At $t=0$ one can use the Abel integral on a smooth
+fiber, locally a holomorphic function of the point. Thus its class is
+locally split. The five nodal fibers have unipotent monodromy with a
+one-dimensional fixed space at each, while $E$ and its dual have no global
+fixed vector. The parabolic Euler formula gives dimension
+$2(5-2)-5=1$. These arguments concern cohomology over a field of
+characteristic zero and require no integral primitivity convention.
+\end{proof}
+
+\begin{theorem}[Rational representative of the parabolic line]
+\label{thm:rank-twelve}
+In the order $(c_1,c_5,E_1,E_2)$ of the marked four states, adjoin a constant
+coordinate $z$ to the full system and add $z$ times the following column
+to its four marked equations, with zeros in the seven quotient equations:
+\[
+ \begin{pmatrix}
+ 0\\ (s+4)^{-2}\\ 0\\ (s^2-s+4)/(16s(s+4)^2)
+ \end{pmatrix}.
+\]
+The extension $0\to B_{11}\to B_{12}\to\mathbf1\to0$ spans
+$H^1_{\rm par}(B_{11})$. Its differential Galois identity component has
+dimension $51$, its unipotent radical has dimension $42$ and nilpotency
+class three, and $H^1_{\rm par}(B_{12})=0$.
+\end{theorem}
+
+\begin{proof}
+A parabolic extension by a trivial quotient admits a single-valued
+meromorphic solution with $z=1$ at every deleted point. We exhibit these
+solutions in the invariant marked four states, setting the seven quotient
+entries to zero. Write $y_1,y_5$ for the two character entries. Their
+equations and the resulting second-order equation are
+\begin{align*}
+ y_1'&=\frac{2}{s(s-4)}y_1,\qquad
+ y_5'=\frac{8y_1}{s(s+4)}+\frac{2-s}{s(s+4)}y_5+\frac1{(s+4)^2},\\
+ DU&=C_1y_1+C_5y_5+W,\\
+ C_1&=\frac{8(s^3+10s^2+92s-192)}{s(s-4)t^3},\qquad
+ C_5=-\frac{s^3+20s^2+32s-192}{st^3},\qquad
+ W=\frac{3s+28}{(s+4)t^2}.
+\end{align*}
+Elimination uses the first elliptic row, whose $E_2$ coefficient is
+$128t/[S(S-64)]$. It gives the same $C_1,C_5$ for the homogeneous four
+states. The two added rational entries produce the displayed $W$.
+
+At every finite place take $y_1=0$. Near $s=0$ the exponent of the
+$y_5$ equation is $1/2$, and the meromorphic particular solution starts
+$y_5=s/8+O(s^2)$. The source for $DU$ is analytic. The recurrence in the
+preceding proof gives an analytic elliptic particular solution. Near $s=-4$
+the exponent is $-3/2$ and $y_5=2/(s+4)+O(1)$. The elliptic coefficients
+are ordinary there; the potential simple pole cancels since $C_5(-4)=-2$
+and $\mathop{\rm Res}_{s=-4}W\,ds=4$. At the remaining three finite elliptic
+cusps $-12,4,-16$ choose a local holomorphic $y_5$. The scalar forcing is
+again analytic. The pole at $s=-6$ in the elimination is apparent since the
+original four equations and both entries of the new column are regular
+there. All other finite sites are regular for this four-state construction.
+
+At infinity choose $y_1=-\sqrt{(s-4)/s}/8$ with the square root tending to
+one. It cancels the $s^{-2}$ term in $8y_1/[s(s+4)]+(s+4)^{-2}$.
+After division by the homogeneous solution $f_5=\sqrt{s/(s+4)^3}$
+the remaining inhomogeneity is $O(s^{-2})$. Integration from infinity
+gives $y_5=O(s^{-2})$. Now $C_1y_1+C_5y_5+W=O(s^{-2})$.
+For $t^{-j}$ with $j\geq2$ the leading coefficient of $D$ is
+$(j-1)^2/4$. The Laurent recurrence therefore gives a particular solution
+in $t^{-2}\mathbb C[[t^{-1}]]$. The regular-singular Frobenius theorem
+ensures convergence of these local solutions; recovering the second
+elliptic coordinate uses a rational differential expression.
+
+For global nonsplitting, a rational lift of $z=1$ would project on the
+seven old quotient states to a horizontal vector. Their fixed space is
+exactly the trivial terminal line by the rank-seven group. This line has
+zero forcing into both characters in the sheared frame. The character
+$c_1$ has no nonzero rational solution, so global rationality would give
+$y_1=0$. Consequently
+\[
+ d(y_5/f_5)=\frac{ds}{\sqrt{s(s+4)}}.
+\]
+On the double cover the differential on the right has a nonzero
+residue at each point above infinity. A meromorphic function cannot have
+an exact differential with this property. This proves nonsplitting.
+The rank-eleven local partitions and absence of fixed vectors in
+$B_{11},B_{11}^*$ give $\dim H^1_{\rm par}(B_{11})=1$ by the parabolic
+Euler formula, proving the generator assertion.
+
+The additional possible blocks in the strict-block algebra are
+$z\to c_5$ and $z\to E$. The first is a cover arrow, with character
+$c_5$, absent from all old cover-arrow types. The residue computation
+proves that its two-state extension is nonsplit. The adjacent-arrow
+argument of Section~\ref{sec:gluing-full} supplies this independent
+direction, and its brackets with $c_5\to E$ give the full two-dimensional
+remaining block. Thus three dimensions are added to the old radical.
+The longest path still has three edges.
+
+Finally the local splitting adds a trivial summand to every local
+monodromy module. Its contribution to the parabolic Euler characteristic
+is two, giving $\chi_{\rm par}(B_{12})=-1+2=1$. Nonsplitting gives
+$H^0(B_{12})=0$, and duality of the extension gives
+$\dim H^0(B_{12}^*)=1$. This proves $H^1_{\rm par}(B_{12})=0$.
+\end{proof}
+
+\begin{corollary}
+The fixed-local-conjugacy tangent dimension
+$\dim H^1_{\rm par}(\operatorname{End}B_{12})$ equals $112$.
+\end{corollary}
+\begin{proof}
+The full diagonal group separates the three elliptic and the three sign
+types. A commuting map is scalar on each elliptic vertex. Commutation
+with every elementary cover arrow forces the same scalar throughout and
+on both copies of $\eta$. On the two trivial coordinates the arrows
+$P\to\mathbf1$, $\mathbf1\to E$ and $z\to c_5$ likewise force that
+scalar and kill both off-diagonal entries. Thus the full centralizer is
+scalar. Local splitting adds $B_{11}$, $B_{11}^*$ and $\mathbf1$ to the
+local endomorphism representation; the Euler correction is
+$-1-1+2=0$. The endomorphism Euler characteristic stays $-110$, and
+its fixed space and dual fixed space each have dimension one.
+\end{proof}
+
+A second system-level logarithmic recurrence adjoins the displayed constant column to the rational matrix and computes its local Jordan data independently. At each true puncture it finds precisely the old blocks and one new trivial block. The supplement supplies both the eleven- and twelve-dimensional first-order computations.

@@ -1,0 +1,76 @@
+{
+  "source_indices": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+  ],
+  "determinant": "-2000*s**5/((s - 9)**2*(s - 1)**2*(s + 1)*(s + 9))",
+  "split_tests": {
+    "plus_to_minus": {
+      "pole_bounds": {
+        "9": 0,
+        "1": 0,
+        "0": 1,
+        "-1": 1,
+        "-9": 1
+      },
+      "growth": 2,
+      "rows": 84,
+      "columns": 25,
+      "rank": 25,
+      "solutions": []
+    },
+    "minus_to_eta_pair": {
+      "pole_bounds": {
+        "-1": 0,
+        "-9": 0,
+        "0": 1
+      },
+      "growth": 1,
+      "rows": 18,
+      "columns": 8,
+      "rank": 8,
+      "solutions": []
+    },
+    "minus_to_trivial": {
+      "pole_bounds": {
+        "0": 0,
+        "-1": 0,
+        "-9": 0
+      },
+      "growth": 1,
+      "rows": 10,
+      "columns": 5,
+      "rank": 4,
+      "solutions": [
+        {
+          "coefficients": [
+            60
+          ],
+          "H": "Matrix([[0, s + 9]])"
+        }
+      ]
+    },
+    "plus_to_trivial_after_shear": {
+      "pole_bounds": {
+        "9": 0,
+        "1": 0,
+        "0": 0,
+        "-1": 1
+      },
+      "growth": 3,
+      "rows": 28,
+      "columns": 11,
+      "rank": 11,
+      "solutions": []
+    }
+  },
+  "unipotent_dimension": 14,
+  "connected_dimension": 20,
+  "commutator_dimension_of_radical": 4,
+  "center_dimension_of_radical": 6
+}

@@ -1,0 +1,251 @@
+{
+  "longest_paths": {
+    "M->E": 2,
+    "M->c5": 1,
+    "M->eta": 1,
+    "P->E": 3,
+    "P->M": 1,
+    "P->c1": 1,
+    "P->c5": 2,
+    "P->eta": 2,
+    "P->one": 1,
+    "c1->E": 2,
+    "c1->c5": 1,
+    "c5->E": 1,
+    "eta->E": 1,
+    "one->E": 1
+  },
+  "nonzero_orbit_strata": [
+    {
+      "minimal": [
+        "P"
+      ],
+      "single_field": 11,
+      "scalar_order": 11,
+      "order_on_sign_cover": 11,
+      "continued_field": 48
+    },
+    {
+      "minimal": [
+        "M"
+      ],
+      "single_field": 7,
+      "scalar_order": 7,
+      "order_on_sign_cover": 7,
+      "continued_field": 22
+    },
+    {
+      "minimal": [
+        "eta"
+      ],
+      "single_field": 2,
+      "scalar_order": 3,
+      "order_on_sign_cover": 3,
+      "continued_field": 5
+    },
+    {
+      "minimal": [
+        "one"
+      ],
+      "single_field": 2,
+      "scalar_order": 3,
+      "order_on_sign_cover": 3,
+      "continued_field": 5
+    },
+    {
+      "minimal": [
+        "c1"
+      ],
+      "single_field": 3,
+      "scalar_order": 4,
+      "order_on_sign_cover": 4,
+      "continued_field": 8
+    },
+    {
+      "minimal": [
+        "c5"
+      ],
+      "single_field": 2,
+      "scalar_order": 3,
+      "order_on_sign_cover": 3,
+      "continued_field": 5
+    },
+    {
+      "minimal": [
+        "E"
+      ],
+      "single_field": 2,
+      "scalar_order": 2,
+      "order_on_sign_cover": 2,
+      "continued_field": 3
+    },
+    {
+      "minimal": [
+        "M",
+        "one"
+      ],
+      "single_field": 7,
+      "scalar_order": 8,
+      "order_on_sign_cover": 8,
+      "continued_field": 24
+    },
+    {
+      "minimal": [
+        "M",
+        "c1"
+      ],
+      "single_field": 7,
+      "scalar_order": 8,
+      "order_on_sign_cover": 8,
+      "continued_field": 25
+    },
+    {
+      "minimal": [
+        "eta",
+        "one"
+      ],
+      "single_field": 2,
+      "scalar_order": 4,
+      "order_on_sign_cover": 3,
+      "continued_field": 7
+    },
+    {
+      "minimal": [
+        "eta",
+        "c1"
+      ],
+      "single_field": 3,
+      "scalar_order": 5,
+      "order_on_sign_cover": 4,
+      "continued_field": 10
+    },
+    {
+      "minimal": [
+        "eta",
+        "c5"
+      ],
+      "single_field": 2,
+      "scalar_order": 4,
+      "order_on_sign_cover": 3,
+      "continued_field": 7
+    },
+    {
+      "minimal": [
+        "one",
+        "c1"
+      ],
+      "single_field": 3,
+      "scalar_order": 5,
+      "order_on_sign_cover": 4,
+      "continued_field": 10
+    },
+    {
+      "minimal": [
+        "one",
+        "c5"
+      ],
+      "single_field": 2,
+      "scalar_order": 4,
+      "order_on_sign_cover": 3,
+      "continued_field": 7
+    },
+    {
+      "minimal": [
+        "M",
+        "one",
+        "c1"
+      ],
+      "single_field": 7,
+      "scalar_order": 9,
+      "order_on_sign_cover": 8,
+      "continued_field": 27
+    },
+    {
+      "minimal": [
+        "eta",
+        "one",
+        "c1"
+      ],
+      "single_field": 3,
+      "scalar_order": 6,
+      "order_on_sign_cover": 4,
+      "continued_field": 12
+    },
+    {
+      "minimal": [
+        "eta",
+        "one",
+        "c5"
+      ],
+      "single_field": 2,
+      "scalar_order": 5,
+      "order_on_sign_cover": 3,
+      "continued_field": 9
+    }
+  ],
+  "lower_central_dimensions": [
+    39,
+    16,
+    4,
+    0
+  ],
+  "exterior_invariant_dimensions": {
+    "natural_connected": [
+      1,
+      0,
+      1,
+      4,
+      7,
+      7,
+      4,
+      2,
+      2,
+      1,
+      0,
+      1
+    ],
+    "natural_full": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dual_connected": [
+      1,
+      0,
+      1,
+      2,
+      2,
+      4,
+      7,
+      7,
+      4,
+      1,
+      0,
+      1
+    ],
+    "dual_full": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "minimal_sign_cover": "s = x(2Q) on y^2 = x(x-4)(x+4)"
+}

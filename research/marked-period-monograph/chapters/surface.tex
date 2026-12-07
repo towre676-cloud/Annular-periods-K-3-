@@ -1,0 +1,237 @@
+\section{The elliptic surfaces of the marked section}
+
+Set $S=s(s+12)$, $d=-3s(s+4)$ and $L=\mathbb C(s,u)$, with $u^2=d$. In the polynomial frame the family and two sections are
+\[
+ \begin{gathered} E:\ Y^2=X(X-S)(X-S+64),\\
+ G=((s+12)(s+16),16(s+12)(s+16)),\quad
+ P=(-3s(s-4),4s(s-4)u).\end{gathered}
+\]
+Changing the sign of $u$ replaces $P$ by $-P$. The height pairing below uses Shioda's normalization. In particular it multiplies by the degree under finite extension of function fields. We use the fiber classification, height formula and discriminant formula in Schütt and Shioda, \emph{Elliptic surfaces} (2010), §§6, 11--12.
+
+\begin{theorem}
+Over $\mathbb C(s)$ the elliptic surface is rational and
+$E(\mathbb C(s))=\mathbb ZG\oplus E[2]$, with $\langle G,G\rangle=1/4$.
+Over $L$ its minimal model is a K3 surface $X$ with
+\[
+ E(L)=\mathbb ZG\oplus\mathbb ZP\oplus E[2],\qquad
+ \operatorname{Gram}(G,P)=\operatorname{diag}(1/2,2),\qquad
+ \rho(X)=19,\quad \operatorname{disc}\operatorname{NS}(X)=256 .
+\]
+All the displayed generators are already defined over their respective function fields with constant field $\mathbb Q$.
+\end{theorem}
+
+\begin{proof}
+The discriminant is $16\cdot64^2 S^2(S-64)^2$. A double root with independent third root gives multiplicative reduction. At $0,-12,4,-16$ the order of the discriminant is two. At infinity scale by $X/s^2,Y/s^3$. The two nonzero roots then differ by $64/s^2$, so the fiber is $I_4$. These fibers account for Euler number $12$, with $\chi(\mathcal O)=1$ over the base line. The elliptic surface with section is rational. Its geometric Néron--Severi lattice is unimodular of rank ten. The reducible fibers supply $4A_1+A_3$, so Shioda--Tate gives Mordell--Weil rank one.
+
+For use over both bases, the component groups are 2-primary. A torsion section of odd order would meet the identity component everywhere, contradicting
+$\langle Q,Q\rangle=2\chi+2(Q\cdot O)>0$. No nonzero two-torsion point can be halved: at the roots $0,S,S-64$ the halving criterion requires both root differences to be squares. Each possibility requires $S$ or $S-64$ to be a square. Their simple valuations at $s=-12$ and $s=4$, respectively, persist on the cover. Thus the torsion on either base is the full labeled $E[2]$.
+
+The section $G$ meets the node at $-12,-16$. At infinity the multiplicative component is $1$ or $3$. Indeed in coordinates scaled by $s^2$, the difference of $G_X$ from $S$ has order one while the two colliding roots differ at order two. In the local normal form $w_+w_-=t^4$ the two valuations are $1,3$. This normal form follows by dividing $Y$ by the analytic square root of the unit third factor and then completing the square in the pair of colliding roots. At $0,4$ the section meets a smooth point of the original cubic. The section avoids $O$ also at infinity. Hence its height is $2-1/2-1/2-3/4=1/4$. The root determinant $2^4\cdot4=64$, torsion order four and unimodularity give primitive height $4^2/64=1/4$.
+
+The cover has genus zero. Write $v=u/s$, $D=v^2+3$, so $s=-12/D$, and take the new coordinates $(\mathcal X,\mathcal Y)=(D^2X,D^3Y)$. Then
+\[
+ A=-144(v^2+2),\quad B=-16(4v^2+9)(v^2+6),\quad A-B=64D^2,\qquad
+ \mathcal Y^2=\mathcal X(\mathcal X-A)(\mathcal X-B).
+\]
+The cover ramifies at $s=0,-4$. It doubles $I_2$ at zero to $I_4$ and remains smooth over $-4$. The three other $I_2$ fibers and the original $I_4$ each have two preimages. The Euler number is $24$ and the base is rational, giving a K3 surface by the elliptic canonical bundle formula. The section $P$ has polynomial coordinates $(-144(v^2+6),-2304v(v^2+6))$ and avoids $O$. At the ramified zero of $s$ the valuations of $S,X_P,Y_P$ are $2,2,3$. Divide $Y$ by a square root of $X-S+64$, a unit. The nodal coordinates
+\[
+ w_\pm=2X-S\pm2Y/\sqrt{X-S+64},\qquad w_+w_-=S^2
+\]
+both have order two since $2X_P-S$ has order two. Thus $P$ specializes to component two of $I_4$. At each preimage of $4$ it meets the nonidentity component of $I_2$. At the remaining fibers it meets a smooth point of the Weierstrass cubic, including scaled coordinate $X_P/s^2=-3$ at infinity. The height becomes $4-1-2(1/2)=2$. The deck involution fixes $G$ and negates $P$, forcing their pairing to vanish. The pulled-back height of $G$ is $1/2$. Together with the fiber, zero section and the fifteen nonidentity components these sections supply nineteen independent classes.
+
+\emph{The upper bound.} The model has good reduction in characteristics $p=7,11$. The values of $v$ given by the three simple-root polynomials $v^2+2$, $4v^2+9$, $v^2+6$ and by $D$ stay separable and mutually disjoint, and all remain distinct from $v=\infty$. At each nodal degeneration the local surface singularity, after a strict étale extension, has the form $w_+w_-=t^n$ times a unit for $n=2$ or $4$. Blowing up its singular section gives smooth charts or lowers $n$ by two, yielding the simultaneous minimal resolutions. The same check at infinity uses the quartic Weierstrass scaling. Consequently both reductions are smooth proper K3 models with the fiber configurations above.
+
+The point count is obtained in two coordinate systems. For $q=p,p^2$, denote the quadratic character by $\chi_q$ with $\chi_q(0)=0$, and write
+\[
+ N_q(a,b)=q+1+\sum_{x\in\mathbb F_q}\chi_q(x(x-a)(x-b)).
+\]
+Sum $N_q(S,S-64)$ over finite $s$ with weight $1+\chi_q(d)$. For each preimage of $s=0$ add $3q$, and for each preimage of $4,-12,-16$ add $q$ for the exceptional components. Add $4q(1+\chi_q(-3))$ at infinity. The original nodal cubic count already includes either split or nonsplit tangents; at each $I_2$ the single exceptional component is rational. At the $I_4$ fibers the node splits because its tangent squareclass is represented by $64$ at $s=0$ and by $1$ in the scaled original coordinates at infinity. The second calculation loops directly over $v$ and counts the solutions $\mathcal Y^2=\mathcal X(\mathcal X-A)(\mathcal X-B)$ by enumerating the finite-field squares, with the same geometric resolutions.
+
+On the nineteen known classes the trace divided by $q$ equals
+\[
+ 4+3+3(1+\chi_q(-3))
+   +(1+\chi_q(-2))+(1+\chi_q(-6))+(1+\chi_q(-1)).
+\]
+The first four classes are $F,O,G,P$. The first $3$ comes from the components at the ramified zero. The remaining terms follow from the three pairs of $I_2$ fibers and the pair of $I_4$ fibers above infinity. For $q=p,p^2$ the orders of Frobenius on the component indexing set divide two.
+
+\begin{center}\small
+\begin{tabular}{c|rr|rr|rr}
+$p$ & $\#X(\mathbb F_p)$ & $\#X(\mathbb F_{p^2})$ & known$/p$ & known$/p^2$ & residual $T_1$ & residual $T_2$\\\hline
+7&152&3384&15&19&$-3$&51\\
+11&240&17016&11&19&$-3$&75
+\end{tabular}
+\end{center}
+
+The known lattice is nondegenerate by its height determinant. Poincaré duality on its three-dimensional orthogonal complement pairs eigenvalues with product $p^2$, so the three eigenvalues are $\epsilon p,\lambda,p^2/\lambda$, $\epsilon=\pm1$. Write $t=\lambda+p^2/\lambda$. The Lefschetz trace formula gives $T_1=\epsilon p+t$, $T_2=t^2-p^2$. The two rows force $(\epsilon,t)=(1,-10),(1,-14)$ respectively. In both rows $t/p$ is a rational noninteger, which rules out either eigenvalue of the pair being $p$ times a root of unity. The Tate theorem for K3 surfaces gives geometric Picard rank twenty in both reductions, all divisor classes being defined over $\mathbb F_{p^2}$ up to rational equivalence with rational coefficients. Indeed the nontrivial action on the image of the absolute Galois group in the geometric Néron--Severi group is finite, and every algebraic eigenvalue of Frobenius on $H^2(1)$ here has square one.
+
+By Artin--Tate for K3 surfaces, the discriminant squareclass over $\mathbb F_{p^2}$ is minus the product of the two residual factors at the Tate point; the factor $p^2$ and the order of the finite Brauer group are squares. Equivalently it is represented by
+\[
+ -p^2\big(1-\lambda^2/p^2\big)
+       \big(1-p^2/\lambda^2\big)=-(4p^2-t^2).
+\]
+The resulting squareclasses are $-6$ at $7$ and $-2$ at $11$. An intersection-preserving specialization from a rank-twenty characteristic-zero lattice would have finite index in both and force identical discriminant squareclasses. This proves $\rho(X)=19$. An algebraically closed extension of the characteristic-zero constant field preserves the Néron--Severi group, so the calculation bounds the geometric rank over $\mathbb C$. This is the two-reduction method of van Luijk; the Tate and Artin--Tate inputs here are unconditional.
+
+\emph{Saturation.} The lattice generated using $G,P$, torsion and fiber components has discriminant $4^3\,2^6\det(\operatorname{diag}(1/2,2))/4^2=256$, with positive sign from signature $(1,18)$. Its possible saturation index is a power of two. In the full two-descent map $Q\mapsto (X_Q,X_Q-S,X_Q-S+64)$, interpreted at two-torsion points by the usual tangent limit, write $a=s(s-4)$, $b=s+12$, $c=s+16$ and $C=S-64$. Modulo squares in $L$ the four images are
+\[
+ \begin{array}{c|ccc}
+ G&bc&b&c\\ P&a&1&a\\ T_S&S&S&1\\T_C&C&1&C .
+ \end{array}
+\]
+Here $T_S=(S,0)$ and $T_C=(S-64,0)$ generate the two-torsion. On the second coordinates take parity at an unramified preimage of $-12$ and at either pole of $s$. On the first coordinates take parity at a preimage of $-16$ and of $4$. The four columns in the indicated order give
+\[
+ \begin{pmatrix}
+ 1&0&1&0\\1&0&0&0\\1&0&0&1\\0&1&0&1
+ \end{pmatrix}
+ \quad\pmod{2}.
+\]
+Its determinant is odd, proving that these generators already span the requisite index-one Mordell--Weil lattice. All constants in the equations of the generators are rational.
+\end{proof}
+
+\begin{proposition}
+The quadratic twist over $\mathbb C(s)$ by $d=-3s(s+4)$ has Picard rank nineteen, Néron--Severi discriminant $32$, and Mordell--Weil group $\mathbb ZP_d\oplus(\mathbb Z/2)^2$. Its primitive section $P_d$ has height one. Its narrow Mordell--Weil group is generated by $2P_d$, of height four.
+\end{proposition}
+\begin{proof}
+The twist has fibers $I_2^*$ at zero, $I_0^*$ at $-4$, $I_2$ at $-12,4,-16$ and $I_4$ at infinity. Over $L$, its sections are the anti-invariants on $E$, namely $\mathbb ZP\oplus E[2]$. The height divides by two under descent. In polynomial twist coordinates $Y_d^2=X_d(X_d-dS)(X_d-d(S-64))$, the section is $(dX_P,4d^2s(s-4))$. The root lattice is $D_6+D_4+3A_1+A_3$, of rank sixteen and determinant $4\cdot4\cdot8\cdot4=512$. The rank and discriminant formulas give the assertion. The $D_6,D_4,A_1$ component groups have exponent two, and $P_d$ already meets the identity at the $I_4$ fiber. Thus its double is narrow. Torsion points at $4,-16$ have identical component patterns since the same labeled roots collide, whereas $P_d$ meets the nonidentity component only at $4$. No odd multiple can be made narrow by addition of torsion. A nonzero torsion section itself cannot be narrow by the height formula.
+\end{proof}
+
+\section{Exact torsion orders on smooth specialized fibers}
+
+\begin{theorem}
+Let $Z_n$ denote the divisor of smooth fibers on the $v$-line on which the marked section has exact order $n$, counted with the local intersection multiplicity of $[n]P$ with $O$. With $J_2(n)=n^2\prod_{p\mid n}(1-p^{-2})$,
+\[
+ \deg Z_1=0,\qquad \deg Z_2=1,\qquad \deg Z_6=22,\qquad
+ \deg Z_n=J_2(n)\quad(n\ge3,\ n\ne6).
+\]
+Every order $n\ge2$ therefore occurs on a smooth complex fiber. For $n>2$ the involution $v\mapsto-v$ acts freely on these divisors, and the degree on the $s$-line is half the displayed degree. The order-two point occurs at $s=-4$.
+\end{theorem}
+\begin{proof}
+First take the full divisor $D_n=([n]P)^*O$, including singular fibers on the minimal surface. The height of $nP$ is $2n^2$. Odd multiples have total component correction two, and even multiples have zero correction. Applying the height formula yields
+\[
+ \deg D_n=n^2-1-\boldsymbol{1}_{2\mid n}.
+\]
+At a place $z$ contributing to any $D_n$, let $d_z$ be the order of the reduction of $P$ in the smooth fiber of the Néron model (which may have several components). The place contributes exactly at multiples of $d_z$. Its multiplicity is constant on those multiples because the formal-group endomorphism $[k]$ has linear coefficient $k$, a unit in the characteristic-zero local ring. Separating exact orders by Möbius inversion yields degree $J_2(n)-\boldsymbol{1}_{n=1}-\boldsymbol{1}_{n=2}$ on the entire base, including singular fibers.
+
+We compute each singular contribution. For a nodal cubic $Y^2=(X-h)^2(X-e)$ the multiplicative parameter is $(r+k)/(r-k)$, where $r=Y/(X-h)$ and $k^2=h-e$. Its trace with its inverse equals $2(r^2+k^2)/(r^2-k^2)$, with $r^2=X-e$. A rational noninteger trace precludes finite order. At $4$ use the double of the section since the original point meets the other component. Its rational $X$ coordinate is
+\[
+ X_{2P}= -\frac{(s^2-8s-24)^2}{3s(s+4)}.
+\]
+The nodal traces at $4$ for $2P$, and at $-12,-16$ for $P$, are respectively $434/25$, $14/9$, and $34/15$. None of these fibers contributes.
+
+At the ramified preimage of zero the other component excludes order one and $2P$ meets $O$ simply. In fact in the quartic model
+\[
+ \mathcal X_{2P}=4(v^4+2v^2-9)^2/v^2 .
+\]
+Its pole at $v=0$ is double, and at $v=\infty$ its minimal coordinate $\mathcal X_{2P}/v^4$ also has a double pole. These give one simple intersection each. The first lies on the smooth fiber $s=-4$, the second on the singular fiber $s=0$.
+
+At the two points $D=0$ above $s=\infty$, the scaled cubic has double root $1$, simple root zero and $X_P/s^2=-3$. The torus trace is one, so the reduction has exact order six. Both intersections of $6P$ with $O$ are simple. This can be checked with a short duplication calculation: for $H_3=v^8+4v^6+22v^4+180v^2+81$ one has
+\[
+ \mathcal X_{3P}=-144D^2(v^2+6)(v^6+17v^4+3v^2+27)^2/H_3^2 .
+\]
+At $D=0$ the numerator has order precisely two, $H_3$ is a unit, and $A,B$ are nonzero. Since $\mathcal X_{2Q}=(\mathcal X_Q^2-AB)^2/(4\mathcal X_Q(\mathcal X_Q-A)(\mathcal X_Q-B))$, $\mathcal X_{6P}$ has a double pole there. Subtracting the one singular point at order two and the two singular points at order six proves the degree formulas. The two ramified points of the sign involution have orders two on the Néron model, so it acts freely for the smooth orders above two. The theorem counts degree with multiplicity.
+\end{proof}
+
+For example $H_3$ is squarefree and its eight roots are precisely the smooth points of exact order three. Thus the corresponding four $s$-values are distinct. The uniform theorem supplies a positive divisor at every higher order, even when a particular division polynomial is too large to display.
+
+\section{A single real period coordinate in the physical chamber}
+
+On $s>4$ put $m=1-64/S$, $K_c=K(1-m)$ and
+\[
+ \tau=\sqrt{\frac{s+12}{3(s-4)}},\qquad
+ U=\int_0^\tau\frac{dt}{\sqrt{(1+t^2)(1+mt^2)}},\qquad
+ \beta=\frac{U}{2K_c}.
+\]
+The distinguished incomplete Abel integral in the Legendre coordinate is $H=iU$. Its lattice is generated by $2K(m)$ and $2iK_c$ for the differential $-dx/(2y)$. Thus its real-period coefficient vanishes and its imaginary-period coefficient is exactly $\beta$. This choice starts at infinity with the positive imaginary endpoint ordinate. The later addition of $-K(m)$ that sets the mixed column at the zero meridian to zero translates this particular Abel coordinate by an absolute half-period. In this section torsion refers to the algebraic point $P$ with the unshifted Abel coordinate $H$.
+
+\begin{theorem}
+The function $\beta$ is a strictly decreasing real analytic diffeomorphism
+$(4,\infty)\to(1/6,1/2)$. For every $n\ge2$ the number of parameters in this chamber at which $P$ has exact order $n$ is
+\[
+ \#\{k\in\mathbb Z:\ n/6<k<n/2,\ \gcd(k,n)=1\}.
+\]
+Every such parameter is a simple point of the primitive specialization divisor. The set is nonempty for $n\ge3$ except $n=6$.
+\end{theorem}
+\begin{proof}
+Let $\mathcal L=\partial_s^2+p\partial_s+q$ be the homogeneous Picard--Fuchs operator, and let $T$ denote the forcing in the positive algebraic character frame. The relative-period calculation gives $\mathcal L(-\sqrt3 U/12)=T$ with
+\[
+ T=-\frac{s^3+20s^2+32s-192}
+ {2s(s-4)(s+6)(s+16)\sqrt{s+12}(s+4)^{3/2}}<0 .
+\]
+The numerator is positive at $4$ and strictly increasing thereafter. The integrating factor $\mu=(s-4)(s+16)/(s+6)$ satisfies $\mu'/\mu=p$. Substitution of $U=2K_c\beta$ and $\mathcal L K_c=0$ gives
+\[
+ (\mu K_c^2\beta')'=-2\sqrt3\,\mu K_c T>0 .
+\]
+At infinity $m=1+O(s^{-2})$ and $\tau=3^{-1/2}(1+8/s+O(s^{-2}))$. The integral and the complete period are analytic in $1/s$ there. Since $U=\arctan(1/\sqrt3)+2\sqrt3/s+O(s^{-2})$ and $2K_c=\pi+O(s^{-2})$, we obtain
+\[
+ \beta=\frac16+\frac{2\sqrt3}{\pi s}+O(s^{-2}),\qquad
+ \lim_{s\to\infty}\mu K_c^2\beta'=0 .
+\]
+The strict differential inequality implies $\beta'<0$ throughout the open interval. At $s\downarrow4$, $K_c=\int_0^\infty dt/\sqrt{(1+t^2)(1+mt^2)}$ tends to infinity, while its omitted tail is at most $1/(\tau\sqrt m)$, which is bounded. Hence $\beta\to1/2$ there.
+
+Exact order is equivalent to $\beta=k/n$ in lowest terms. The derivative of the local Abel coordinate of $nP$ at an intersection with the zero section is nonzero since $\beta'\ne0$, giving simple multiplicity. For odd $n\ge3$, choose $k=(n-1)/2$. For $n=2h$ with $h$ even take $k=h-1$, and for odd $h\ge5$ take $k=h-2$. Inspection of $n=2,6$ completes the count.
+\end{proof}
+
+Two further consequences describe the distribution of these physical parameters. Put
+$C_0=\operatorname{arsinh}\sqrt{3/5}$. As $s\downarrow4$, set $\delta=1/2-\beta$. Then
+\[
+ s-4\sim \frac{256}{5}\exp(-C_0/\delta).
+\]
+Indeed the substitution $z=t\sqrt m$ in the omitted tail gives
+$\int_{\tau\sqrt m}^\infty dz/(\sqrt{z^2+m}\sqrt{1+z^2})$.
+Its lower limit tends to $\sqrt{5/3}$; this uniformly convergent integral is $C_0+O(m)$. The standard complementary-period expansion $2K_c=\log(16/m)+O(m|\log m|)$ then gives $\log(16/m)=C_0/\delta+o(1)$. Finally $m\sim5(s-4)/16$. In particular the largest admissible numerator $k=(n-1)/2$ for an odd denominator $n$ gives $s-4\sim(256/5)\exp(-2nC_0)$.
+
+For any chamber subinterval $(a,b)$, the number of distinct torsion parameters there with order at most $N$ is
+\[
+ \frac{3}{\pi^2}\big(\beta(a)-\beta(b)\big)N^2+O(N\log N).
+\]
+For fixed denominator $n$, Möbius inversion gives $(\beta(a)-\beta(b))\varphi(n)+O(\sum_{d\mid n}1)$. Summing the usual totient and divisor estimates proves the formula, also for either open chamber endpoint by the calculated limits. Thus the limiting probability measure on the full chamber has density $3|\beta'(s)|\,ds$. The total count over the full chamber is $N^2/\pi^2+O(N\log N)$.
+
+\section{All torsion inputs of degree at most four}
+
+\begin{theorem}
+For finite $s$ of algebraic degree at most four with smooth original fiber, all torsion specializations are the roots of the following mutually disjoint irreducible polynomials. Both signs of the marked section have the indicated order.
+\[
+\begin{array}{c|c|l}
+[\mathbb Q(s):\mathbb Q]&\text{order}&\text{minimal polynomials}\\\hline
+1&2&s+4\\
+1&4&s-2,\ s+6\\
+2&4&s^2+4s+12,\ s^2-8s-24\\
+2&6&s^2-2s+12,\ s^2+10s+12\\
+3&6&s^3+6s^2+8s-12\\
+4&3&s^4+2s^3-20s^2-48s-72\\
+4&6&s^4+8s^3+28s^2-96s-432
+\end{array}
+\]
+There are twenty-two individual parameter values. In the positive chamber precisely two occur: $4+2\sqrt{10}$, of order four, and the unique root in $(4,5)$ of the order-three quartic.
+\end{theorem}
+\begin{proof}
+For $s\ne-4$ and smooth original fiber, the quadratic twist by $d(s)$ is an elliptic curve over $K=\mathbb Q(s)$ with full labeled two-torsion and the rational point $(dX_P,4d^2s(s-4))$. Torsion order is preserved under untwisting over the algebraic closure. For $[K:\mathbb Q]=1,2,4$, embed $K$ into a quartic extension of $\mathbb Q$ if necessary. By Derickx--Najman, \emph{Classification of torsion of elliptic curves over quartic fields} (2025), Theorem 1.1, a quartic torsion group containing $(\mathbb Z/2)^2$ has exponent dividing some member of $2,4,6,8,10,12,14,16,18$. The same bound holds in degree three by Derickx--Etropolski--van Hoeij--Morrow--Zureick-Brown, \emph{Sporadic cubic torsion} (2021), where the full-two-torsion possibilities have exponent $2k$, $k\le7$. At $-4$ the original smooth point has order two directly.
+
+For each admissible order use the elliptic division polynomial $\psi_n$ at $X_P$ on the original cubic. For odd $n$, put $f_n=\psi_n(P)$; for even $n$, put $f_n=(\psi_n/(2Y))(P)$. These are polynomials in $s$. Set $a=S$, $b=S-64$, $x=X_P$, $b_2=-4(a+b)$, $b_4=2ab$, $b_8=-(ab)^2$ and $h=x(x-a)(x-b)$. The initial values $f_1=f_2=1$ and
+\[
+ \begin{aligned}
+ f_3&=3x^4+b_2x^3+3b_4x^2+b_8,\\
+ f_4&=2x^6+b_2x^5+5b_4x^4+10b_8x^2+b_2b_8x+b_4b_8
+ \end{aligned}
+\]
+give every entry by the standard division recursions. For odd $2k+1$ subtract $f_{k-1}f_{k+1}^3$ from $f_{k+2}f_k^3$, multiplying the first term by $16h^2$ for even $k$ and the subtracted term by $16h^2$ for odd $k$. For even $2k$ the formula is
+\[
+ f_{2k}=f_k(f_{k+2}f_{k-1}^2-f_{k-2}f_{k+1}^2).
+\]
+After multiplying even rows by $s+4$ for the smooth zero of $Y_P$, remove all factors at singular finite fibers and all lower exact orders dividing $n$. This treats the original fibers even where the twist has bad reduction. For the remaining primitive polynomials, factorization over $\mathbb Q$ gives degrees in the following table. A superscript in this table is the number of distinct irreducible factors of that degree.
+\[
+\begin{array}{c|rrrrrrr}
+n&2&3&4&5&6&7&8\\\hline
+\text{degrees}&1&4&1^2,2^2&12&2^2,3,4&24&8^3\\[2pt]
+n&9&10&12&14&16&18&\\\hline
+\text{degrees}&36&6^2,12^2&16^3&12^2,24^2&32^3&18^2,36^2&
+\end{array}
+\]
+The reproducible certificate factors the polynomials over $\mathbb Z$, rebuilds each product and records all factors of degree at most four. Exact Sturm counts for $2\le n\le12$ independently recover the real-chamber count. For the order-three quartic the values at $4,5$ are $-200,63$, and the monotonicity theorem gives uniqueness. The degree bound and the listed admissible orders exhaust the possibilities.
+\end{proof}
+
+\begin{proposition}
+For every algebraic $s>4$, the unshifted period coordinate $\beta(s)$ is either rational or transcendental. Every rational $s>4$ gives a transcendental value. Among the algebraic $s>4$ of degree at most four, the two exceptional rational values are precisely the order-four value $1/4$ and the order-three value $1/3$ just specified.
+\end{proposition}
+\begin{proof}
+Choose the algebraic invariant differential $-dx/(2y)$ on the Legendre fiber. In its Lie coordinate put $\omega=2iK_c$. The exponential on $E\times E$ sends $(\omega,\beta\omega)$ to $(O,P)$, an algebraic point. If $\beta$ is algebraic, the vector lies on the line $y=\beta x$ defined over $\overline{\mathbb Q}$. The analytic subgroup theorem of Wüstholz gives a positive-dimensional connected algebraic subgroup whose Lie algebra contains this vector and is contained in the line, hence equals that line. Its first projection has nonzero differential and is an isogeny onto $E$. Therefore $(O,P)$ belongs to its finite kernel, and $P$ is torsion. Conversely, since $2K(m)$ is real, $2iK_c$ is purely imaginary, and $H=\beta\omega$ has zero real component, torsion gives $n\beta\in\mathbb Z$ for some $n$. The list of low-degree specializations now proves the remaining assertions. This argument uses the analytic subgroup theorem in the form of Huber--Wüstholz, \emph{Transcendence and linear relations of 1-periods}, Theorem 6.2.
+\end{proof}

@@ -1,0 +1,154 @@
+{
+  "indices_and_levels": [
+    {
+      "m": 1,
+      "index": 12288,
+      "level": 16,
+      "mixed_smith_factors": [
+        2,
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "m": 2,
+      "index": 98304,
+      "level": 16,
+      "mixed_smith_factors": [
+        4,
+        8,
+        8,
+        16
+      ]
+    },
+    {
+      "m": 3,
+      "index": 331776,
+      "level": 48,
+      "mixed_smith_factors": [
+        2,
+        4,
+        24,
+        48
+      ]
+    },
+    {
+      "m": 4,
+      "index": 786432,
+      "level": 16,
+      "mixed_smith_factors": [
+        8,
+        8,
+        16,
+        16
+      ]
+    },
+    {
+      "m": 5,
+      "index": 1536000,
+      "level": 80,
+      "mixed_smith_factors": [
+        2,
+        4,
+        40,
+        80
+      ]
+    },
+    {
+      "m": 6,
+      "index": 2654208,
+      "level": 48,
+      "mixed_smith_factors": [
+        4,
+        8,
+        24,
+        48
+      ]
+    },
+    {
+      "m": 8,
+      "index": 6291456,
+      "level": 32,
+      "mixed_smith_factors": [
+        8,
+        8,
+        32,
+        32
+      ]
+    },
+    {
+      "m": 15,
+      "index": 41472000,
+      "level": 240,
+      "mixed_smith_factors": [
+        2,
+        4,
+        120,
+        240
+      ]
+    },
+    {
+      "m": 16,
+      "index": 50331648,
+      "level": 64,
+      "mixed_smith_factors": [
+        8,
+        8,
+        64,
+        64
+      ]
+    },
+    {
+      "m": 21,
+      "index": 113799168,
+      "level": 336,
+      "mixed_smith_factors": [
+        2,
+        4,
+        168,
+        336
+      ]
+    }
+  ],
+  "physical_mod_2_power_orders": {
+    "2": 8,
+    "4": 256,
+    "8": 8192,
+    "16": 1048576,
+    "32": 268435456,
+    "64": 68719476736,
+    "128": 17592186044416
+  },
+  "exhaustively_enumerated_moduli": [
+    2,
+    4,
+    8
+  ],
+  "mixed_column_hnf": [
+    [
+      4,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      8,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      8
+    ]
+  ]
+}

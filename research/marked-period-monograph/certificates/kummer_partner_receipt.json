@@ -1,0 +1,49 @@
+{
+  "abelian_transcendental": [
+    2,
+    4,
+    -4
+  ],
+  "abelian_NS": [
+    -2,
+    -4,
+    4
+  ],
+  "product_isogeny_Smith": [
+    1,
+    1,
+    2,
+    4
+  ],
+  "endomorphism_order_index": 16,
+  "principal_polarization": [
+    1,
+    0,
+    1
+  ],
+  "elliptic_degree_four_kernels": [
+    [
+      0,
+      -1,
+      1
+    ],
+    [
+      4,
+      -1,
+      3
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      3
+    ]
+  ],
+  "surface_automorphism_on_abelian_H1": "[[1, 0, 2, 0], [0, 1, 0, -1], [1, 0, 1, 0], [0, -2, 0, 1]]",
+  "fixed_nodes": 4,
+  "Kummer_H2_characteristic": "(v^2-6*v+1)*(v-1)^10*(v+1)^10"
+}

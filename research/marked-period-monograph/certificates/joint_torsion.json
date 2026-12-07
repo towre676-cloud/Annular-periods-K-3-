@@ -1,0 +1,97 @@
+{
+  "doubling_G": "((s+6)^2,60*(s+6))",
+  "simultaneous_low_degree": [
+    {
+      "P_order": 2,
+      "s_minpoly_low_to_high": [
+        "4",
+        "1"
+      ],
+      "G_order": "infinite"
+    },
+    {
+      "P_order": 3,
+      "s_minpoly_low_to_high": [
+        "-72",
+        "-48",
+        "-20",
+        "2",
+        "1"
+      ],
+      "G_order": "infinite"
+    },
+    {
+      "P_order": 4,
+      "s_minpoly_low_to_high": [
+        "-2",
+        "1"
+      ],
+      "G_order": "infinite"
+    },
+    {
+      "P_order": 4,
+      "s_minpoly_low_to_high": [
+        "6",
+        "1"
+      ],
+      "G_order": 4
+    },
+    {
+      "P_order": 4,
+      "s_minpoly_low_to_high": [
+        "12",
+        "4",
+        "1"
+      ],
+      "G_order": "infinite"
+    },
+    {
+      "P_order": 4,
+      "s_minpoly_low_to_high": [
+        "-24",
+        "-8",
+        "1"
+      ],
+      "G_order": "infinite"
+    },
+    {
+      "P_order": 6,
+      "s_minpoly_low_to_high": [
+        "12",
+        "-2",
+        "1"
+      ],
+      "G_order": "infinite"
+    },
+    {
+      "P_order": 6,
+      "s_minpoly_low_to_high": [
+        "12",
+        "10",
+        "1"
+      ],
+      "G_order": "infinite"
+    },
+    {
+      "P_order": 6,
+      "s_minpoly_low_to_high": [
+        "-12",
+        "8",
+        "6",
+        "1"
+      ],
+      "G_order": "infinite"
+    },
+    {
+      "P_order": 6,
+      "s_minpoly_low_to_high": [
+        "-432",
+        "-96",
+        "28",
+        "8",
+        "1"
+      ],
+      "G_order": "infinite"
+    }
+  ]
+}

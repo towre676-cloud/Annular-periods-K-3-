@@ -1,0 +1,220 @@
+\section{A modular deformation and its exact period point}
+\label{sec:modular-deformation}
+
+The two elliptic moduli of the Kummer presentation can be determined
+algebraically by moving the marked section in a one-parameter family. Write
+$t=s/4$ and normalize the cubic coordinate by $X=X_E/16$. For a new
+parameter $k$ use
+\[
+ S_k=t(t-k),\qquad b=1-k,\qquad
+ Y^2=t(t+1)X(X-S_k)(X-S_k+b).
+\]
+This double-cover convention is birational over the parameter field to the
+usual polynomial quadratic twist. Complex constant scalings at $k=-3$
+identify it with the physical twist. The algebraic section follows from
+$X_P=kt(t-1)$, $X_P-S_k=(k-1)t^2$ and
+$X_P-S_k+b=(k-1)(t^2-1)$; a square root of $k$ in the constant field
+supplies the remaining factor. It is generically nontorsion since it
+specializes at $k=-3$ to the nontorsion physical section. The generic
+fiber and root configuration is constant off a finite set. Thus the
+fiber, sections and reducible fiber components span a rank-nineteen
+algebraic subsystem. This rank is exact at a very general parameter
+by specialization to $-3$. Individual algebraic classes may be permuted
+as $k$ varies; their saturated span, and its integral orthogonal
+complement, are preserved by monodromy.
+
+\begin{theorem}[The deformation equation]
+\label{thm:k3-deformation}
+Set $r=t(t-k)+(1-k)u$ and $F=[t(t+1)u(u+1)r]^{-1/2}$. A holomorphic
+two-form on the minimal surface is represented by $F\,dt\wedge du$.
+Its periods satisfy
+\begin{align*}
+ 0={}&4k(k-1)^2(k+1) f''' +6(k-1)(4k^2+k-1) f''\\
+    &+(27k^2-14k-5) f' +(3k-1)f .
+\end{align*}
+For $x=((k-1)/(k+1))^2$, multiplication by $\sqrt{(k+1)/2}$
+takes this equation to the symmetric square of the Gauss equation
+with parameters $(1/8,3/8;1)$ in $x$. Its holomorphic solution
+normalized to $f(1)=1$ is
+\[
+ \sqrt{\frac{2}{k+1}}\,
+ {}_3F_2\!\left(\frac14,\frac12,\frac34;1,1;
+                     \left(\frac{k-1}{k+1}\right)^2\right).
+\]
+\end{theorem}
+\begin{proof}
+Substitute $X=S_k+(1-k)u$ in $dt\wedge dX/Y$. The factor $1-k$ in
+the wedge numerator cancels the one from the square root of
+$(X-S_k)(X-S_k+b)$, proving the asserted normalization up to its
+constant sign. The form extends to the minimal elliptic K3 by the
+canonical bundle formula. With $L$ the displayed scalar operator, set
+\begin{align*}
+ A={}&-2(3k-1)t^3+(7k+1)t^2+2(k-1)(3k-7)tu+k(3k-7)t\\
+     &-3(k-1)^2u^2-2(k-1)(3k-7)u,\\
+ B={}&(3k^2-18k+23)t^2-6(k-1)^2tu+2k(3k-7)t-(k-1)(3k-7)u .
+\end{align*}
+One has the rational differential identity
+\[
+ LF=\partial_t\!\left(\frac{t(t+1)AF}{2r^2}\right)
+     +\partial_u\!\left(\frac{u(u+1)BF}{2r^2}\right).
+\]
+For direct verification use
+$\partial_k^i F=(1/2)_i(t+u)^i r^{-i}F$ and clear $r^3/F$.
+A nonzero local two-torus period suffices by the irreducibility
+argument below. At $k=1$ take $0<|t|<1$ and $|u|>1$ fixed on
+coordinate circles. The normalized constant term of
+$[(1-t^2)(1+1/u)]^{-1/2}$ is one. The lifted torus and its period
+continue holomorphically for $k$ sufficiently close to one.
+
+Let $\theta=x\partial_x$. Direct conjugation of
+\[
+ \theta^3-x(\theta+1/4)(\theta+1/2)(\theta+3/4)
+\]
+by the variable change and factor in the assertion gives $L$ up to
+a nonzero rational factor. It suffices to replace $\theta$ by
+$\frac{k^2-1}{4}(\partial_k+1/(2(k+1)))$ before expansion.
+Clausen's square identity, or direct symmetric-square differentiation,
+identifies the third-order equation with the square of the Gauss
+equation of parameters $(1/8,3/8;1)$. Its exponent differences at
+$0,1,\infty$ are $0,1/2,1/4$. The Schwarz map uniformizes the hyperbolic
+triangle orbifold of signature $(\infty,2,4)$ by Schwarz's triangle
+theorem. Its projective monodromy is nonelementary and Zariski dense.
+This remains true on the degree-two orbifold pullback. Its symmetric
+square is irreducible, so continuations of one nonzero period span
+the full third-order solution space. The geometric transcendental
+local system has rank three, so these are all of its periods.
+\end{proof}
+
+\begin{theorem}[Identification with the marked arithmetic period]
+\label{thm:fricke-identification}
+For the marked $\tau$ determined by $T(Y)$, the Fricke coordinate is
+\[
+ H=128\frac{k^2+6k+1}{(k-1)^2}.
+\]
+The two elliptic $j$-invariants of the Kummer partner are the roots of
+\[
+ J^2-(H^2+49H-6656)J+(H+272)^3=0.
+\]
+In particular their values at $k=-3$ are
+$-2848\pm544\sqrt{-3}$. A model for one factor and its $2$-isogenous
+partner is, with $r_0^2=k$ and $a=(r_0-1)^2/(8(r_0^2+1))$,
+\[
+ E:\ v^2=w^3+w^2+aw,\qquad
+ E':\ v^2=w^3-2w^2+(1-4a)w .
+\]
+At the physical point $a=(1+\sqrt{-3})/8$. There $E'$ is the
+quadratic twist by $-2$ of the Galois conjugate of $E$.
+\end{theorem}
+\begin{proof}
+We identify the monodromy acting on the integral K3 period, since an
+unmarked differential equation can leave a real projective change of
+coordinate in its Schwarz map. Over the smooth locus parallel translate
+the saturated orthogonal complement of the nineteen known classes from
+$k=-3$. The result is an integral local system with underlying quadratic
+lattice $T$ from Theorem~\ref{thm:trans-lattice}. The three components
+of its period in any flat basis span the same irreducible solution space
+as the squares and products of two independent Gauss solutions. Their
+coordinate vectors consequently differ by an invertible constant
+three-by-three matrix and a common scalar gauge. The polarized period
+line runs on the isotropic conic. The matrix must carry the whole Gauss
+Veronese conic onto this period conic, since their intersection contains
+infinitely many points after the change. The resulting projective
+change between their conic parameters is a M\"obius map.
+
+In the matrix model of the period lattice, the isotropic line has kernel
+or image coordinate $-2(y+z)/x=-\tau$ (image and kernel coincide).
+Changing the sign of this coordinate conjugates by a diagonal reflection
+normalizing $\Gamma^0(2)^+$. Hence the effective integral period
+stabilizer on the marked parameter $\tau$ is $\Gamma^0(2)^+$, and the
+geometric projective monodromy is contained in it. The Schwarz
+developing map covers one half-plane. The M\"obius conjugation transports
+its boundary to the limit set of the geometric group. This group lies
+in $\mathrm{PSL}_2(\mathbb R)$; since the triangle subgroup is cofinite,
+its conjugated limit set is an entire circle and must equal the real
+boundary of this half-plane. Selecting the positive period component
+therefore makes the conjugating map an isometry of half-planes. This
+also proves that the marked period map is a uniformization on the
+orbifold universal cover.
+
+Under $x=((k-1)/(k+1))^2$, the base orbifold has one cusp at $1$ and
+three points of order two at $0,-1,\infty$. Indeed the branch at $1$
+is over the cusp, the branch at $-1$ is over order four, and $0,\infty$
+map simply to the order-two point. Any additional parameter values
+removed to specify a smooth Weierstrass family have trivial projective
+monodromy and regular developing map. The absolute orbifold Euler
+characteristic is $1/2$, while that of $\Gamma^0(2)^+$ is $1/4$.
+The projective monodromy, with its now identified hyperbolic metric,
+has index two in the integral group. The degree-two orbifold quotient
+thus has a nontrivial deck involution on the compactified $k$-line.
+It fixes $1$ and permutes $0,-1,\infty$. There is just one such
+involution: $k\mapsto1/k$. To check this, the three transpositions
+give $1/k,-1-k,-k/(1+k)$; only the first fixes $1$. Its second fixed
+point $-1$ must lie over the order-four point, and $0,\infty$ together
+over the order-two point. This identifies the marked quotient without
+a numerical choice of branch.
+
+For the final normalization, a generic elliptic curve with chosen
+cyclic subgroup of order two has model $v^2=w(w^2+w+a)$; the marked
+point is $(0,0)$. Put $h=16/a-64$, which is a rational coordinate on
+the coarse curve of such pairs. The elementary $2$-isogeny quotient
+has the second equation in the theorem. The cubic invariants give
+the unordered elliptic moduli
+\[
+  j=(h+256)^3/h^2,\qquad j'=(h+16)^3/h.
+\]
+Dual isogeny interchanges these values and sends $h$ to $4096/h$.
+The quotient coordinate $H=h+4096/h$ has its cusp at infinity and
+its Fricke fixed points at $H=128,-128$. At $h=-64$ the common
+$j$ is $1728$ and the chosen order-two subgroup is stable under an
+order-four automorphism, so it has effective stabilizer two before
+taking the Fricke quotient and four after it. At $h=64$ the common
+$j$ is $8000$, giving stabilizer two after the quotient.
+These coordinates describe $\{j(\tau),j(-2/\tau)\}$ since
+$\tau/2$ and $-2/\tau$ are equivalent for $j$.
+The rational function on the $k$-line with deck transformation $1/k$
+and these three normalized values is the stated $H$. Its two lifts
+are $h=64(r_0+1)^2/(r_0-1)^2$ and its Fricke transform.
+Expanding the sum and product gives the displayed quadratic.
+At $k=-3$ one obtains $H=-64$ and the polynomial
+$J^2+5696J+8998912$; the stated cubic models follow immediately.
+\end{proof}
+
+In particular the marked $\tau$ is transcendental by Schneider's
+theorem on algebraic arguments with algebraic modular invariant:
+$E_\tau$ is non-CM and $j(\tau)$ is algebraic.
+
+\subsection{All rational parameters with CM period}
+For a smooth member of the rank-nineteen variation the period has
+Picard number twenty exactly when either elliptic factor has complex
+multiplication. The same period criterion makes sense at every
+noncuspidal orbifold completion point. The complete list of rational
+parameters, with the CM order discriminant of both factors, is
+\[
+\begin{array}{c|l@{\qquad}c|l}
+-4&-1&-7&-25/7,\;-7/25\\
+-8&0,\;\infty&-24&1/2,\;2\\
+-40&4/5,\;5/4&-72&24/25,\;25/24\\
+-88&49/50,\;50/49&-232&4900/4901,\;4901/4900 .
+\end{array}
+\]
+Here $0,-1,\infty$ are orbifold points of the completed period
+variation. To prove exhaustiveness, for rational $k$ both elliptic
+moduli solve a polynomial of degree at most two over $\mathbb Q$.
+If they are nonrational CM values they are Galois conjugates, with
+the same order discriminant of class number two. If one is rational,
+both are rational and their discriminants each have class number one.
+Use the complete list of nine and eighteen maximal orders of class
+numbers one and two (Watkins, \emph{Class numbers of imaginary
+quadratic fields}, Math. Comp. 73 (2004), 907--938) and the ring
+class number formula for nonmaximal orders. There are thirteen and
+twenty-nine order discriminants in total. For each pair of rational
+class-number-one values, or each quadratic Hilbert class polynomial,
+let $S$ and $N$ denote trace and product. Set $H=\sqrt[3]{N}-272$
+using the real cube root. It must be rational, must satisfy
+$H^2+49H-6656=S$, and
+\[
+ (H-128)k^2-(2H+768)k+(H-128)=0
+\]
+must have a rational projective root. Exact integer evaluation of the
+$91+29$ possibilities gives the table; the accompanying verifier
+recomputes the Hilbert class polynomials and all three tests.

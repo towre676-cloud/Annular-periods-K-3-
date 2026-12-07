@@ -1,0 +1,202 @@
+{
+  "source_sha256": "d877475ad297cb25575874a25bdd061ba5cc2755dbe1093734d6b1ba4d17df2c",
+  "meridian_order": [
+    "4",
+    "0",
+    "-4",
+    "-12",
+    "-16",
+    "infinity"
+  ],
+  "characters": {
+    "1": {
+      "rank": 3,
+      "gram": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          -2,
+          0
+        ],
+        [
+          0,
+          0,
+          -4
+        ]
+      ],
+      "determinant": 16,
+      "smith_factors": [
+        2,
+        2,
+        4
+      ]
+    },
+    "5": {
+      "rank": 4,
+      "gram": [
+        [
+          -2,
+          4,
+          -2,
+          0
+        ],
+        [
+          4,
+          8,
+          -2,
+          8
+        ],
+        [
+          -2,
+          -2,
+          0,
+          -4
+        ],
+        [
+          0,
+          8,
+          -4,
+          4
+        ]
+      ],
+      "determinant": 32,
+      "smith_factors": [
+        2,
+        2,
+        2,
+        4
+      ]
+    }
+  },
+  "symbolic_product_for_all_m": true,
+  "independent_normal_form_checks": [
+    {
+      "m": 1,
+      "index_in_seven_coordinates": 2,
+      "physical_divisor": null,
+      "restriction_smith": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "m": 2,
+      "index_in_seven_coordinates": 1,
+      "physical_divisor": 1,
+      "restriction_smith": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "m": 3,
+      "index_in_seven_coordinates": 2,
+      "physical_divisor": null,
+      "restriction_smith": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "m": 4,
+      "index_in_seven_coordinates": 2,
+      "physical_divisor": 2,
+      "restriction_smith": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "m": 5,
+      "index_in_seven_coordinates": 2,
+      "physical_divisor": null,
+      "restriction_smith": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "m": 6,
+      "index_in_seven_coordinates": 1,
+      "physical_divisor": 1,
+      "restriction_smith": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "m": 8,
+      "index_in_seven_coordinates": 2,
+      "physical_divisor": 2,
+      "restriction_smith": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "m": 12,
+      "index_in_seven_coordinates": 2,
+      "physical_divisor": 2,
+      "restriction_smith": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "m": 13,
+      "index_in_seven_coordinates": 2,
+      "physical_divisor": null,
+      "restriction_smith": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "m": 16,
+      "index_in_seven_coordinates": 2,
+      "physical_divisor": 2,
+      "restriction_smith": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "half_class": [
+    0,
+    -1,
+    -2,
+    1
+  ],
+  "half_class_norm": 4,
+  "half_class_pairing_divisor": 2,
+  "orthogonal_bar_gram_diagonal": [
+    -2,
+    4,
+    -4
+  ],
+  "orthogonal_sum_index": 2
+}

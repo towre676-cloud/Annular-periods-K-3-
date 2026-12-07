@@ -1,0 +1,46 @@
+{
+  "abelian_square_j": 54000,
+  "meridian_order": [
+    "4",
+    "0",
+    "-4",
+    "-12",
+    "-16",
+    "infinity"
+  ],
+  "geometric_parabolic_gram": [
+    [
+      -4,
+      6,
+      2
+    ],
+    [
+      6,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ]
+  ],
+  "absolute_twist_discriminant": 12,
+  "primitive_algebraic_Q_norm": -6,
+  "characteristic_parities": [
+    [
+      0,
+      1,
+      1
+    ]
+  ],
+  "characteristic_B_square_mod_8": 1,
+  "transcendental_twist_diagonal": [
+    2,
+    6
+  ],
+  "transcendental_cover_diagonal": [
+    4,
+    12
+  ]
+}

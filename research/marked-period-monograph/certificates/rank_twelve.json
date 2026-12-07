@@ -1,0 +1,37 @@
+{
+  "source_sha256": "6d1db2bd808622da52962a9fb2f7cc1061053282d23189e45743cb8efbd1ccb0",
+  "section_Q": {
+    "X": "(s+6)^2",
+    "Y": "60*(s+6)",
+    "half_abel_forcing": "-15/(s+6)^3"
+  },
+  "correction_for_existing_F_arrow": "-27*s**2/320 - 77*s/320 + 305/96 - 110/(3*s + 36)",
+  "half_abel_multiplier": "1/2",
+  "new_forcing_in_marked_four_state_order": [
+    "0",
+    "(s + 4)**(-2)",
+    "0",
+    "(s**2 - s + 4)/(16*s*(s + 4)**2)"
+  ],
+  "new_scalar_elliptic_forcing": "(3*s + 28)/((s + 4)*(s + 6)**2)",
+  "minus_four_residue": [
+    -4,
+    4
+  ],
+  "infinity_character_multiplier": "-1/8",
+  "local_partitions_checked_against_external_certificate": true,
+  "euler_rank_11": [
+    -1,
+    -110
+  ],
+  "euler_rank_12": [
+    1,
+    -110
+  ],
+  "rank_12_parabolic_H1": 0,
+  "rank_12_adjoint_parabolic_H1": 112,
+  "rank_12_galois_dimensions": {
+    "connected": 51,
+    "unipotent": 42
+  }
+}

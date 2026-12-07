@@ -1,0 +1,81 @@
+\section{Field degrees, primitive logarithms and the connectedizing cover}
+\label{sec:fields}
+Let $V$ be the eleven-dimensional solution representation, $U$ the unipotent radical and $G$ the full differential Galois group. All field degrees in this section are transcendence degrees over $k=\mathbb C(s)$. A fundamental matrix, a single vector solution, and one scalar evaluation of such a solution define different field questions.
+
+\begin{theorem}[Fields and observables]
+The full Picard--Vessiot field has transcendence degree $48$. The radical $U$ has lower central dimensions $39,16,4,0$, and its center has dimension four. The connected group has one-dimensional additive abelianization. For a solution with nonzero positive-sunrise projection the eleven coordinate functions are algebraically independent over $k$. Its continuations generate the Picard--Vessiot field. All these assertions about transcendence degree persist after any finite algebraic base extension.
+\end{theorem}
+\begin{proof}
+Picard--Vessiot dimension equals the dimension of the differential Galois group. Regular singularity holds for each elliptic and character constituent. Successive extensions of regular singular connections on a curve remain regular singular (or integrate the moderate-growth diagonal fundamental matrices by variation of constants). The rational full system is therefore regular singular at every point, including infinity. Schlesinger density identifies the Zariski closure of analytic monodromy with $G$ \cite{vdps}.
+
+For the strict lower blocks, the $j$th Lie lower central space consists of all blocks that end a directed path of length at least $j$. The matrix units prove both inclusions by composition along the path. There are five blocks at length at least two, with dimensions $4,2,4,4,2$. At length three only $P\to E$ survives. Every other nonzero block brackets nontrivially with a matrix unit on its source or target side, since $P,E$ are the unique minimal and maximal vertices. Bracketing a fixed block with an elementary matrix isolates its specified row or column, so different blocks do not produce a central linear combination. This gives the center and lower central series. In particular $U$ is metabelian and has nilpotency class three. In the abelianization of $G^\circ$, all semisimple factors and all adjacent arrow spaces with nontrivial semisimple action disappear. The single remaining adjacent arrow is $c_1\to c_5$. Its additive primitive on the sign cover is the logarithm of $(s+\sqrt{s^2-16})/4$; adding the algebraic term in the Kummer frame gives the original solution. A component of $G$ changes the sign of that arrow, so the abelianization of the full algebraic group is $(\mathbb Z/2)^3$.
+
+In a fiber, every nonzero $P$ vector has full $\mathrm{SL}_2$ orbit in $P\setminus\{0\}$. The independent block maps from $P$ to each other vertex give arbitrary values in all nine remaining coordinates. The orbit is therefore the dense open set of vectors with nonzero $P$ projection. The fiber of a Picard--Vessiot torsor linearizes the action, so the field of a vector has transcendence degree its orbit dimension. Equivalently, a polynomial relation over $k$ among these coordinates would vanish on their entire dense orbit after enlarging to the Picard--Vessiot field. The monodromy orbit spans $V$ by density. Selecting eleven independent continued vectors gives a fundamental matrix. Finally finite base changes preserve the connected group and these dimensions.
+\end{proof}
+
+There is a precise criterion for an observable to retain every solution. Every nonzero invariant subspace of $V$ contains the marked elliptic plane $E$. Indeed a vector with a component outside $E$ yields a nonzero vector in $E$ on applying the available elementary map from that component to $E$. The marked $\mathrm{SL}_2$ then gives the whole plane. Thus a rational row observable which does not vanish identically on $E$ maps the local solution space injectively to scalar functions. Its universal scalar order is eleven. Paired with a single solution with nonzero $P$ projection it still has exact order eleven, by the orbit-span argument. Neither the degree of a specialized complex number nor a signed contour coefficient is determined by this criterion.
+
+\begin{proposition}[The minimal cover]
+The connected component is obtained on the degree-eight cover with function field
+\[
+ k(\sqrt{s},\sqrt{s-4},\sqrt{s+4}).
+\]
+Its smooth projective model is the elliptic curve $C:y^2=x(x-4)(x+4)$, and its map to the $s$-line is $s=x(2Q)$ for $Q=(x,y)\in C$. It has $j=1728$ and deck group $(\mathbb Z/2)^3$.
+\end{proposition}
+\begin{proof}
+These square roots generate exactly the three independent character fields. The identity component surjects onto the entire continuous part, so their common kernel gives the minimal connectedizing field. For a root $a\in\{0,4,-4\}$ and the other two roots $b,c$, the duplication law gives
+\[
+ x(2Q)-a=\left(\frac{(x-a)^2-(a-b)(a-c)}{2y}\right)^2,
+ \qquad x(2Q)=\frac{(x^2+16)^2}{4y^2}.
+\]
+Thus the three roots lie in the function field of $C$. The degree of $Q\mapsto x(2Q)$ is eight, proving equality. Ramification occurs over $0,4,-4,\infty$, with four points of index two over each. Their inertia independently changes the appropriate signs, with the product relation. The short Weierstrass equation $y^2=x^3-16x$ gives the stated invariant.
+\end{proof}
+
+\subsection{Which exterior tensors survive}
+The full group has a unique alternating form on $V$ up to scaling, namely the pullback of the alternating area on $P$. It has rank two. A nonzero invariant symmetric form does not exist: invariance under the independent elliptic groups restricts bilinear pairings to equal types; invariance under the independent elementary maps eliminates all pairings away from $P$. The only bilinear form on that standard plane is alternating. These facts also follow directly by pairing an arbitrary vector with the image of a single matrix unit. In particular one cannot put a flat nondegenerate intersection form on the full eleven coordinates.
+
+In degree $j$, invariants of $\bigwedge^j V$ and $\bigwedge^j V^*$ are obtained by a finite subset calculation. A wedge basis monomial must include both basis vectors of an elliptic plane or neither, by the diagonal tori. A root map from coordinate $i$ to $h$ then forces inclusion of $h$ whenever it contains $i$. For a fixed root map all its nonzero images on wedge basis elements are distinct, which excludes cancellation between failed monomials. Reversing the arrows gives the dual answer. In the full group one also imposes even parity for each of the independent signs. For degrees $0$ through $11$ in order this gives
+\[
+\begin{array}{c|rrrrrrrrrrrr}
+ &0&1&2&3&4&5&6&7&8&9&10&11\\\hline
+ V,\ G^\circ&1&0&1&4&7&7&4&2&2&1&0&1\\
+ V^*,\ G^\circ&1&0&1&2&2&4&7&7&4&1&0&1\\
+ V,\ G&1&0&1&1&1&1&0&0&0&0&0&0\\
+ V^*,\ G&1&0&1&1&1&1&1&1&0&0&0&0 .
+\end{array}
+\]
+The determinant character of $V$ is $c_1c_5$. This accounts for the change in top degree. The same full-block action forces $\operatorname{End}_G(V)=\mathbb C$: commutation with all elementary maps from $P$ and into $E$ forces scalar action on their intervening coordinates, with a possible remaining map $P\to E$ excluded by the independent elliptic factors.
+
+\subsection{All single-solution field degrees}
+One can also treat the exceptional solutions that have zero projection on $P$. Fix a Levi-compatible constant splitting of the solution representation. In the partial order of the block graph, let $A$ be the set of minimal vertices carrying a nonzero component of a solution vector. This support is well defined under the triangular action, and is an antichain. A nonzero vector in the two-dimensional $\eta$ multiplicity space selects a line there. It gives one minimal character coordinate. Write $D(A)$ for all strict descendants of $A$ and $d_b$ for a full vertex dimension. Then the single-vector field has degree
+\[
+ \sum_{b\in D(A)}d_b + 2\,\#\{a\in A:a\in\{P,M,E\}\}.
+\]
+Indeed each descendant ranges freely under its block maps, each minimal elliptic vector ranges on its punctured plane, and minimal character coordinates have finite orbits. In the span of the full monodromy orbit the descendants still occupy their full spaces. Each minimal elliptic vertex contributes two dimensions and each minimal character vertex contributes one. To see the last assertion, distinct characters on the minimal vertices can be isolated by their sign idempotents. After passing to the sign cover their joint minimal character vector spans just one line. Via the cyclic observation $Y_9$ the span dimension is the minimal scalar order. This follows either from differential descent of the invariant subspace or by restricting the cyclic derivative rows to that subspace.
+
+For the continued field over the original base, assign each descendant its full dimension and each minimal vertex the dimension just specified, calling these $w_a$ and putting $w_a=0$ elsewhere. The group of the restricted representation has dimension
+\[
+ 3\,\#\{a\in\{P,M,E\}:w_a>0\}+\sum_{a\prec b}w_aw_b .
+\]
+Each original arrow space restricts surjectively to its whole rectangular block between the surviving spaces. Independent blocks still act independently. The selected vector is cyclic in its own orbit span, so its continuations generate the corresponding Picard--Vessiot field. This gives the complete classification below. The zero solution has order and both degrees zero.
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Minimal support & Single degree & Scalar order & Order on sign cover & Continued degree\\
+\midrule
+$P$ &11&11&11&48\\
+$M$ &7&7&7&22\\
+$E$ &2&2&2&3\\
+$\eta$, $1$, or $c_5$ individually &2&3&3&5\\
+$c_1$ &3&4&4&8\\
+$M,1$ &7&8&8&24\\
+$M,c_1$ &7&8&8&25\\
+$\eta,1$ or $\eta,c_5$ or $1,c_5$ &2&4&3&7\\
+$\eta,c_1$ or $1,c_1$ &3&5&4&10\\
+$M,1,c_1$ &7&9&8&27\\
+$\eta,1,c_1$ &3&6&4&12\\
+$\eta,1,c_5$ &2&5&3&9\\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular the list of nonzero single-solution degrees is $\{2,3,7,11\}$. These support computations also classify invariant subspaces over the original base. An invariant subspace is a sum of a choice of full or zero elliptic and distinct-character spaces, together with an arbitrary subspace of the two-dimensional $\eta$ multiplicity space. Any nonzero choice at a vertex forces every strict descendant to be full. Conversely each such assignment is invariant. This follows by complete reducibility for the full diagonal group and the independent elementary arrow maps. In particular the unique simple submodule is $E$ and the unique simple quotient is $P$. Determining a support for a separately specified physical boundary vector requires its projection into these graded coordinates.

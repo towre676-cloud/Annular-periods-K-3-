@@ -1,0 +1,24 @@
+\section{Simultaneous torsion of the two marked sections}\label{sec:jointtorsion}
+The absolute section $Q=((s+6)^2,60(s+6))$ and the multisection $P$ can be studied on the same conic base. At $G$ the tangent has slope $s+22$, giving $Q=2G$ by the duplication law. Thus $Q$ has height one on the original surface and two on the cover. On the original surface the narrow Mordell--Weil group is $4\mathbb ZG$. Indeed, an odd multiple of $G$ has an odd component at the $I_4$ fiber even after a two-torsion translation. An element in $2G+4\mathbb ZG$ meets only the nonidentity component at infinity; every nonzero two-torsion translation changes a component at a finite fiber. The multiple $4G$ meets the identity component everywhere.
+
+\begin{theorem}
+Only finitely many smooth complex parameters have both $P$ and $G$ torsion. Among those with $[\mathbb Q(s):\mathbb Q]\le4$, the complete simultaneous locus is $s=-6$. At this parameter the two sections generate $E[4]$ over $\mathbb Q(i)$. For a smooth rational parameter, $G$ is torsion exactly when
+\[
+ s+6\in\{0,\ \pm15,\ \pm15/4,\ \pm15/2\}.
+\]
+The sole rational value in $s>4$ is $s=9$, where $G$ has order six and $Q$ has order three.
+\end{theorem}
+\begin{proof}
+On an additional finite cover the indicated cubic is Legendre with nonconstant parameter $\lambda=(S-64)/S$. Its two marked points give an algebraic curve in the square of the Legendre family. Their positive definite generic height matrix rules out an integral dependence, including after the finite cover. The simultaneous torsion finiteness is therefore the $n=2$ case of Barroero--Capuano, \emph{Linear relations in families of powers of elliptic curves}, Algebra Number Theory 10 (2016), Theorem 1.1.
+
+For degree at most four, use the ten minimal polynomials in the classification of $P$. The full rational two-torsion over $\mathbb Q(s)$ bounds the possible specialized orders of $G$ by divisors of the even integers through $18$, by the same quartic and cubic torsion classifications. The certificate evaluates the normalized division polynomials at $X_G=(s+12)(s+16)$ and takes their gcds with all ten factors. The only torsion case is $s=-6$, with $P,G$ both of order four. Here $[2]G=(0,0)$ and $[2]P=(-100,0)$ are independent in $E[2]$. Therefore $G,P$ form a basis of $E[4]$; the conic ordinate is $u=\pm6i$.
+
+For rational $s$, Mazur's classification with full rational two-torsion bounds the possible order of $2G$ by $1,2,3,4$. Write $t=s+6$. The point $Q=(t^2,60t)$ has order two exactly at $t=0$. Evaluation of the normalized division polynomials gives
+\[
+ \psi_3(Q)=-256(t-15)(t+15)(4t-15)(4t+15),
+\]
+\[
+ (\psi_4/(2Y))(Q)=-4096(2t-15)(2t+15)(4t^2+225)(17t^2-450).
+\]
+The displayed rational values are all smooth. At $t=15$ we have $X_G\ne X_Q$ and $[2]G=Q$ of order three; hence $G$ cannot have order three and has order six.
+\end{proof}
