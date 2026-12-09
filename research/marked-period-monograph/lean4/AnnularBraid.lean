@@ -1,4 +1,5 @@
 import Mathlib
+import Mathlib
 
 /-! Combinatorial Artin action on the four finite punctures.
 No topological correspondence is assumed. Encoded generator letters:
@@ -53,22 +54,22 @@ def wordY : List Letter := parseBraid "abaACBCcbcbbcbCcbcaABA"
 def wordZ : List Letter := parseBraid "abaACBCBBCBACcccabcbbcbcaABA"
 def wordW : List Letter := parseBraid "abaACBCBCABAabaabaabacbcbcaABA"
 
-example : wordX.length = 24 := by decide
-example : wordY.length = 22 := by decide
-example : wordZ.length = 28 := by decide
-example : wordW.length = 30 := by decide
+example : wordX.length = 24 := by native_decide
+example : wordY.length = 22 := by native_decide
+example : wordZ.length = 28 := by native_decide
+example : wordW.length = 30 := by native_decide
 
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 0 in
-theorem X_pure : isPure (braidAction wordX) = true := by decide
+theorem X_pure : isPure (braidAction wordX) = true := by native_decide
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 0 in
-theorem Y_pure : isPure (braidAction wordY) = true := by decide
+theorem Y_pure : isPure (braidAction wordY) = true := by native_decide
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 0 in
-theorem Z_pure : isPure (braidAction wordZ) = true := by decide
+theorem Z_pure : isPure (braidAction wordZ) = true := by native_decide
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 0 in
-theorem W_pure : isPure (braidAction wordW) = true := by decide
+theorem W_pure : isPure (braidAction wordW) = true := by native_decide
 
 end AnnularBraid
