@@ -1,3 +1,4 @@
+import Mathlib
 import AnnularBraid
 
 /-! Combinatorial Artin/Fox replay using exact integer Laurent polynomials.
@@ -111,24 +112,24 @@ def wExpected : Vec2 := ⟨[(1,-1),(2,3),(3,-1)],[(1,1),(2,-1)]⟩
 
 set_option maxRecDepth 8192 in
 set_option maxHeartbeats 0 in
-theorem X_absolute : X.m = expectedA := by decide
+theorem X_absolute : X.m = expectedA := by native_decide
 set_option maxRecDepth 8192 in
 set_option maxHeartbeats 0 in
-theorem Y_absolute : Y.m = matMul (matMul (matInv expectedA) expectedB) expectedA := by decide
+theorem Y_absolute : Y.m = matMul (matMul (matInv expectedA) expectedB) expectedA := by native_decide
 set_option maxRecDepth 8192 in
 set_option maxHeartbeats 0 in
-theorem YZ_same_absolute : Y.m = Z.m := by decide
+theorem YZ_same_absolute : Y.m = Z.m := by native_decide
 set_option maxRecDepth 8192 in
 set_option maxHeartbeats 0 in
-theorem Y_det_one : matDet Y.m = lpOne := by decide
+theorem Y_det_one : matDet Y.m = lpOne := by native_decide
 set_option maxRecDepth 8192 in
 set_option maxHeartbeats 0 in
-theorem v_formula : v = vExpected := by decide
+theorem v_formula : v = vExpected := by native_decide
 set_option maxRecDepth 8192 in
 set_option maxHeartbeats 0 in
-theorem w_formula : w = wExpected := by decide
+theorem w_formula : w = wExpected := by native_decide
 set_option maxRecDepth 8192 in
 set_option maxHeartbeats 0 in
-theorem det_vw : lpSub (lpMul v.a w.b) (lpMul v.b w.a) = lpT 3 := by decide
+theorem det_vw : lpSub (lpMul v.a w.b) (lpMul v.b w.a) = lpT 3 := by native_decide
 
 end AnnularFox
