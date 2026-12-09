@@ -57,7 +57,7 @@ theorem trace_identity (t tInv : R) (h : t * tInv = 1) :
       (B tInv - 1) * (A t - 1) := by
   ext i j
   fin_cases i <;> fin_cases j <;>
-    simp [A, B, Matrix.mul_apply, Fin.sum_univ_succ, Matrix.smul_apply] <;>
-    first | ring | simp [cross_term t tInv h]
+    simp [A, B, Matrix.mul_apply, Fin.sum_univ_succ, Matrix.smul_apply,
+      Matrix.one_apply, h] <;> ring
 
 end AnnularIndex
