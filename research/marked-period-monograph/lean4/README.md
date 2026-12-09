@@ -59,7 +59,10 @@ unproved `axiom`, `sorry`, or fake proof has been added.
 
 ## Assurance
 
-`native_decide` relies on Lean's native evaluation mechanism. Consult
-`AnnularAudit.lean` to inspect declared dependencies. The symbolic algebra
-uses explicit proof terms and no native evaluator. An independent Python
+`native_decide` relies on Lean's native evaluation mechanism. The actual
+`#print axioms` audit confirms each finite-word certificate carries one
+`._native.native_decide.ax_1_1` auxiliary axiom, in addition to Lean's
+standard `propext`, `Classical.choice`, and `Quot.sound`. The symbolic
+matrix, trace and saturation theorems have only standard foundational
+axioms; they do **not** use `native_decide`. An independent Python
 verifier exists in the companion research package for cross-checking.
