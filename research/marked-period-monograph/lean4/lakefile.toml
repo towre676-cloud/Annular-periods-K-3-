@@ -1,6 +1,12 @@
 name = "annular_index"
 version = "0.1.0"
-defaultTargets = ["AnnularIndex"]
+defaultTargets = ["AnnularIndex", "AnnularFox", "AnnularBraid"]
+
+[[lean_lib]]
+name = "AnnularBraid"
+
+[[lean_lib]]
+name = "AnnularFox"
 
 [[lean_lib]]
 name = "AnnularIndex"
