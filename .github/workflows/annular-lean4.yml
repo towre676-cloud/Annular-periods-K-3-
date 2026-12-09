@@ -1,8 +1,7 @@
 name: Annular Lean4 formal certificate
 on:
   push:
-    branches:
-      - research/annular-lean4-formalization
+    branches: [research/annular-lean4-formalization]
     paths:
       - 'research/marked-period-monograph/lean4/**'
       - '.github/workflows/annular-lean4.yml'
@@ -17,5 +16,12 @@ jobs:
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: research/marked-period-monograph/lean4
-          build: 'true'
-          use-mathlib-cache: 'true'
+          auto-config: 'false'
+          build: 'false'
+          use-mathlib-cache: 'false'
+      - name: Fetch pinned Mathlib and compile
+        working-directory: research/marked-period-monograph/lean4
+        run: |
+          lake update
+          lake exe cache get
+          lake build
