@@ -1,6 +1,6 @@
 name = "annular_index"
 version = "0.1.0"
-defaultTargets = ["AnnularSaturation", "AnnularGeometry", "AnnularIndex", "AnnularFox", "AnnularBraid"]
+defaultTargets = ["AnnularAudit", "AnnularSaturation", "AnnularGeometry", "AnnularIndex", "AnnularFox", "AnnularBraid"]
 
 [[lean_lib]]
 name = "AnnularBraid"
@@ -16,6 +16,9 @@ name = "AnnularGeometry"
 
 [[lean_lib]]
 name = "AnnularSaturation"
+
+[[lean_lib]]
+name = "AnnularAudit"
 
 [[require]]
 name = "mathlib"
