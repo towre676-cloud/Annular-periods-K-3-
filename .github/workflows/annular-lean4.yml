@@ -20,15 +20,20 @@ jobs:
         run: |
           curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
-          path: research/marked-period-monograph/lean4/.lake
-          key: annular-lean4-mathlib-v436-r1
-          save-always: true
-      - name: Fetch pinned Mathlib and compile Lean proofs
+          path: research/marked-period-monograph/lean4/.lake/packages
+          key: annular-mathlib-v436-root-20261209
+      - name: Fetch pinned Mathlib cache
         working-directory: research/marked-period-monograph/lean4
         run: |
           lean --version
           lake update
           lake exe cache get
-          lake build
+      - uses: actions/cache/save@v4
+        with:
+          path: research/marked-period-monograph/lean4/.lake/packages
+          key: annular-mathlib-v436-root-20261209
+      - name: Compile all Annular Lean proofs
+        working-directory: research/marked-period-monograph/lean4
+        run: lake build
