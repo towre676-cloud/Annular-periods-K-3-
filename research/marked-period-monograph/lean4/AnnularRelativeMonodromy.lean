@@ -35,7 +35,7 @@ theorem b_conjugate (g k : G)
   calc
     C.b (g * k * g⁻¹) = C.b (g*k) + C.lin (g*k) (C.b g⁻¹) := C.b_mul _ _
     _ = C.b g + C.lin g (C.b k) + C.lin g (C.lin k (C.b g⁻¹)) := by
-      rw [C.b_mul, C.lin_mul]; rfl
+      rw [C.b_mul, C.lin_mul]
     _ = C.b g + C.lin g (C.b k) + C.lin g (C.b g⁻¹) := by rw [hker]
     _ = (C.b g + C.lin g (C.b g⁻¹)) + C.lin g (C.b k) := by abel
     _ = C.lin g (C.b k) := by rw [hinv, zero_add]
@@ -46,7 +46,7 @@ theorem linear_kernel_normal (g k : G)
   intro x
   calc
     C.lin (g * k * g⁻¹) x = C.lin g (C.lin k (C.lin g⁻¹ x)) := by
-      rw [C.lin_mul, C.lin_mul]; rfl
+      rw [C.lin_mul, C.lin_mul]
     _ = C.lin g (C.lin g⁻¹ x) := by rw [hker]
     _ = C.lin (g*g⁻¹) x := by rw [C.lin_mul]
     _ = x := by simp [C.lin_one]
