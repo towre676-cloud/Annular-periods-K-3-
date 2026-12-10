@@ -1,6 +1,6 @@
 name = "annular_index"
 version = "0.1.0"
-defaultTargets = ["AnnularTraceRing", "AnnularCyclicCoordinate", "AnnularRelativeMonodromy", "AnnularMeridianBoxes", "AnnularTrace", "AnnularConjugate", "AnnularFirstCrossing", "AnnularAudit", "AnnularSaturation", "AnnularGeometry", "AnnularIndex", "AnnularFox", "AnnularBraid"]
+defaultTargets = ["AnnularKernelLattice", "AnnularPolynomialSaturation", "AnnularTraceRing", "AnnularCyclicCoordinate", "AnnularRelativeMonodromy", "AnnularMeridianBoxes", "AnnularTrace", "AnnularConjugate", "AnnularFirstCrossing", "AnnularAudit", "AnnularSaturation", "AnnularGeometry", "AnnularIndex", "AnnularFox", "AnnularBraid"]
 
 [[lean_lib]]
 name = "AnnularBraid"
@@ -40,6 +40,12 @@ name = "AnnularRelativeMonodromy"
 
 [[lean_lib]]
 name = "AnnularTraceRing"
+
+[[lean_lib]]
+name = "AnnularPolynomialSaturation"
+
+[[lean_lib]]
+name = "AnnularKernelLattice"
 
 [[require]]
 name = "mathlib"
