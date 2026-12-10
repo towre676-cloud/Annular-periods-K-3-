@@ -57,10 +57,20 @@ theorem all_of_conjugate_translations
     (hBw : (liftB z).mulVec (integralW z) ∈ L) : L = ⊤ := by
   apply all_of_four_columns z L
   intro j
-  fin_cases j
-  · simpa only [← column_zero z] using hAv
-  · simpa only [← column_one z] using hAw
-  · simpa only [← column_two z] using hBv
-  · simpa only [← column_three z] using hBw
+  have hj : j = 0 ∨ j = 1 ∨ j = 2 ∨ j = 3 := by
+    fin_cases j <;> decide
+  rcases hj with h | h | h | h
+  · subst j
+    rw [column_zero]
+    exact hAv
+  · subst j
+    rw [column_one]
+    exact hAw
+  · subst j
+    rw [column_two]
+    exact hBv
+  · subst j
+    rw [column_three]
+    exact hBw
 
 end AnnularIndex
