@@ -22,7 +22,7 @@ def decode (s : String) : Option Crossing := do
   match s.toList with
   | [a,b,c,d] =>
     let v := [a,b,c,d].map (fun x => x.toNat - 48)
-    if v.all (· < 10) && (v[3]! < 2) then
+    if v.all (fun n => decide (n < 10)) && decide (v[3]! < 2) then
       some ⟨v[0]!,v[1]!,v[2]!,v[3]! == 1⟩
     else none
   | _ => none
@@ -39,7 +39,7 @@ structure State where
 def step (st : State) (e : Crossing) : State := Id.run do
   let a := st.order.idxOf e.i
   let b := st.order.idxOf e.j
-  let adjacent := (a < 4 && b < 4) && (a + 1 == b || b + 1 == a)
+  let adjacent := decide (a < 4 ∧ b < 4 ∧ (a + 1 = b ∨ b + 1 = a))
   let left := st.order[(min a b)]!
   let sgn := if left == e.i then !e.heightPositive else e.heightPositive
   let ord := (List.range 4).map fun n =>
