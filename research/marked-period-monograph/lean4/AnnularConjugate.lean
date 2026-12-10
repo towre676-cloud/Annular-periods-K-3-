@@ -58,9 +58,9 @@ theorem all_of_conjugate_translations
   apply all_of_four_columns z L
   intro j
   fin_cases j
-  · simpa only [column_zero] using hAv
-  · simpa only [column_one] using hAw
-  · simpa only [column_two] using hBv
-  · simpa only [column_three] using hBw
+  · simpa only [← column_zero z] using hAv
+  · simpa only [← column_one z] using hAw
+  · simpa only [← column_two z] using hBv
+  · simpa only [← column_three z] using hBw
 
 end AnnularIndex
