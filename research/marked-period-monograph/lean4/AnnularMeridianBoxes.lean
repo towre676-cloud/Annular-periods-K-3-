@@ -16,10 +16,10 @@ private theorem sqrt3_bounds :
   have hpos : 0 ≤ Real.sqrt (3 : ℝ) := Real.sqrt_nonneg _
   constructor <;> nlinarith
 
-def Amin (x : ℝ) : ℝ := x^2 + (6-4*Real.sqrt 3)*x+7-4*Real.sqrt 3
-def Aplus (x : ℝ) : ℝ := x^2 + (6+4*Real.sqrt 3)*x+7+4*Real.sqrt 3
-def Bmin (x : ℝ) : ℝ := x^2 + (8-4*Real.sqrt 3)*x-7+4*Real.sqrt 3
-def Bplus (x : ℝ) : ℝ := x^2 + (8+4*Real.sqrt 3)*x-7-4*Real.sqrt 3
+noncomputable def Amin (x : ℝ) : ℝ := x^2 + (6-4*Real.sqrt 3)*x+7-4*Real.sqrt 3
+noncomputable def Aplus (x : ℝ) : ℝ := x^2 + (6+4*Real.sqrt 3)*x+7+4*Real.sqrt 3
+noncomputable def Bmin (x : ℝ) : ℝ := x^2 + (8-4*Real.sqrt 3)*x-7+4*Real.sqrt 3
+noncomputable def Bplus (x : ℝ) : ℝ := x^2 + (8+4*Real.sqrt 3)*x-7-4*Real.sqrt 3
 
 theorem X_signs :
     Bmin ((61:ℝ)/1000) < 0 ∧ 0 < Bmin ((67:ℝ)/1000) := by
