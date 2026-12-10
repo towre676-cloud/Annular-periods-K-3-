@@ -100,7 +100,7 @@ theorem X_unique :
       (x-y)*(x+y+(8-4*Real.sqrt 3)) = Bmin x - Bmin y := by dsimp [Bmin]; ring
       _ = 0 := by rw [hx, hy.2.2]; ring
   have hdiff : x-y = 0 := (mul_eq_zero.mp hd).resolve_right (ne_of_gt hp)
-  exact sub_eq_zero.mp hdiff
+  exact (sub_eq_zero.mp hdiff).symm
 
 theorem Y_unique :
     ∃! x : ℝ, (81:ℝ)/1000 < x ∧ x < (89:ℝ)/1000 ∧ Amin x = 0 := by
@@ -115,7 +115,7 @@ theorem Y_unique :
       (x-y)*(x+y+(6-4*Real.sqrt 3)) = Amin x - Amin y := by dsimp [Amin]; ring
       _ = 0 := by rw [hx, hy.2.2]; ring
   have hdiff : x-y = 0 := (mul_eq_zero.mp hd).resolve_right (ne_of_lt hp)
-  exact sub_eq_zero.mp hdiff
+  exact (sub_eq_zero.mp hdiff).symm
 
 theorem Z_unique :
     ∃! x : ℝ, -(119:ℝ)/100 < x ∧ x < -(591:ℝ)/500 ∧ Aplus x = 0 := by
@@ -130,7 +130,7 @@ theorem Z_unique :
       (x-y)*(x+y+(6+4*Real.sqrt 3)) = Aplus x - Aplus y := by dsimp [Aplus]; ring
       _ = 0 := by rw [hx, hy.2.2]; ring
   have hdiff : x-y = 0 := (mul_eq_zero.mp hd).resolve_right (ne_of_gt hp)
-  exact sub_eq_zero.mp hdiff
+  exact (sub_eq_zero.mp hdiff).symm
 
 theorem W_unique :
     ∃! x : ℝ, (439:ℝ)/500 < x ∧ x < (221:ℝ)/250 ∧ Bplus x = 0 := by
@@ -145,6 +145,6 @@ theorem W_unique :
       (x-y)*(x+y+(8+4*Real.sqrt 3)) = Bplus x - Bplus y := by dsimp [Bplus]; ring
       _ = 0 := by rw [hx, hy.2.2]; ring
   have hdiff : x-y = 0 := (mul_eq_zero.mp hd).resolve_right (ne_of_gt hp)
-  exact sub_eq_zero.mp hdiff
+  exact (sub_eq_zero.mp hdiff).symm
 
 end AnnularMeridianBoxes
